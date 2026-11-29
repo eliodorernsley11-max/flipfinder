@@ -5326,5 +5326,53 @@
   "status": "Active",
   "foundDate": "2026-11-28",
   "metro": "Youngstown"
+ },
+ {
+  "address": "4755 Eldersville Rd, Colliers, WV 26035",
+  "url": "https://usdaproperties.com/property/wv/26035/4351669152/",
+  "price": 65000,
+  "value": 164000,
+  "valueSource": "Avg of AVMs (usdaproperties.com)",
+  "beds": 2,
+  "baths": 1.0,
+  "sqft": 960,
+  "type": "MLS – Single Family",
+  "note": "Brooke Co. 1-story ranch on ~1 acre; listing pitches remodeling/\"some TLC and updates\" (no explicit as-is/cash wording). Listed 2026-07-06. Repair guess $20k.",
+  "spread": 29800,
+  "status": "Active",
+  "foundDate": "2026-11-29",
+  "metro": "WV Panhandle"
+ },
+ {
+  "address": "2233 N Channel Dr, Harsens Island, MI 48028",
+  "url": "https://usdaproperties.com/property/mi/48028/3212665641/",
+  "price": 69900,
+  "value": 152305,
+  "valueSource": "Avg of AVMs (usdaproperties.com)",
+  "beds": 3,
+  "baths": 1.0,
+  "sqft": 960,
+  "type": "MLS – Single Family",
+  "note": "St. Clair Co. (SE Michigan) island fixer-upper on 160x115 lot; listing says it needs work, gravel-road access. Listed 2026-08-28. Repair guess $25k.",
+  "spread": 11714,
+  "status": "Active",
+  "foundDate": "2026-11-29",
+  "metro": "Detroit"
+ },
+ {
+  "address": "1828 Forest Ave, Toledo, OH 43606",
+  "url": "https://usdaproperties.com/property/oh/43606/4048645408/",
+  "price": 35000,
+  "value": 90266,
+  "valueSource": "Avg of AVMs (usdaproperties.com)",
+  "beds": 2,
+  "baths": 2.0,
+  "sqft": 1676,
+  "type": "MLS – Multi Family",
+  "note": "Englewood-area single-family-turned-duplex ($35k); listing says it needs a little TLC. Thin spread, verify condition. Listed 2026-08-17. Repair guess $20k.",
+  "spread": 8186,
+  "status": "Active",
+  "foundDate": "2026-11-29",
+  "metro": "Toledo"
  }
 ]
