@@ -678,14 +678,14 @@
   "address": "154 Oliverda Dr, Sherwood, MI 49089",
   "url": "https://usdaproperties.com/property/mi/49089/4041539046/",
   "price": 49900,
-  "value": 108490,
-  "valueSource": "Avg of 3 AVMs, $60k–$159k (usdaproperties.com)",
+  "value": 50512,
+  "valueSource": "Avg of Quantarium/Collateral/Cotality (usdaproperties.com)",
   "beds": 3,
   "baths": 1,
   "sqft": 1023,
   "type": "MLS",
-  "note": "Fixer-upper, cash only, sold as-is. Reduced from $59.9k. Detached garage.",
-  "spread": 6043,
+  "note": "Fixer-upper, cash only, sold as-is. Detached garage. Estimates re-checked 2026-11-29 now avg $50.5k (was $108k); price history shows a cut to $34,900 on 2026-10-30 but page headline still shows $49,900, so confirm current price with agent. Repair guess $15k.",
+  "spread": -29542,
   "status": "Active",
   "foundDate": "2026-10-21"
  },
@@ -6087,6 +6087,21 @@
   "note": "1955 ranch, 1-car garage, 0.12 ac. No value estimate, verify comps.",
   "foundDate": "2026-11-29",
   "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "706 E Short Mountain St, Paris, AR 72855",
+  "url": "https://www.usdaproperties.com/property/ar/72855/8685194324/",
+  "price": 49900,
+  "value": 77002,
+  "valueSource": "Avg of Quantarium/Cotality/Collateral (usdaproperties.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 998,
+  "type": "MLS – as-is, price cut, former rental needs TLC",
+  "note": "Listed 2026-10-14, reduced from $82k to $49.9k. Sold as-is (not stated cash-only); tenant just moved out, needs TLC. Estimates $71k–$82k are dated May 2026. Spread negative at a $10k repair guess, so only works at a lower contract price.",
+  "foundDate": "2026-11-29",
+  "spread": -5999,
   "status": "Active"
  }
 ]
