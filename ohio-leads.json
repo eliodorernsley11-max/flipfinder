@@ -5438,5 +5438,21 @@
   "value": null,
   "valueSource": null,
   "spread": null
+ },
+ {
+  "address": "217 Hanover St, Toledo, OH 43609",
+  "url": "https://www.coldwellbanker.com/oh/toledo/217-hanover-st/lid-P00800000HJWdhk3VidTL1GCE5KvQAGKTmD3lpeb",
+  "price": 49900,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 855,
+  "type": "MLS – cash only, sold as-is, partially renovated",
+  "note": "1912 2BR/1BA with basement and garage; listed by RE/MAX Masters. No value estimate on listing page, so spread not calculated; verify comps.",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-11-30",
+  "metro": "Toledo"
  }
 ]
