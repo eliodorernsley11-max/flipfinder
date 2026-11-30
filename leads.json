@@ -6178,5 +6178,50 @@
   "foundDate": "2026-11-30",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "3220 Winslow Rd, Memphis, TN 38109",
+  "url": "https://www.coldwellbanker.com/tn/memphis/3220-winslow-rd/lid-P00800000HGE7MMB7U6XIl5FGkIB4kOdLQfJ4r71",
+  "price": 45000,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 768,
+  "type": "MLS \u2013 investor special, sold as-is",
+  "note": "1953 home on 7,840 sqft lot; roof ~10 yrs old; MLS updated 2026-11-25. No value estimate on listing, so spread not calculated; verify comps.",
+  "value": null,
+  "valueSource": null,
+  "foundDate": "2026-11-30",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "2745 Clairmount Ave, Detroit, MI 48206",
+  "url": "https://ashleyandjill.crain-homes.com/home-search/listings/1083487653254154179-2745-Clairmount-Avenue",
+  "price": 45000,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1536,
+  "type": "MLS \u2013 strictly as-is, full renovation, probate sale",
+  "note": "1922 colonial on double lot (2 parcels); needs full renovation; subject to probate court approval. No value estimate on listing, so spread not calculated; verify comps.",
+  "value": null,
+  "valueSource": null,
+  "foundDate": "2026-11-30",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "746 Miami Ave, Kansas City, KS 66105",
+  "url": "https://www.integritymakesadifference.com/property/2650873/",
+  "price": 39900,
+  "beds": 1,
+  "baths": null,
+  "sqft": 548,
+  "type": "MLS \u2013 cash only, as-is investor property",
+  "note": "Seller requires closing with PRIME Title; seller never occupied, renovations not completed. No value estimate on listing, so spread not calculated; verify comps.",
+  "value": null,
+  "valueSource": null,
+  "foundDate": "2026-11-30",
+  "spread": null,
+  "status": "Active"
  }
 ]
