@@ -6148,5 +6148,35 @@
   "foundDate": "2026-11-30",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "1208 Stanhope St, Pittsburgh, PA 15204",
+  "url": "https://allpittsburghhomes.com/home/1208-stanhope-st-pittsburgh-pa-15204-388efcb4",
+  "price": 31000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1356,
+  "type": "MLS \u2013 cash buyers only, strictly as-is",
+  "note": "1930 home needing extensive renovation (water damage, partially collapsed ceiling); listed 2026-11-25. No value estimate on listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-11-30",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "118 Munk Holliman, Lucedale, MS 39452",
+  "url": "https://www.coasthousehunt.com/property-search/detail/269/4167681/118-munk-holliman-lucedale-ms-39452/",
+  "price": 70000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 836,
+  "type": "MLS \u2013 cash deals only, fixer-upper strictly as-is",
+  "note": "1950 home on 1 acre; MLS updated 2026-11-06. No value estimate on listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-11-30",
+  "spread": null,
+  "status": "Active"
  }
 ]
