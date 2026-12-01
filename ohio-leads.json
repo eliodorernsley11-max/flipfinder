@@ -5454,5 +5454,21 @@
   "status": "Active",
   "foundDate": "2026-11-30",
   "metro": "Toledo"
+ },
+ {
+  "address": "625 Hulbert Street, Dayton, OH 45410",
+  "url": "https://www.compass.com/homedetails/625-Hulbert-St-Dayton-OH-45410/27XRBU_pid/",
+  "price": 61000,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 922,
+  "type": "MLS – Single Family",
+  "note": "Sold as-is, seller makes no repairs; reduced $69k→$61k, well-used former rental, 1895. No value estimate on listing, spread not calculated; verify comps. Repair guess $25k. MLS 962219.",
+  "metro": "Dayton",
+  "status": "Active",
+  "foundDate": "2026-12-01",
+  "value": null,
+  "valueSource": null,
+  "spread": null
  }
 ]
