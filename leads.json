@@ -6223,5 +6223,35 @@
   "foundDate": "2026-11-30",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "635 W Fort St, Farmington, IL 61531",
+  "url": "https://usdaproperties.com/property/il/61531/8126837668/",
+  "price": 39900,
+  "value": 106946,
+  "valueSource": "Avg of Cotality, Collateral Analytics, Quantarium (usdaproperties.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1063,
+  "type": "MLS \u2013 as-is fixer upper, gutted upstairs",
+  "note": "Upstairs gutted to studs, electrical/plumbing removed; sold as is; listed 2026-10-01. Estimates $110,000 / $96,937 / $113,900. Repair guess $30k.",
+  "foundDate": "2026-12-01",
+  "spread": 4962,
+  "status": "Active"
+ },
+ {
+  "address": "15769 Belden St, Detroit, MI 48238",
+  "url": "https://www.coldwellbanker.com/mi/detroit/15769-belden-st/lid-P00800000HK5cibAXn3vCZrmaMVnphLpxy6dpFnF",
+  "price": 49900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1026,
+  "type": "MLS \u2013 sold as-is to cash buyer, needs full rehab",
+  "note": "Vacant ~6 months; needs furnace, water heater, kitchen, basement stair repair. Listing mentions a novation (seller has equitable interest), so confirm assignability. No value estimate, verify comps.",
+  "foundDate": "2026-12-01",
+  "spread": null,
+  "status": "Active"
  }
 ]
