@@ -121,9 +121,9 @@
   "baths": 2.0,
   "sqft": 1714,
   "type": "MLS – Single Family",
-  "note": "Pitched to investors as a winter project. Cash or renovation loan only. 2 ac, metal roof. Repair guess $25k.",
+  "note": "Pitched to investors as a winter project. Cash or renovation loan only. 2 ac, metal roof. Repair guess $25k. Re-checked 2026-12-01: sold Nov 12.",
   "spread": 21000,
-  "status": "Active",
+  "status": "Gone – off market",
   "foundDate": "2026-10-22",
   "metro": "Erie"
  },
@@ -5598,5 +5598,21 @@
   "status": "Active",
   "foundDate": "2026-12-01",
   "metro": "Dayton"
+ },
+ {
+  "address": "6510 Bradbury Ave, Fort Wayne, IN 46809",
+  "url": "https://www.reindiana.com/homes-for-sale/6510-Bradbury-Avenue-Fort-Wayne-IN-46809-441476631",
+  "price": 88999,
+  "value": null,
+  "valueSource": null,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1350,
+  "type": "MLS – as-is where-is",
+  "note": "Waynedale ranch 1940, 4BR/2BA, fenced yard. Sold as-is where-is; listing doesn't mention cash-only or condition detail. Repair guess $25k. MLS 202644399. No value estimate on listing, spread not calculated; verify comps.",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-01",
+  "metro": "Fort Wayne"
  }
 ]
