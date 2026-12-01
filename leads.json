@@ -6087,7 +6087,7 @@
   "note": "1955 ranch, 1-car garage, 0.12 ac. No value estimate, verify comps.",
   "foundDate": "2026-11-29",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 under contract (verified 2026-12-01)"
  },
  {
   "address": "706 E Short Mountain St, Paris, AR 72855",
@@ -6267,6 +6267,81 @@
   "note": "Corner lot; renovation, repairs and cleanup needed; listed 2026-07-31. Estimates $60,128 / $66,000 / $57,100. Repair guess $15k; thin spread, verify comps. Cash-only not stated.",
   "foundDate": "2026-12-01",
   "spread": -7247,
+  "status": "Active"
+ },
+ {
+  "address": "182 W George B Mowad Hwy, Oakdale, LA 71463",
+  "url": "https://usdaproperties.com/property/la/71463/8221499277/",
+  "price": 50000,
+  "value": 67135,
+  "valueSource": "Avg of Quantarium, Collateral Analytics, Cotality (usdaproperties.com)",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 2500,
+  "type": "MLS \u2013 cash only, strictly as-is, major renovation",
+  "note": "Listed 2026-09-30; 0.92 ac. Estimates $65,100 / $94,305 / $42,000 (wide spread). Repair guess $25k; negative spread on avg value, verify comps.",
+  "foundDate": "2026-12-01",
+  "spread": -28006,
+  "status": "Active"
+ },
+ {
+  "address": "921 Crescent Ave, Ellwood City, PA 16117",
+  "url": "https://www.coldwellbankerhomes.com/pa/ellwood-city/921-crescent-ave/pid_68839402/",
+  "price": 25000,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1144,
+  "type": "MLS \u2013 sold as-is, cash only, complete renovation needed",
+  "note": "Price reduced 11/19/2026 from $32,500 (listed 12/17/2025 at $34,900); newer roof; 1900 build. No value estimate on page, spread not calculated; verify comps.",
+  "foundDate": "2026-12-01",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "1276 E 133rd St, East Cleveland, OH 44112",
+  "url": "https://www.coldwellbankerhomes.com/ohio/1276-e-133rd-st/pid_70869643/",
+  "price": 45000,
+  "value": null,
+  "valueSource": null,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1698,
+  "type": "MLS \u2013 investor special duplex, needs work",
+  "note": "Two vacant 2BR units, built 1920; taxes $996. Page shows Active but last updated 8/13/2026 and on market ~221 days \u2013 confirm still available. No value estimate, spread not calculated.",
+  "foundDate": "2026-12-01",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "811 N Plum St, Peabody, KS 66866",
+  "url": "https://www.coldwellbanker.com/ks/peabody/811-n-plum-st/lid-P00800000HJdVVZWWdtORsapFDLBUZp13xblYXuw",
+  "price": 15000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1316,
+  "type": "MLS \u2013 investor special, as-is, cash only",
+  "note": "1900 build on 0.34 ac corner lot. No value estimate on page, spread not calculated; verify comps.",
+  "foundDate": "2026-12-01",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "19322 Midland Trl, Ansted, WV 25812",
+  "url": "https://usdaproperties.com/property/wv/25812/4491105958/",
+  "price": 62000,
+  "value": 74413,
+  "valueSource": "Avg of Quantarium, Collateral Analytics, Cotality (usdaproperties.com)",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1543,
+  "type": "MLS \u2013 investor special fixer-upper, sold as-is (cash or reno financing)",
+  "note": "Listed 2026-06-20 at $70k, reduced to $62k 2026-09-02; needs significant renovation, full basement. Repair guess $25k; thin/negative spread.",
+  "foundDate": "2026-12-01",
+  "spread": -34911,
   "status": "Active"
  }
 ]
