@@ -6253,5 +6253,20 @@
   "foundDate": "2026-12-01",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "701 E 7th St, Pawhuska, OK 74056",
+  "url": "https://usdaproperties.com/property/ok/74056/8199818630/",
+  "price": 35000,
+  "value": 61076,
+  "valueSource": "Avg of Quantarium, Collateral Analytics, Cotality (usdaproperties.com)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": null,
+  "type": "MLS \u2013 sold as-is cottage, needs renovation (price reduced)",
+  "note": "Corner lot; renovation, repairs and cleanup needed; listed 2026-07-31. Estimates $60,128 / $66,000 / $57,100. Repair guess $15k; thin spread, verify comps. Cash-only not stated.",
+  "foundDate": "2026-12-01",
+  "spread": -7247,
+  "status": "Active"
  }
 ]
