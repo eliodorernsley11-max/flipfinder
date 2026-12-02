@@ -5211,7 +5211,7 @@
   "type": "MLS – Multi-family (duplex)",
   "note": "Hough/University Circle duplex, investor special needing complete renovation, sold as-is, cash or renovation financing only. Gap to value estimate is thin (4.5%). Also on Compass (active). Repair guess $30k.",
   "spread": -43343,
-  "status": "Active",
+  "status": "Gone – pending",
   "foundDate": "2026-11-27",
   "metro": "Cleveland"
  },
@@ -5614,5 +5614,21 @@
   "status": "Active",
   "foundDate": "2026-12-01",
   "metro": "Fort Wayne"
+ },
+ {
+  "address": "19735 Greenview Ave, Detroit, MI 48219",
+  "url": "https://www.atproperties.com/26062036/19735-greenview-avenue-detroit-michigan-48219-swm",
+  "price": 45000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1028,
+  "type": "MLS – cash only, as-is",
+  "note": "O'Hair Park bungalow 1947. CASH ONLY investor special, motivated seller, sold strictly as-is. Occupied by unauthorized occupants, no interior access (drive-by only); buyer handles removal after closing. Repair guess $25k. MLS 26062036, listing updated 12/1/2026. No value estimate on listing, spread not calculated; verify comps.",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-02",
+  "metro": "Detroit"
  }
 ]
