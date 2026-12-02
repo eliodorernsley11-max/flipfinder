@@ -6538,5 +6538,20 @@
   "foundDate": "2026-12-02",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "1053 Fountain St, Dothan, AL 36303",
+  "url": "https://powersrealtygrp.com/listing/salmlsfull/215686/Dothan/1053-Fountain-St/",
+  "price": 32900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1067,
+  "type": "MLS \u2013 estate sale, strictly as-is, investor/flip",
+  "note": "1962 build on 0.21 ac; sale subject to Houston County Probate Court approval. Listed ~7 days, updated 2026-12-02. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-02",
+  "spread": null,
+  "status": "Active"
  }
 ]
