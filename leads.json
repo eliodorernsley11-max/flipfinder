@@ -6493,5 +6493,50 @@
   "foundDate": "2026-12-01",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "217 Tucker Ave, Birmingham, AL 35215",
+  "url": "https://usdaproperties.com/property/al/35215/7225437895/",
+  "price": 64900,
+  "value": 75011,
+  "valueSource": "Avg of Collateral Analytics, Cotality, Quantarium (usdaproperties.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1044,
+  "type": "MLS \u2013 needs full rehab, as-is, cash only, no seller financing",
+  "note": "Listed 2026-10-12, Center Point AL. Asking is ~13% below avg estimate but thin spread after rehab. Repair guess $30k.",
+  "foundDate": "2026-12-02",
+  "spread": -42392,
+  "status": "Active"
+ },
+ {
+  "address": "230 13th St, Ellwood City, PA 16117",
+  "url": "https://usdaproperties.com/property/pa/16117/4240038946/",
+  "price": 39900,
+  "value": 61915,
+  "valueSource": "Avg of Collateral Analytics, Cotality, Quantarium (usdaproperties.com); estimates vary widely $39.9k\u2013$105.8k",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1656,
+  "type": "MLS \u2013 cash only, sold as-is, extensive work needed",
+  "note": "Listed 2025-12-17 (long on market); detached garage, newer roofs. Repair guess $25k.",
+  "foundDate": "2026-12-02",
+  "spread": -21560,
+  "status": "Active"
+ },
+ {
+  "address": "3301 Noble St, Baltimore, MD 21224",
+  "url": "https://www.coldwellbankerhomes.com/md/baltimore/3301-noble-st/pid_68707863/",
+  "price": 44900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1440,
+  "type": "MLS (BrightMLS) \u2013 bank-owned, cash only, sold strictly as-is",
+  "note": "Fire-damaged end-unit rowhome, Patterson Park area; needs complete renovation incl. structural/mechanical. MLS updated 11/3/2026; listed since Dec 2025. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-02",
+  "spread": null,
+  "status": "Active"
  }
 ]
