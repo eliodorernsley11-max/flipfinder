@@ -6643,5 +6643,35 @@
   "foundDate": "2026-12-03",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "62 McCrea Street, Fort Edward, NY 12828",
+  "url": "https://www.zillow.com/homedetails/62-McCrea-St-Fort-Edward-NY-12828/83946421_zpid/",
+  "price": 59900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1364,
+  "type": "Zillow MLS \u2013 as-is, cash/rehab/private financing only",
+  "note": "1951 SFR, sold as-is, priced for condition; 183 days on Zillow. No value estimate shown, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-03",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "8650 Marcus St, Detroit, MI 48213",
+  "url": "https://www.zillow.com/homedetails/8650-Marcus-St-Detroit-MI-48213/88573321_zpid/",
+  "price": 22000,
+  "value": null,
+  "valueSource": null,
+  "beds": 1,
+  "baths": 1,
+  "sqft": 509,
+  "type": "Zillow MLS \u2013 cash only, as-is, gutted",
+  "note": "1919 bungalow, gutted, full renovation; includes 3 adjoining vacant lots (subject to zoning). 151 days on Zillow. No value estimate shown, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-03",
+  "spread": null,
+  "status": "Active"
  }
 ]
