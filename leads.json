@@ -6613,5 +6613,35 @@
   "foundDate": "2026-12-03",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "1121 E Avenue A, Kingsville, TX 78363",
+  "url": "https://usdaproperties.com/property/tx/78363/9230175711/",
+  "price": 35000,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1088,
+  "type": "MLS \u2013 sold strictly as-is fixer-upper, price reduced",
+  "note": "Single-story on 7,000 sq ft double lot; newer roof (2022), needs siding, fascia, trim, water heater. Listed 2026-09-01. No value estimate on listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-03",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "608 McCready Ave, Cadiz, OH 43907",
+  "url": "https://website.innovateonline.com/homes-for-sale/608-Mccready-Avenue-Cadiz-OH-43907-5251483",
+  "price": 49900,
+  "value": null,
+  "valueSource": null,
+  "beds": 4,
+  "baths": 1,
+  "sqft": null,
+  "type": "MLS \u2013 investor opportunity, as-is",
+  "note": "1900 two-story on 0.35 acres with garage; newer roof, furnace, electrical box. On market since 2026-10-08. No value estimate on listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-03",
+  "spread": null,
+  "status": "Active"
  }
 ]
