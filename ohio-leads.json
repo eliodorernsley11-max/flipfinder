@@ -5838,5 +5838,37 @@
   "status": "Active",
   "foundDate": "2026-12-03",
   "metro": "Pittsburgh"
+ },
+ {
+  "address": "819 Utica Street, Toledo, OH 43608",
+  "url": "https://toledohomestrategy.com/homes-for-sale/toledo/10014588/",
+  "price": 84000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1223,
+  "type": "MLS – cash-only investment",
+  "note": "Cash-only sale, no seller financing. New roof and newly added full bath. Price cut 6% from $89,000 on Oct 21. MLS 10014588, Blacktree Realty. No value estimate on listing, spread not calculated; verify comps.",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-04",
+  "metro": "Toledo"
+ },
+ {
+  "address": "838 Fess Avenue, Akron, OH 44307",
+  "url": "https://www.coldwellbanker.com/oh/akron/838-fess-ave/lid-P00800000HJgIqXBbFCjQsx5emwVKe9nDKAZDeIN",
+  "price": 45000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1393,
+  "type": "MLS – cash purchase, vacant, needs remodel",
+  "note": "Cash purchase, vacant, 1919 colonial; remodel/value-add required per listing. Updated Dec 3. MLS 5257511. No value estimate on listing, spread not calculated; verify comps.",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-04",
+  "metro": "Akron"
  }
 ]
