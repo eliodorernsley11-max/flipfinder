@@ -2292,7 +2292,7 @@
   "note": "Onsite public auction Wed Nov 11, 11 AM (real estate sells at noon), 10% due at close of auction. Updated Carrier furnace and central air, vinyl siding, full basement, garage. First floor has a bad animal smell. Listing says it was \"appraised at only $50,000.\" Confirm terms with the auctioneer. Repair guess $20k.",
   "foundDate": "2026-10-28",
   "spread": 33666,
-  "status": "Active"
+  "status": "Gone – auction date (Nov 11) passed"
  },
  {
   "address": "2716 S 24th St, Quincy, IL 62305",
@@ -2951,7 +2951,7 @@
   "type": "MLS – as-is duplex",
   "note": "Foreclosure-tagged side-by-side duplex, two 3/1 units. Sold strictly as-is, no contingencies, proof of funds required. Reduced from $59k. Only one estimate shown. Repair guess $15k. Listing page showed asking $59,000 on Oct 30 (was recorded at $53,100).",
   "spread": -21500,
-  "status": "Active",
+  "status": "Gone – pending (pending foreclosure sale status)",
   "foundDate": "2026-10-29"
  },
  {
@@ -5367,7 +5367,7 @@
   "note": "3BR/1BA colonial on ~1 acre, price cut by $10K. No value estimate shown, spread not calculated.",
   "foundDate": "2026-11-19",
   "spread": null,
-  "status": "Active"
+  "status": "Gone – sold 2026-11-24"
  },
  {
   "address": "164 4th Ave, Chickasaw, AL 36611",
@@ -6732,6 +6732,66 @@
   "note": "Avg estimate $21,442 (Quantarium $22,885). Thin margin; repair guess $10k.",
   "foundDate": "2026-12-05",
   "spread": -14991,
+  "status": "Active"
+ },
+ {
+  "address": "1606 S Lincoln St, Amarillo, TX 79102",
+  "url": "https://usdaproperties.com/property/tx/79102/7954254657/",
+  "price": 59900,
+  "value": 146500,
+  "valueSource": "Cotality (usdaproperties.com)",
+  "beds": null,
+  "baths": null,
+  "sqft": 1230,
+  "type": "MLS – investor special, sold as-is (gutted duplex)",
+  "note": "Gutted 1925 duplex, listed 2026-09-22 by Keller Williams Amarillo; sold AS IS, no cash-only wording but investor pitch. Single AVM (range $112.6k–$180.3k), so verify comps. Repair guess $40k.",
+  "foundDate": "2026-12-05",
+  "spread": 2650,
+  "status": "Active"
+ },
+ {
+  "address": "415 W Dale St, Oakland City, IN 47660",
+  "url": "https://global.bhhs.com/homes-for-sale/415-W-Dale-Street-Oakland-City-IN-47670-442521974",
+  "price": 25000,
+  "value": null,
+  "valueSource": null,
+  "beds": 1,
+  "baths": 1,
+  "sqft": 648,
+  "type": "MLS – as-is fixer, rental/investor",
+  "note": "1935 bungalow, needs repair and rehab; selling AS IS (MLS 202648368, Meeks Realty). No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-05",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "20506 Revere St, Detroit, MI 48234",
+  "url": "https://www.danberry.com/residential/mim/70570540/20506-revere-street-detroit-mi-48234",
+  "price": 32000,
+  "value": null,
+  "valueSource": null,
+  "beds": 4,
+  "baths": 1,
+  "sqft": 931,
+  "type": "MLS – cash only, as-is full gut, occupied",
+  "note": "Listed 2026-11-19 (MLS 70570540, eXp). Full-gut rehab; occupied by squatters/occupants, buyer handles removal; sight-unseen, no contingencies; $395 broker compliance fee. No value estimate, spread not calculated; verify comps and assignment terms.",
+  "foundDate": "2026-12-05",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "132 Maple St, Winnsboro, SC 29180",
+  "url": "https://thebettermoveteam.com/home-search/listings/4771500493174378521-132-Maple-Street",
+  "price": 35000,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 851,
+  "type": "MLS – cash only, strictly as-is fixer",
+  "note": "1972 build, listed 2026-10-20 (MLS 645350, Home Advantage Realty). No value estimate, spread not calculated; verify comps.",
+  "foundDate": "2026-12-05",
+  "spread": null,
   "status": "Active"
  }
 ]
