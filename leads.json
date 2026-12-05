@@ -6673,5 +6673,35 @@
   "foundDate": "2026-12-03",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "220 Elizabeth Ave, Osceola, AR 72370",
+  "url": "https://usdaproperties.com/property/ar/72370/7022152665/",
+  "price": 35000,
+  "value": 60971,
+  "valueSource": "Avg of Cotality, Quantarium, Collateral Analytics (usdaproperties.com); estimates range $35k-$86k",
+  "beds": 1,
+  "baths": 1,
+  "sqft": 1240,
+  "type": "MLS - cash buyers/investors, sold as-is, price reduced",
+  "note": "Listed 2026-10-01; roof replaced 2022, city water/sewer, proof of funds required. Quantarium estimate is only $35k, so verify comps. Repair guess $20k.",
+  "foundDate": "2026-12-05",
+  "spread": -12320,
+  "status": "Active"
+ },
+ {
+  "address": "2414 Hazelwood Ave, Saginaw, MI 48601",
+  "url": "https://crain-homes.com/home-search/listings/1083694385512998229-2414-Hazelwood-AVE",
+  "price": 17000,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 854,
+  "type": "MLS - strictly as-is, cash or FHA 203k, motivated seller",
+  "note": "1926 build; needs windows, electrical, counters, flooring, possible HVAC. Page updated Oct 17, confirm still available. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-05",
+  "spread": null,
+  "status": "Active"
  }
 ]
