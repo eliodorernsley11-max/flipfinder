@@ -6853,5 +6853,50 @@
   "foundDate": "2026-12-06",
   "spread": -16404,
   "status": "Active"
+ },
+ {
+  "address": "5476 Highway 638, Manchester, KY 40962",
+  "url": "https://usdaproperties.com/property/ky/40962/3111862794/",
+  "price": 31999,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1940,
+  "type": "MLS \u2013 investor special, strictly as-is, cash only",
+  "note": "Two-story on 1.05 ac, needs full renovation; well/septic. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-06",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "305 NW 3rd St, Casey, IL 62420",
+  "url": "https://www.coldwellbanker.com/il/casey/305-nw-3rd-st/lid-P00800000HKPKQZ2tUDZiNzq7mJIg1QojqffHEmY",
+  "price": 34000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1132,
+  "type": "MLS \u2013 investor opportunity, full rehab, cash/rehab financing",
+  "note": "Ranch with detached garage and workshop; needs full rehab. MLS 12807289 updated 2026-12-01. No value estimate, spread not calculated; verify comps.",
+  "foundDate": "2026-12-06",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "1806 Trawick Rd, Sandersville, GA 31082",
+  "url": "https://usdaproperties.com/property/ga/31082/6408420322/",
+  "price": 75000,
+  "value": 110199,
+  "valueSource": "Avg of Quantarium, Collateral Analytics, Cotality (usdaproperties.com); estimates $86k\u2013$150.7k",
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1224,
+  "type": "MLS \u2013 investor special, as-is, cash buyers only",
+  "note": "4BR/2BA on ~1 ac, significant repairs. Listed 2026-09-18. Estimates vary widely; verify comps. Repair guess $30k.",
+  "foundDate": "2026-12-06",
+  "spread": -27861,
+  "status": "Active"
  }
 ]
