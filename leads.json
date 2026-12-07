@@ -12,7 +12,7 @@
   "note": "1917 3BR/1BA with full basement and detached garage; listed 2026-10-13, agent owned. No value estimate on listing, so spread not calculated; verify comps.",
   "foundDate": "2026-11-17",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 under contract"
  },
  {
   "address": "2443 Collis Ave, Huntington, WV 25703",
@@ -851,7 +851,7 @@
   "type": "MLS",
   "note": "Fixer-upper. Seller notes roof is under 2 years old. Built 1952.",
   "spread": 4557,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-22"
  },
  {
@@ -2307,7 +2307,7 @@
   "note": "Bank-owned 1950 bungalow on 0.73 ac with 2-car detached garage and full basement; interior needs updating. Well and septic. Listed 9/29/26. Repair guess $35k.",
   "foundDate": "2026-10-28",
   "spread": 27183,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "616 Boyd St, Des Moines, IA 50313",
@@ -5652,7 +5652,7 @@
   "note": "1900 colonial, full basement; partially renovated (vinyl windows, fresh paint). Active on Zillow ~62 days. Zestimate not shown, spread not calculated; verify comps.",
   "foundDate": "2026-11-24",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 under contract"
  },
  {
   "address": "137 W Norman Ave, Dayton, OH 45405",
@@ -6732,7 +6732,7 @@
   "note": "Avg estimate $21,442 (Quantarium $22,885). Thin margin; repair guess $10k.",
   "foundDate": "2026-12-05",
   "spread": -14991,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "1606 S Lincoln St, Amarillo, TX 79102",
@@ -6807,7 +6807,7 @@
   "note": "1910 colonial, listed 2026-11-16 (MLS 5261134, Tarter Realty); needs significant work throughout; sold as-is, cash only. No value estimate on listing, spread not calculated; verify comps.",
   "foundDate": "2026-12-06",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 under contract"
  },
  {
   "address": "19408 Goulburn St, Detroit, MI 48205",
@@ -7212,6 +7212,126 @@
   "note": "Putnam Co. Handyman special on 1+ acre, new septic. Listed 2026-05-26. Estimates range $91k\u2013$166k. Repair guess $20k.",
   "foundDate": "2026-12-07",
   "spread": -3915,
+  "status": "Active"
+ },
+ {
+  "address": "205 E Eastern Ave, L'Anse, MI 49946",
+  "url": "https://usdaproperties.com/property/mi/49946/3095999762/",
+  "price": 69900,
+  "value": 150390,
+  "valueSource": "Avg of Quantarium, Collateral Analytics, Cotality (usdaproperties.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1011,
+  "type": "MLS \u2013 renovation project, sweat equity",
+  "note": "Baraga Co. (Upper Peninsula). Interior ready for remodel: all flooring removed, bathroom completely gutted; exterior siding, roof and windows appear good. Vacant ~3 yrs, likely not properly winterized. Listed 2026-10-02 by Up North Realty. Estimates range $116k\u2013$178k. Repair guess $35k.",
+  "foundDate": "2026-12-07",
+  "spread": 373,
+  "status": "Active"
+ },
+ {
+  "address": "306 E Pike St, Vevay, IN 47043",
+  "url": "https://usdaproperties.com/property/in/47043/4847275953/",
+  "price": 67500,
+  "value": 131144,
+  "valueSource": "Avg of Quantarium, Cotality (usdaproperties.com)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1792,
+  "type": "MLS \u2013 investor special, fixer-upper",
+  "note": "Switzerland Co. 'Investors Special' 1860 Victorian fixer-upper; description says 3-4 bedrooms (header shows 2); two inoperable fireplaces, hardwood floors, fenced yard. Listed 2026-09-29 by River Ridge Realtors. Estimates split widely (Quantarium $168k vs Cotality $94k), so verify comps. Repair guess $25k.",
+  "foundDate": "2026-12-07",
+  "spread": -699,
+  "status": "Active"
+ },
+ {
+  "address": "39150 Jewett Scio Rd, Jewett, OH 43986",
+  "url": "https://usdaproperties.com/property/oh/43986/9615127408/",
+  "price": 49000,
+  "value": 83180,
+  "valueSource": "Avg of Collateral Analytics, Quantarium (usdaproperties.com)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 832,
+  "type": "MLS \u2013 fixer-upper",
+  "note": "Harrison Co., eastern Ohio. Small fixer-upper on almost an acre with 4-vehicle carport, sun porch and mudroom; needs upgrades; could be a rental or flip. Well/septic, oil heat. Listed 2026-10-13 by Sulek & Experts Real Estate. Repair guess $15k.",
+  "foundDate": "2026-12-07",
+  "spread": -5774,
+  "status": "Active"
+ },
+ {
+  "address": "1324 Center St, Portsmouth, OH 45662",
+  "url": "https://usdaproperties.com/property/oh/45662/4252569290/",
+  "price": 27000,
+  "value": 52159,
+  "valueSource": "Avg of Cotality, Collateral Analytics, Quantarium (usdaproperties.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1420,
+  "type": "MLS \u2013 fixer-upper, investor",
+  "note": "Scioto Co., southern Ohio. 'Attention investors!' 3BR fixer-upper with front porch and storage shed; needs some TLC. Listed 2026-09-30 by Advantage Plus Realty. Estimates range $40k\u2013$71k. Repair guess $15k.",
+  "foundDate": "2026-12-07",
+  "spread": -5489,
+  "status": "Active"
+ },
+ {
+  "address": "403 W Wood St, West Union, WV 26456",
+  "url": "https://usdaproperties.com/property/wv/26456/3648049090/",
+  "price": 24900,
+  "value": 57082,
+  "valueSource": "Avg of Collateral Analytics, Cotality, Quantarium (usdaproperties.com)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 892,
+  "type": "MLS \u2013 renovation project, sold in current condition",
+  "note": "Doddridge Co. Older 1910 home requiring extensive renovation, sold in current condition; adjoining vacant lot at 401 W Wood St included (two parcels). Listed 2026-09-28. Repair guess $25k.",
+  "foundDate": "2026-12-07",
+  "spread": -9943,
+  "status": "Active"
+ },
+ {
+  "address": "653 3rd Ave, Gallipolis, OH 45631",
+  "url": "https://usdaproperties.com/property/oh/45631/4528779716/",
+  "price": 39000,
+  "value": 78395,
+  "valueSource": "Avg of Cotality, Collateral Analytics, Quantarium (usdaproperties.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1042,
+  "type": "MLS \u2013 investment opportunity, as-is, cash/rehab loans",
+  "note": "Gallia Co., southern Ohio. Taken down to the studs, blank slate for an investor; sold AS-IS, cash or rehab loans only. Seller also offers 651 3rd Ave (next door) and 714 3rd Ave (across the street). Listed 2026-09-18 by The Angie Zimmerman Realty Group. Estimates split widely ($40k\u2013$105k), so verify comps. Repair guess $40k.",
+  "foundDate": "2026-12-07",
+  "spread": -24124,
+  "status": "Active"
+ },
+ {
+  "address": "3363 E 134th St, Cleveland, OH 44120",
+  "url": "https://usdaproperties.com/property/oh/44120/3911874537/",
+  "price": 47300,
+  "value": 82000,
+  "valueSource": "Avg of Collateral Analytics, Cotality (usdaproperties.com)",
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2256,
+  "type": "MLS \u2013 duplex, fire damage, complete rehab",
+  "note": "Two-family duplex (2 units, 2BR/1BA each) with extensive fire and smoke damage, mainly on first level; pitched to experienced investors/contractors; full basement. Listed 2026-08-08 by BHHS Stouffer Realty. Estimates split widely (Collateral Analytics $118k vs Cotality $46k), so verify comps. Repair guess $40k.",
+  "foundDate": "2026-12-07",
+  "spread": -29900,
+  "status": "Active"
+ },
+ {
+  "address": "817 Faulkner Ave, Dayton, OH 45402",
+  "url": "https://www.coldwellbanker.com/oh/dayton/817-faulkner-ave/lid-P00800000HJTEQLcNgm8VennyWuAJLaldQSzAc8g",
+  "price": 50000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1430,
+  "type": "MLS \u2013 gutted to studs, sold as-is",
+  "note": "1910 two-story gutted to the studs and prepped for renovation; newer roof, sheeting, windows, exterior doors and updated electrical already done; Hardie plank siding ready to paint. Active, listed Oct 26, 2026 (MLS 971932). Not stated cash-only. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-07",
+  "spread": null,
   "status": "Active"
  }
 ]
