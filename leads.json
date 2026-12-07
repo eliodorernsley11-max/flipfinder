@@ -461,7 +461,7 @@
   "type": "MLS",
   "note": "Investor special, as-is, cash only. Built 1904.",
   "spread": -20005,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-21"
  },
  {
@@ -1481,7 +1481,7 @@
   "type": "MLS \u2013 townhome",
   "note": "Needs renovating, flippers welcome. Listing warns not to enter the garage. Built 1925. Repair guess $30k.",
   "spread": 1585,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-23"
  },
  {
@@ -1617,7 +1617,7 @@
   "note": "Listed as an 'Investor special!' in the Cathedral District near downtown Saginaw. No condition details. Built 1916. Repair guess $25k.",
   "foundDate": "2026-10-23",
   "spread": -388,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "1919 Parkman Rd NW, Warren, OH 44485",
@@ -2441,7 +2441,7 @@
   "type": "MLS \u2013 as-is",
   "note": "Corner lot with big trees. House needs work, sold as-is with no owner repairs. Only one AVM, so verify value with comps. Listed 10/7/26. Repair guess $25k.",
   "spread": 1730,
-  "status": "Active",
+  "status": "Gone \u2013 under contract",
   "foundDate": "2026-10-28"
  },
  {
@@ -2546,7 +2546,7 @@
   "type": "MLS \u2013 as-is",
   "note": "Offered as-is; garage/workshop, sheds and pool. Estimates disagree a lot (Quantarium $66k vs Collateral Analytics $186k), so verify comps. Check flood zone. Listed 9/19/26. Repair guess $20k.",
   "spread": 6811,
-  "status": "Active",
+  "status": "Gone \u2013 under contract",
   "foundDate": "2026-10-29"
  },
  {
@@ -2981,7 +2981,7 @@
   "type": "MLS \u2013 as-is",
   "note": "Price reduced, sold as-is. New breaker boxes, furnace serviced, kitchen and interior need updating. Built 1924. Repair guess $15k.",
   "spread": -18336,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-29"
  },
  {
@@ -3986,7 +3986,7 @@
   "type": "MLS \u2013 as-is",
   "note": "Ranch 3/1 with full basement and detached 2-car garage, sold as-is. Estimates $56k\u2013$80k. Repair guess $20k; thin spread.",
   "spread": -9876,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-31"
  },
  {
@@ -4151,7 +4151,7 @@
   "type": "MLS \u2013 motivated seller, needs renovation",
   "note": "Motivated seller; 1870 4/1, ~1,750 sqft, needs renovation before occupancy. Estimates $112k\u2013$129k. Repair guess $45k.",
   "spread": 3387,
-  "status": "Active",
+  "status": "Gone \u2013 under contract",
   "foundDate": "2026-11-01"
  },
  {
@@ -4632,7 +4632,7 @@
   "note": "1961 2-bed/1-bath sold as-is, pitched to investors. Estimates $64.5k\u2013$92k (avg $79.5k). Repair guess $20k (condition not detailed).",
   "foundDate": "2026-11-02",
   "spread": 5653,
-  "status": "Active"
+  "status": "Gone \u2013 under contract"
  },
  {
   "address": "641 Thompson Ave, Clairton, PA 15025",
@@ -5322,7 +5322,7 @@
   "note": "1905 2BR/1BA, updated panel and sewer line; listed 2026-10-25. No value estimate on listing, spread not calculated.",
   "foundDate": "2026-11-18",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "220 Oak St, Iron City, TN 38463",
@@ -5337,7 +5337,7 @@
   "note": "1955 1BR/1BA, price cut from $32.5k to $27k; listed 2026-10-07. No value estimate on listing, spread not calculated.",
   "foundDate": "2026-11-18",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "3446 E 50th St, Cleveland, OH 44127",
@@ -5442,7 +5442,7 @@
   "note": "Needs full renovation. No value estimate shown, spread not calculated.",
   "foundDate": "2026-11-21",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 listing page 404 (removed)"
  },
  {
   "address": "626 Todd Ave, Ellwood City, PA 16117",
@@ -5487,7 +5487,7 @@
   "note": "Bath needs renovation, flooring needs replacing; buyer clears contents. Thin margin. Repair guess $15k.",
   "foundDate": "2026-11-22",
   "spread": -24461,
-  "status": "Active"
+  "status": "Gone \u2013 under contract"
  },
  {
   "address": "1033 Scott Center Rd, Susquehanna, PA 18847",
@@ -5502,7 +5502,7 @@
   "note": "2 acres, 2-car garage. Estimates conflict wildly (\\$34k vs \\$168k), verify comps. Repair guess $25k.",
   "foundDate": "2026-11-22",
   "spread": -4938,
-  "status": "Active"
+  "status": "Gone \u2013 closed/sold"
  },
  {
   "address": "558 Palmer St, Middleport, OH 45760",
@@ -5787,7 +5787,7 @@
   "note": "Listed 2026-10-22 at $100,000; 0.5 ac lot. Listing says full top-to-bottom renovation needed, cash or hard money terms. Single value estimate ($150.5k\u2013$203.3k range), so verify comps. Repair guess $40k.",
   "foundDate": "2026-11-25",
   "spread": -15117,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "13111 Manor, Detroit, MI 48238",
@@ -5922,7 +5922,7 @@
   "note": "Page shows Active. No value estimate on listing; verify comps.",
   "foundDate": "2026-11-26",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 under contract"
  },
  {
   "address": "112 N Main St, Bloomdale, OH 44817",
@@ -6462,7 +6462,7 @@
   "note": "0.29 ac, town water/sewer; listed 2026-03-22. Asking above estimate. Repair guess $15k.",
   "foundDate": "2026-12-01",
   "spread": -31052,
-  "status": "Active"
+  "status": "Gone \u2013 closed/sold"
  },
  {
   "address": "400 SE 3rd St, Geary, OK 73040",
@@ -6867,7 +6867,7 @@
   "note": "Two-story on 1.05 ac, needs full renovation; well/septic. No value estimate on listing, spread not calculated; verify comps.",
   "foundDate": "2026-12-06",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 under contract"
  },
  {
   "address": "305 NW 3rd St, Casey, IL 62420",
@@ -7002,6 +7002,216 @@
   "note": "Cash sale only, proof of funds, no contingencies, drive-by only; needs large cleanout (repair guess $20k). Auction buyer premium, confirm assignability. MLS 1197563666, listed Dec 4, 2026. No value estimate on listing, spread not calculated; verify comps and assignment terms.",
   "foundDate": "2026-12-07",
   "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "342 East St, Gratiot, OH 43740",
+  "url": "https://usdaproperties.com/property/oh/43740/3297223838/",
+  "price": 75000,
+  "value": 186822,
+  "valueSource": "Avg of Cotality, Quantarium (usdaproperties.com)",
+  "beds": 2,
+  "baths": 2,
+  "sqft": 1386,
+  "type": "MLS \u2013 auction, as-is, proof of funds",
+  "note": "Licking/Muskingum area (~40 mi E of Columbus). Sold as-is, condition unknown, may include debris/defects or flood zone; high bidder must show proof of funds within 24 hrs. Listed 2026-08-03 by Bang Realty. Auction terms, so confirm assignability before offering. Repair guess $30k.",
+  "foundDate": "2026-12-07",
+  "spread": 25775,
+  "status": "Active"
+ },
+ {
+  "address": "14 W Main St, Donnelsville, OH 45319",
+  "url": "https://usdaproperties.com/property/oh/45319/3417860940/",
+  "price": 70000,
+  "value": 150672,
+  "valueSource": "Avg of Cotality, Quantarium (usdaproperties.com)",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 2358,
+  "type": "MLS \u2013 project home, needs TLC",
+  "note": "Clark Co., ~20 mi NE of Dayton. 'Looking for your next project', needs love and TLC; detached 2-car garage. Listed 2026-10-26. Estimates split widely (Cotality $216k vs Quantarium $85k), so verify comps. Repair guess $25k.",
+  "foundDate": "2026-12-07",
+  "spread": 10470,
+  "status": "Active"
+ },
+ {
+  "address": "6 W State Road 58, Edwardsport, IN 47528",
+  "url": "https://usdaproperties.com/property/in/47528/4704160854/",
+  "price": 54900,
+  "value": 148460,
+  "valueSource": "Avg of Cotality, Quantarium (usdaproperties.com)",
+  "beds": 5,
+  "baths": 3,
+  "sqft": 2514,
+  "type": "MLS \u2013 investor/flipper opportunity",
+  "note": "Pitched to investors, flippers and landlords; needs updates and improvements. Listed 2026-09-11, price cut from $64,900. Listed by BHGRE Gold Key. Repair guess $40k.",
+  "foundDate": "2026-12-07",
+  "spread": 9022,
+  "status": "Active"
+ },
+ {
+  "address": "306 S Main St, Columbus Grove, OH 45830",
+  "url": "https://usdaproperties.com/property/oh/45830/3978193698/",
+  "price": 67900,
+  "value": 139117,
+  "valueSource": "Avg of Cotality, Quantarium, Collateral Analytics (usdaproperties.com)",
+  "beds": 4,
+  "baths": 1,
+  "sqft": 1788,
+  "type": "MLS \u2013 fixer-upper",
+  "note": "Putnam Co. 4BR fixer-upper; roughed-in plumbing for 2nd bath, 2 electric meters (duplex conversion potential), 2-car detached garage. Listed 2026-09-18. Estimates range $91k\u2013$168k. Repair guess $25k.",
+  "foundDate": "2026-12-07",
+  "spread": 4482,
+  "status": "Active"
+ },
+ {
+  "address": "451 Ash St, Central City, PA 15926",
+  "url": "https://usdaproperties.com/property/pa/15926/4876009401/",
+  "price": 29900,
+  "value": 77751,
+  "valueSource": "Avg of Quantarium, Collateral Analytics, Cotality (usdaproperties.com)",
+  "beds": 4,
+  "baths": 1,
+  "sqft": 1482,
+  "type": "MLS \u2013 handyman special, sold as-is",
+  "note": "Somerset Co. (near Johnstown). Handyman special needing finishing work, sold as-is. Listed 2026-08-03. Repair guess $20k.",
+  "foundDate": "2026-12-07",
+  "spread": 4526,
+  "status": "Active"
+ },
+ {
+  "address": "118 W 4th St, Bicknell, IN 47512",
+  "url": "https://usdaproperties.com/property/in/47512/4277368079/",
+  "price": 58500,
+  "value": 125388,
+  "valueSource": "Avg of Cotality, Collateral Analytics, Quantarium (usdaproperties.com)",
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2108,
+  "type": "MLS \u2013 needs TLC/updating, investor opportunity",
+  "note": "Needs TLC and updating; roof ~3 yrs old; pitched to investors/renovators. Listed 2026-09-01. Repair guess $25k.",
+  "foundDate": "2026-12-07",
+  "spread": 4272,
+  "status": "Active"
+ },
+ {
+  "address": "2924 Rocket Boys Dr, Squire, WV 24884",
+  "url": "https://usdaproperties.com/property/wv/24884/9217773620/",
+  "price": 30000,
+  "value": 69000,
+  "valueSource": "Collateral Analytics (usdaproperties.com)",
+  "beds": null,
+  "baths": null,
+  "sqft": null,
+  "type": "MLS \u2013 cash only, flipper special",
+  "note": "Aimed at flippers; per seller cash only, no rent-to-own. Near ATV trails. Listed 2026-03-27. Single estimate only. Repair guess $15k.",
+  "foundDate": "2026-12-07",
+  "spread": 3300,
+  "status": "Active"
+ },
+ {
+  "address": "10185 Coal River Rd, Seth, WV 25209",
+  "url": "https://usdaproperties.com/property/wv/25209/3640074789/",
+  "price": 28000,
+  "value": 61800,
+  "valueSource": "Cotality (usdaproperties.com)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1408,
+  "type": "MLS \u2013 sold as-is",
+  "note": "Sold as-is, recently cleaned out inside and out. Listed 2026-07-16. Single estimate only. Repair guess $12k.",
+  "foundDate": "2026-12-07",
+  "spread": 3260,
+  "status": "Active"
+ },
+ {
+  "address": "113 Wehe Ter, Pomeroy, OH 45769",
+  "url": "https://usdaproperties.com/property/oh/45769/3518719943/",
+  "price": 49000,
+  "value": 100693,
+  "valueSource": "Avg of Cotality, Quantarium, Collateral Analytics (usdaproperties.com)",
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2244,
+  "type": "MLS \u2013 needs TLC",
+  "note": "Meigs Co. 3-story home, needs TLC; dead-end street. Listed 2026-07-13. Estimates range $50k\u2013$128k. Repair guess $20k.",
+  "foundDate": "2026-12-07",
+  "spread": 1485,
+  "status": "Active"
+ },
+ {
+  "address": "204 Linden St, Gassaway, WV 26624",
+  "url": "https://usdaproperties.com/property/wv/26624/4682837185/",
+  "price": 43500,
+  "value": 85680,
+  "valueSource": "Avg of Cotality, Collateral Analytics, Quantarium (usdaproperties.com)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": null,
+  "type": "MLS \u2013 needs TLC, investment opportunity",
+  "note": "Needs TLC; city water/sewer, gas, 5 min to I-79. Listed 2026-10-05. Estimates range $63k\u2013$116k. Repair guess $15k.",
+  "foundDate": "2026-12-07",
+  "spread": 1476,
+  "status": "Active"
+ },
+ {
+  "address": "58 Sandusky St, Plymouth, OH 44865",
+  "url": "https://usdaproperties.com/property/oh/44865/3048119448/",
+  "price": 60000,
+  "value": 135404,
+  "valueSource": "Avg of Cotality, Collateral Analytics, Quantarium (usdaproperties.com)",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1845,
+  "type": "MLS \u2013 requires renovation, cash/reno financing",
+  "note": "Richland/Huron Co. Requires renovation, sold in current condition; liability waiver required to enter; cash or renovation financing suggested. Listed 2026-08-03. Estimates range $62k\u2013$178k. Repair guess $35k.",
+  "foundDate": "2026-12-07",
+  "spread": -217,
+  "status": "Active"
+ },
+ {
+  "address": "10 High St, Chauncey, OH 45719",
+  "url": "https://usdaproperties.com/property/oh/45719/4964650771/",
+  "price": 35000,
+  "value": 69427,
+  "valueSource": "Avg of Cotality, Quantarium, Collateral Analytics (usdaproperties.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1092,
+  "type": "MLS \u2013 sold as-is",
+  "note": "Athens Co. 'Priced to sell', sold as-is. Listed 2026-11-11. Estimates range $40k\u2013$104k. Repair guess $15k.",
+  "foundDate": "2026-12-07",
+  "spread": -1401,
+  "status": "Active"
+ },
+ {
+  "address": "112 S Elm St, Tionesta, PA 16353",
+  "url": "https://usdaproperties.com/property/pa/16353/4535318407/",
+  "price": 48500,
+  "value": 87004,
+  "valueSource": "Avg of Cotality, Quantarium (usdaproperties.com)",
+  "beds": 1,
+  "baths": 2,
+  "sqft": 1000,
+  "type": "MLS \u2013 needs TLC, cash/strong buyers",
+  "note": "Forest Co. Ready for some TLC; strong conventional or cash buyers only. Listed 2026-10-27. Repair guess $15k.",
+  "foundDate": "2026-12-07",
+  "spread": -2597,
+  "status": "Active"
+ },
+ {
+  "address": "5850 Road 24, Continental, OH 45831",
+  "url": "https://usdaproperties.com/property/oh/45831/4894880336/",
+  "price": 69900,
+  "value": 122836,
+  "valueSource": "Avg of Cotality, Quantarium, Collateral Analytics (usdaproperties.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1257,
+  "type": "MLS \u2013 handyman special",
+  "note": "Putnam Co. Handyman special on 1+ acre, new septic. Listed 2026-05-26. Estimates range $91k\u2013$166k. Repair guess $20k.",
+  "foundDate": "2026-12-07",
+  "spread": -3915,
   "status": "Active"
  }
 ]
