@@ -2037,7 +2037,7 @@
   "note": "Brick duplex, two units plus detached 2-car garage; tenants in place (do not disturb). Sold as-is, needs cosmetic updates. AVMs spread wide ($60k\u2013$112k). Repair guess $15k.",
   "foundDate": "2026-10-27",
   "spread": -5812,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "1142 Reeder Ave, Johnstown, PA 15905",
@@ -5382,7 +5382,7 @@
   "note": "1989 3BR/1BA fixer-upper cottage, probate sale subject to court approval. No value estimate shown, spread not calculated.",
   "foundDate": "2026-11-20",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 pending"
  },
  {
   "address": "158 Hylton Loop Rd, Coal City, WV 25823",
@@ -5742,7 +5742,7 @@
   "note": "1922 home, 4,356 sf lot; 76 days on Zillow. Listing says 'gain instant equity'; Zillow shows no Zestimate, so spread not calculated; verify comps and confirm still active (page has no explicit status; text mentions an old Sept 13 offer deadline).",
   "foundDate": "2026-11-24",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 under contract"
  },
  {
   "address": "13511 Kelso Ave, Cleveland, OH 44110",
@@ -6627,7 +6627,7 @@
   "note": "Single-story on 7,000 sq ft double lot; newer roof (2022), needs siding, fascia, trim, water heater. Listed 2026-09-01. No value estimate on listing, so spread not calculated; verify comps.",
   "foundDate": "2026-12-03",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "608 McCready Ave, Cadiz, OH 43907",
@@ -7632,6 +7632,81 @@
   "note": "Montgomery Co. 1929 3BR/1BA, about 1,300 sq ft, unfinished basement. Mid-renovation: renovation materials convey, including appliances, kitchen cabinets, light fixtures and a front door not yet installed. Sold as-is. Listed 2026-11-27. Source listing status Active; page loads. Estimates Cotality $83,100 / Quantarium $63,231 / Collateral Analytics $96,000; estimates disagree. Repair guess $25k.",
   "foundDate": "2026-12-08",
   "spread": -18356,
+  "status": "Active"
+ },
+ {
+  "address": "2515 12th St, Alexandria, LA 71302",
+  "url": "https://www.coldwellbanker.com/la/alexandria/2515-12th-st/lid-P00800000HLOCNhkZAwJNnJYc8fRsMDgR2ElnpvC",
+  "price": 12500,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1108,
+  "type": "MLS \u2013 fixer-upper, cash only, sold as-is",
+  "note": "Rapides Parish 1958 2BR/1BA, 1,108 sq ft. Fixer-upper; renovations were started but not completed. Cash only. Sold as-is. No lockbox. Owner will not seller finance. Page shows Active; added 7 days ago, last updated Dec 8, 2026, 3:21 PM. MLS 000EWC. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-08",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "14641 San Juan Dr, Detroit, MI 48238",
+  "url": "https://www.atproperties.com/20261090055/14641-san-juan-drive-detroit-michigan-48238-realcomp",
+  "price": 29000,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1.5,
+  "sqft": 768,
+  "type": "MLS \u2013 fixer-upper, full rehab, cash only, as-is",
+  "note": "Wayne Co. 1924 brick bungalow in Chalfonte, 2BR/1.5BA, 768 sq ft. Work has been started but not completed; home needs full rehab and is sold strictly as-is, where-is. Cash only. Listing banner shows Price Change and the page is still offered for sale (schema InStock). Page loads. MLS 20261090055. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-08",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "807 E Willard St, Philadelphia, PA 19134",
+  "url": "https://www.coldwellbankerhomes.com/pa/philadelphia/807-e-willard-st/pid_74634003/",
+  "price": 49999,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1140,
+  "type": "MLS \u2013 cash only, needs renovation, as-is",
+  "note": "Philadelphia 1920 townhome, 3BR/1BA, 1,140 sq ft. Cash only. Property needs renovation and is sold in as-is condition. Price is firm. Status Active; listed Nov 5, 2026; 33 days on market; listing updated 12/7/2026. MLS PAPH2688338. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-08",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "204 Union St, Elkhart, IN 46516",
+  "url": "https://www.lakehouse.com/204-union-st-elkhart-indiana-46516-p5372659.html",
+  "price": 73900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1630,
+  "type": "MLS \u2013 investor alert, cash-only, as-is, light rehab",
+  "note": "Elkhart Co. 1900 3BR/1BA, 1,630 sq ft, 0.2-acre lot, large detached garage. Investor alert; listing says a light rehab could make it a home, rental, or flip. Seller is accepting cash-only, AS-IS offers from buyers prepared to close quickly. Listing Status Active; added Nov 27, 2026; last refreshed Dec 8, 2026. MLS 202648156. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-08",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "18299 Five Points St, Redford, MI 48240",
+  "url": "https://www.coldwellbanker.com/mi/redford/18299-five-points-st/lid-P00800000HLKxfniw6AY70ZWrUfghFy8gLU8wtWs",
+  "price": 75000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 900,
+  "type": "MLS \u2013 renovation, sold as-is, cash offers only",
+  "note": "Wayne Co. 1949 bungalow, 3BR/1BA, 900 sq ft. Needs a new roof and windows, foundation and garage repairs, and interior updates. Sold as-is. Cash offers only. Page shows Active; added 7 days ago; price reduced $10,000. MLS 20261095559. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-08",
+  "spread": null,
   "status": "Active"
  }
 ]
