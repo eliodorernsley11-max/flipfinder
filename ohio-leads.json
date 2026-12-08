@@ -6462,5 +6462,53 @@
   "status": "Active",
   "foundDate": "2026-12-08",
   "metro": "Dayton"
+ },
+ {
+  "address": "9233 Washington St, Romulus, MI 48174",
+  "url": "https://www.danberry.com/residential/mim/61051660/9233-washington-street-romulus-mi-48174",
+  "price": 85000,
+  "value": null,
+  "valueSource": "No value estimate on listing",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 864,
+  "type": "MLS \u2013 wholesale assignment, full renovation, sold as-is",
+  "note": "Wayne Co., southeast Michigan near Detroit Metro Airport. 1968 brick ranch, 3BR/1BA, 864 sq ft, basement, detached 2-car garage. Two bedrooms were opened into one larger space; original 3-bedroom layout can be restored. Full renovation needed: kitchen, bathroom, ceilings, walls, flooring; garage roof work. Sold AS IS. Listing says the broker holds a contractual equitable interest and the closing will be by contract assignment or double closing, with preference for assignment. Listed 2026-12-08 (MLS 61051660), price reduced, status Active. Page loads. No value estimate on listing, spread not calculated; verify comps.",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-08",
+  "metro": "Detroit"
+ },
+ {
+  "address": "14641 San Juan Dr, Detroit, MI 48238",
+  "url": "https://www.atproperties.com/20261090055/14641-san-juan-drive-detroit-michigan-48238-realcomp",
+  "price": 29000,
+  "value": null,
+  "valueSource": "No value estimate on listing",
+  "beds": 2,
+  "baths": 1.5,
+  "sqft": 768,
+  "type": "MLS \u2013 fixer-upper, full rehab, cash only, as-is",
+  "note": "Wayne Co. 1924 brick bungalow in Chalfonte, 2BR/1.5BA, 768 sq ft. Work has been started but not completed; home needs full rehab and is sold strictly as-is, where-is. Cash only. Listing banner shows Price Change and the page is still offered for sale. Page loads. MLS 20261090055. No value estimate on listing, spread not calculated; verify comps.",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-08",
+  "metro": "Detroit"
+ },
+ {
+  "address": "18299 Five Points St, Redford, MI 48240",
+  "url": "https://www.coldwellbanker.com/mi/redford/18299-five-points-st/lid-P00800000HLKxfniw6AY70ZWrUfghFy8gLU8wtWs",
+  "price": 75000,
+  "value": null,
+  "valueSource": "No value estimate on listing",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 900,
+  "type": "MLS \u2013 renovation, sold as-is, cash offers only",
+  "note": "Wayne Co. 1949 bungalow, 3BR/1BA, 900 sq ft. Needs a new roof and windows, foundation and garage repairs, and interior updates. Sold as-is. Cash offers only. Page shows Active; added 7 days ago; price reduced $10,000. MLS 20261095559. No value estimate on listing, spread not calculated; verify comps.",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-08",
+  "metro": "Detroit"
  }
 ]
