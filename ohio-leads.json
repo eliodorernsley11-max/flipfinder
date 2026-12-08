@@ -667,7 +667,7 @@
   "type": "MLS \u2013 Single Family",
   "note": "Vacant; roof ~3 yrs, new furnace, French drain. Needs cosmetic work (flooring, paint, patching, small basement wall and siding repair). Price cut from $109,000. Repair guess $15k.",
   "spread": 1088,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-28",
   "metro": "Pittsburgh"
  },
@@ -1003,7 +1003,7 @@
   "type": "MLS \u2013 Multi Family",
   "note": "Sayler Park 2-unit, sold as-is; cash or FHA rehab loan. Repair guess $40k.",
   "spread": -4363,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-27",
   "metro": "Cincinnati"
  },
@@ -1115,7 +1115,7 @@
   "type": "MLS \u2013 Single Family",
   "note": "Cleveland 44112. Listing says \"Investor Special. As-is purchase. Cash only!\" AVMs vary ($12k\u2013$43k), so check comps. Repair guess $10k.",
   "spread": -5555,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-29",
   "metro": "Cleveland"
  },
@@ -1243,7 +1243,7 @@
   "type": "MLS \u2013 Single Family",
   "note": "Leechburg. Investor Special on a corner lot; new metal roof (~5 yrs), kitchen started, materials stay. 3 AVMs agree (~$74k\u2013$77k). Price cut from $75,000. Repair guess $20k.",
   "spread": -7332,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-29",
   "metro": "Pittsburgh"
  },
@@ -1387,7 +1387,7 @@
   "type": "MLS \u2013 Single Family",
   "note": "Price reduced; \"attention investors\", sold as-is, seller makes no repairs. 5 bed converted from multi-family; needs basement steps. Listing says a novation agreement is already in place, so confirm the contract can be assigned. Repair guess $10k.",
   "spread": -8717,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-11-03",
   "metro": "Akron"
  },
@@ -1659,7 +1659,7 @@
   "type": "MLS \u2013 Single Family",
   "note": "Pitched to investors, needs cosmetic upgrades. Newer roof. Repair guess $15k.",
   "spread": -12403,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-22",
   "metro": "Pittsburgh"
  },
@@ -1995,7 +1995,7 @@
   "type": "MLS \u2013 Single Family",
   "note": "Ohio side, across from Weirton WV. Sold as-is. Repair guess $20k.",
   "spread": -17877,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-22",
   "metro": "WV Panhandle"
  },
@@ -2171,7 +2171,7 @@
   "type": "MLS \u2013 Single Family",
   "note": "Westmoreland Co. 4 bed with detached garage; needs updates, pitched to investors/renovators. Repair guess $20k.",
   "spread": -19456,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-26",
   "metro": "Pittsburgh"
  },
@@ -2715,7 +2715,7 @@
   "type": "MLS \u2013 Multi Family",
   "note": "Total-rehab duplex; listing says it needs everything. Repair guess $45k.",
   "spread": -28550,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-27",
   "metro": "Cleveland"
  },
@@ -3099,7 +3099,7 @@
   "type": "MLS \u2013 Single Family",
   "note": "Investor special needing full renovation; sold AS-IS, seller makes no repairs. Estimates $56.3k / $47k / $85.5k \u2014 verify comps. Repair guess $35k.",
   "spread": -45856,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-11-05",
   "metro": "Cleveland"
  },
@@ -5227,7 +5227,7 @@
   "type": "Multi-unit (SFH + duplex, 3 units)",
   "note": "Investor special, cash-only, strictly as-is. Half acre, SFH plus duplex (newer 2024 roof on duplex). AVMs range widely ($39k-$95k). Repair guess $30k.",
   "spread": -21586,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-11-28",
   "metro": "Pittsburgh"
  },
@@ -5947,7 +5947,7 @@
   "type": "MLS \u2013 investor special, as-is",
   "note": "Investor special, sold strictly as-is, fix-and-flip; Hill District. Does not say cash-only. MLS 1785135. No value estimate on listing, spread not calculated; verify comps.",
   "spread": null,
-  "status": "Active",
+  "status": "Gone \u2013 pending",
   "foundDate": "2026-12-04",
   "metro": "Pittsburgh"
  },
@@ -6107,7 +6107,7 @@
   "type": "MLS \u2013 partially renovated, as-is cash only",
   "note": "Sold as-is, cash only, no seller financing; partial renovation done, needs kitchen, furnace, water heater. Two parcels. 64 days on market. MLS 10012981. No value estimate; spread not calculated; verify comps and assignment terms.",
   "spread": null,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-12-06",
   "metro": "Toledo"
  },
@@ -6299,7 +6299,7 @@
   "type": "MLS \u2013 needs rehab, sold as-is",
   "note": "Oakland Co. Listed 2026-10-22, 51% below avg estimate. Needs rehab, sold AS-IS. Listed by National Realty Centers. Repair guess $25k.",
   "spread": 1206,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-12-07",
   "metro": "Detroit"
  },
@@ -6382,5 +6382,53 @@
   "status": "Active",
   "foundDate": "2026-12-07",
   "metro": "Dayton"
+ },
+ {
+  "address": "606 E Long Ave, New Castle, PA 16101",
+  "url": "https://usdaproperties.com/property/pa/16101/3860671651/",
+  "price": 20000,
+  "value": 52453,
+  "valueSource": "Avg of Cotality, Collateral Analytics, Quantarium (usdaproperties.com); estimates $40.9k\u2013$64k",
+  "beds": 2,
+  "baths": 1.0,
+  "sqft": 1200,
+  "type": "MLS \u2013 vacant, needs work, sold as-is",
+  "note": "Lawrence Co., PA (Youngstown area). Vacant 1920 home, ~1,200 sq ft; not renovated in recent years; downstairs ceiling water stains and some laminate flooring water damage; roof 2010, furnace 2012, water heater 2015. Price cut from $55,000 (listed 2026-10-02) to $39,900, $24,900, now $20,000. Listed by The Greene Realty Group. Repair guess $15k.",
+  "spread": 1717,
+  "status": "Active",
+  "foundDate": "2026-12-08",
+  "metro": "Youngstown"
+ },
+ {
+  "address": "942 Nela View Rd, Cleveland Heights, OH 44112",
+  "url": "https://usdaproperties.com/property/oh/44112/3785514470/",
+  "price": 79000,
+  "value": 149541,
+  "valueSource": "Avg of Quantarium, Collateral Analytics, Cotality (usdaproperties.com); estimates $134.9k\u2013$162k",
+  "beds": 3,
+  "baths": 1.0,
+  "sqft": 1372,
+  "type": "MLS \u2013 renovation project, renovations underway",
+  "note": "Cleveland Heights colonial, 1925, hardwood floors, detached garage. Renovations have already begun; next owner finishes the transformation. Listed 2026-11-30 by Century 21 Premiere Properties. Repair guess $25k.",
+  "spread": 679,
+  "status": "Active",
+  "foundDate": "2026-12-08",
+  "metro": "Cleveland"
+ },
+ {
+  "address": "317 Highland Ave, Steubenville, OH 43952",
+  "url": "https://usdaproperties.com/property/oh/43952/4881142868/",
+  "price": 27800,
+  "value": 56376,
+  "valueSource": "Avg of Cotality $83,100 and Quantarium $29,652 (usdaproperties.com); estimates disagree widely",
+  "beds": 3,
+  "baths": 1.0,
+  "sqft": 840,
+  "type": "MLS \u2013 investment/renovation, strictly as-is, offered as wholesale (assignable)",
+  "note": "Jefferson Co., Ohio side of the WV panhandle. 1941 home, 840 sq ft, 'solid bones', blank canvas. Strictly as-is, cash or conventional; listing says it is offered as a wholesale opportunity and the contract may be assigned prior to closing. Listed 2026-11-12, cut to $27,800 on 2026-11-30. Listed by Fell Realty. Repair guess $15k.",
+  "spread": -3337,
+  "status": "Active",
+  "foundDate": "2026-12-08",
+  "metro": "WV Panhandle"
  }
 ]
