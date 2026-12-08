@@ -5739,7 +5739,7 @@
   "type": "MLS \u2013 as-is, cash preferred",
   "note": "Vacant, boarded 1941 Cape Cod on double lot, full basement, utilities off; as-is, cash offers preferred. Price cut from $110k on Nov 10. MLS 226040335. Repair guess $35k. No value estimate on listing, spread not calculated; verify comps.",
   "spread": null,
-  "status": "Active",
+  "status": "Gone \u2013 pending",
   "foundDate": "2026-12-03",
   "metro": "Columbus"
  },
@@ -6430,5 +6430,37 @@
   "status": "Active",
   "foundDate": "2026-12-08",
   "metro": "WV Panhandle"
+ },
+ {
+  "address": "3663 Dubarry Rd, Indianapolis, IN 46226",
+  "url": "https://usdaproperties.com/property/in/46226/3103919954/",
+  "price": 85000,
+  "value": 174605,
+  "valueSource": "Avg of Cotality, Quantarium, Collateral Analytics (usdaproperties.com); estimates $158.7k\u2013$190k",
+  "beds": 3,
+  "baths": 1.0,
+  "sqft": 2035,
+  "type": "MLS \u2013 investor special, flip",
+  "note": "Marion Co. 1960 3BR/1BA bi-level, 2,035 sq ft, attached 1-car garage, North Eastwood. Pitched as an investor special and 'flip for the winter' with lots of potential; listing gives no specifics on condition. Listed 2026-12-08. Source listing status Active; page loads. Estimates Cotality $175,100 / Quantarium $158,714 / Collateral Analytics $190,000. Repair guess $30k.",
+  "spread": 7224,
+  "status": "Active",
+  "foundDate": "2026-12-08",
+  "metro": "Indianapolis"
+ },
+ {
+  "address": "2321 Emerson Ave, Dayton, OH 45406",
+  "url": "https://usdaproperties.com/property/oh/45406/4542529017/",
+  "price": 49900,
+  "value": 80777,
+  "valueSource": "Avg of Cotality, Quantarium, Collateral Analytics (usdaproperties.com); estimates $63.2k\u2013$96k",
+  "beds": 3,
+  "baths": 1.0,
+  "sqft": 1300,
+  "type": "MLS \u2013 investor, unfinished renovation, sold as-is",
+  "note": "Montgomery Co. 1929 3BR/1BA, about 1,300 sq ft, unfinished basement. Mid-renovation: renovation materials convey, including appliances, kitchen cabinets, light fixtures and a front door not yet installed. Sold as-is. Listed 2026-11-27. Source listing status Active; page loads. Estimates Cotality $83,100 / Quantarium $63,231 / Collateral Analytics $96,000; estimates disagree. Repair guess $25k.",
+  "spread": -18356,
+  "status": "Active",
+  "foundDate": "2026-12-08",
+  "metro": "Dayton"
  }
 ]
