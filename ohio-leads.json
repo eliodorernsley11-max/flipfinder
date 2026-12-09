@@ -1643,7 +1643,7 @@
   "type": "MLS \u2013 Single Family",
   "note": "New listing; will be vacant, \"a good cleaning and start making ROI immediately\" \u2014 light-rehab rental play. Repair guess $8k.",
   "spread": -12206,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-11-04",
   "metro": "Toledo"
  },
@@ -2491,7 +2491,7 @@
   "type": "MLS \u2013 Single Family",
   "note": "Ashtabula Co. 1900 colonial fixer, sold as-is, 0.83 ac. Repair guess $30k.",
   "spread": -24156,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-22",
   "metro": "Cleveland"
  },
@@ -6686,5 +6686,53 @@
   "status": "Active",
   "foundDate": "2026-12-09",
   "metro": "Toledo"
+ },
+ {
+  "address": "8425 E 42nd St, Indianapolis, IN 46226",
+  "url": "https://www.realtor.com/realestateandhomes-detail/8425-E-42nd-St_Indianapolis_IN_46226_M37634-80424",
+  "price": 99900,
+  "value": 262269,
+  "valueSource": "Avg of 3 estimates (realtor.com)",
+  "beds": 4,
+  "baths": 3.5,
+  "sqft": 3484,
+  "type": "MLS \u2013 Single Family, needs repair, investment",
+  "note": "Marion Co. 1900 stone home, 4BR/3.5BA, 3,484 sq ft on a 1.92-acre lot with other buildings and a 2-car detached garage. Pitched as an investment property; listing says the home is in need of repair and is priced accordingly. Listed 2026-12-08. Status Active. Page loads. Realtor.com estimates $258,000 / $247,500 / $281,308 (avg $262,269). Repair guess $40k.",
+  "spread": 43688,
+  "status": "Active",
+  "foundDate": "2026-12-09",
+  "metro": "Indianapolis"
+ },
+ {
+  "address": "8690 Epworth St, Detroit, MI 48204",
+  "url": "https://www.realtor.com/realestateandhomes-detail/8690-Epworth-St_Detroit_MI_48204_M34114-76539",
+  "price": 44900,
+  "value": 107700,
+  "valueSource": "Avg of 2 estimates (realtor.com)",
+  "beds": 6,
+  "baths": 2,
+  "sqft": 2208,
+  "type": "MLS \u2013 Two-family, needs repairs",
+  "note": "Wayne Co. 1925 brick two-family, two 3BR/1BA units, 2,208 sq ft. Needs repairs; pitched as a renovation / rental-portfolio opportunity. Listing says a licensed realtor must be present at showings. Listed 2026-12-09. Status Active. Page loads. Realtor.com estimates $120,099 / $95,300 (avg $107,700). Repair guess $25k.",
+  "spread": 5490,
+  "status": "Active",
+  "foundDate": "2026-12-09",
+  "metro": "Detroit"
+ },
+ {
+  "address": "3265 Gladstone St, Detroit, MI 48206",
+  "url": "https://www.realtor.com/realestateandhomes-detail/3265-Gladstone-St_Detroit_MI_48206_M47543-22985",
+  "price": 40000,
+  "value": 90195,
+  "valueSource": "Avg of 3 estimates (realtor.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1653,
+  "type": "MLS \u2013 Single Family, sold as-is, renovation",
+  "note": "Wayne Co. 1921 brick two-story, 3BR/1BA, 1,653 sq ft. Pitched to investors and renovators; sold as-is, buyer and agent to verify all information. Listed 2026-12-09. Status Active. Page loads. Realtor.com estimates $86,000 / $70,000 / $114,584 (avg $90,195). Repair guess $20k.",
+  "spread": 3136,
+  "status": "Active",
+  "foundDate": "2026-12-09",
+  "metro": "Detroit"
  }
 ]
