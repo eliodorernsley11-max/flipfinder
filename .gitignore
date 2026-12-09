@@ -1,1 +1,6 @@
 *.bak
+_hunter*/
+_ohio_run*/
+_*.json
+_*.py
+_*.txt
