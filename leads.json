@@ -5097,7 +5097,7 @@
   "note": "Sold as-is, cash or conventional only; pitched to investors. Estimates $60.6k / $53.7k / $78k. Thin margin. Repair guess $8k.",
   "foundDate": "2026-11-03",
   "spread": 872,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "376 W Park Ave, Niles, OH 44446",
@@ -7542,7 +7542,7 @@
   "note": "Stark Co. 2BR/1BA. 'Calling All Investors & Flippers!' Complete gut renovation and true fixer-upper; sold AS IS. Terms: Cash. Status Active; added to site 32 days ago, updated 11/18/2026. MLS 5258662. Living area not listed. No value estimate on listing, spread not calculated; verify comps.",
   "foundDate": "2026-12-08",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 pending"
  },
  {
   "address": "637 Pine St, Greenfield, OH 45123",
@@ -7587,7 +7587,7 @@
   "note": "Cumberland Co. Circa-1900 townhouse, 3BR/1.5BA, 1,756 sq ft, in Bridgeton's Historic District. Pitched to cash investors and contractors; in need of a complete renovation. Cash offers only. Historic District guidelines and city permits may apply. Listed 2026-12-07. Source listing status Active; page loads. Estimates Quantarium $140,298 / Cotality $136,600. Repair guess $40k.",
   "foundDate": "2026-12-08",
   "spread": -11086,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "3663 Dubarry Rd, Indianapolis, IN 46226",
@@ -7602,7 +7602,7 @@
   "note": "Marion Co. 1960 3BR/1BA bi-level, 2,035 sq ft, attached 1-car garage, North Eastwood. Pitched as an investor special and 'flip for the winter' with lots of potential; listing gives no specifics on condition. Listed 2026-12-08. Source listing status Active; page loads. Estimates Cotality $175,100 / Quantarium $158,714 / Collateral Analytics $190,000. Repair guess $30k.",
   "foundDate": "2026-12-08",
   "spread": 7224,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "809 6th Ave N, Humboldt, IA 50548",
@@ -7617,7 +7617,7 @@
   "note": "Humboldt Co. 1935 two-story, 2BR/2BA, 1,502 sq ft, full basement, fenced yard, shed. In need of renovation; updates include a new furnace and central air and some newer windows. Listed 2026-12-05. Source listing status Active; page loads. Estimates Quantarium $135,824 / Cotality $149,200 / Collateral Analytics $135,000. Repair guess $20k.",
   "foundDate": "2026-12-08",
   "spread": 3106,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "2321 Emerson Ave, Dayton, OH 45406",
@@ -7632,7 +7632,7 @@
   "note": "Montgomery Co. 1929 3BR/1BA, about 1,300 sq ft, unfinished basement. Mid-renovation: renovation materials convey, including appliances, kitchen cabinets, light fixtures and a front door not yet installed. Sold as-is. Listed 2026-11-27. Source listing status Active; page loads. Estimates Cotality $83,100 / Quantarium $63,231 / Collateral Analytics $96,000; estimates disagree. Repair guess $25k.",
   "foundDate": "2026-12-08",
   "spread": -18356,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "2515 12th St, Alexandria, LA 71302",
@@ -7722,7 +7722,7 @@
   "note": "Columbiana Co. 2BR/1.5BA cottage, 740 sq ft. Plenty of potential, ready for a personal touch and a little TLC; recent improvements include a roof about 5 years old and a well pump and hot water tank replaced about 3 years ago. Sold as-is, cash offers only. Tenant occupied. Listed 2026-11-23. Source listing status Active; page loads. Estimates Cotality $87,700 / Quantarium $67,538 / Collateral Analytics $132,000; estimates disagree, so verify comps. Repair guess $15k.",
   "foundDate": "2026-12-08",
   "spread": 3272,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "2649 W Lehigh Ave, Philadelphia, PA 19132",
@@ -7766,6 +7766,81 @@
   "type": "MLS \u2013 wholesale assignment, full renovation, sold as-is",
   "note": "Wayne Co., southeast Michigan near Detroit Metro Airport. 1968 brick ranch, 3BR/1BA, 864 sq ft, basement, detached 2-car garage. Full renovation needed: kitchen, bathroom, ceilings, walls, flooring; garage roof work. Sold AS IS. Listing says the broker holds a contractual equitable interest and the closing will be by contract assignment or double closing, with preference for assignment. Listed 2026-12-08 (MLS 61051660), status Active. Page loads. No value estimate on listing, spread not calculated; verify comps.",
   "foundDate": "2026-12-08",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "421 S Seneca Ave, Alliance, OH 44601",
+  "url": "https://www.coldwellbankerhomes.com/ohio/421-s-seneca-ave/pid_75001496/",
+  "price": 24900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 2010,
+  "type": "MLS \u2013 as-is, cash preferred, fixer",
+  "note": "Stark Co. 1892 two-story, 3BR/2BA, 2,010 sq ft. Sold as-is; cash preferred, financed offers considered. Property condition listed as Fixer. Listed 2026-12-04. MLS 5264684. Status Active. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-09",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "14204 Scioto Ave, East Cleveland, OH 44112",
+  "url": "https://kieferrealtygroup.com/listing/yesmls/5255008/East-Cleveland/14204-Scioto-Avenue/",
+  "price": 22000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": null,
+  "type": "MLS \u2013 fixer-upper, renovation project",
+  "note": "East Cleveland 1908 3BR/1BA. Listing calls it a true fixer-upper that needs more than a little TLC, pitched for a flip or investment portfolio. Page shows Active; last updated Dec 9, 2026. MLS 5255008. Price reduced from $24,000. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-09",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "483 W Harrison St, Alliance, OH 44601",
+  "url": "https://www.danberry.com/residential/yes/1197853536/483-w-harrison-street-alliance-oh-44601",
+  "price": 45000,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": null,
+  "type": "MLS \u2013 investment, as-is, cash buyers only",
+  "note": "Stark Co. 1926 ranch, 2BR/1BA, on three city lots, one-car detached garage. Investment / fix-and-flip; substantial cleanout, updating, and repairs, including a leaking roof. Sold strictly AS-IS. Cash buyers only. List date 2026-12-08. MLS 5263452. Status Active. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-09",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "617 Kelly St, Gaffney, SC 29341",
+  "url": "https://www.homelandrealtygroup.org/property/344329/",
+  "price": 55000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1.5,
+  "sqft": 1014,
+  "type": "MLS \u2013 investment, condemned, as-is, cash only",
+  "note": "Cherokee Co. 1985 ranch, 3BR/1.5BA, 1,014 sq ft, attached 1-car garage, 0.47-acre lot. Investment opportunity; distressed condition, significant repairs. Listing says the property has been condemned by the city due to moisture and potential mold. Sold strictly AS IS. Cash only. Status ACTIVE. No value estimate on listing, spread not calculated; verify comps and whether it can be assigned.",
+  "foundDate": "2026-12-09",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "9521 Prince Ave, Loveland, OH 44105",
+  "url": "https://www.coldwellbankerhomes.com/oh/loveland/9521-prince-ave/pid_74946704/",
+  "price": 65000,
+  "value": null,
+  "valueSource": null,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2178,
+  "type": "MLS \u2013 investor, sold as-is",
+  "note": "Cuyahoga Co. Listing header shows Loveland, OH 44105, but the description and county say Cleveland. 1910 Cape Cod, 4BR/2BA, living area 2,178 sq ft (finished above grade 1,386), zoned 2F. Investors; fair condition, no recent updates; basement mold noted, remediation needed. Sold AS-IS; seller will not make repairs. Cash and investor/rehab financing preferred. Status Active; updated 12/1/2026. MLS 5262489. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-09",
   "spread": null,
   "status": "Active"
  }
