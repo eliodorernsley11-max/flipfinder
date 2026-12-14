@@ -7933,5 +7933,35 @@
   "foundDate": "2026-12-09",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "3389 Martin Luther King Jr Dr, Cleveland, OH 44104",
+  "url": "https://jesseallisonteam.com/listing/5239360/3389-martin-luther-king-jr-drive-cleveland-oh-44104/",
+  "price": 47000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1400,
+  "type": "MLS \u2013 cash or hard money only, as-is, full renovation",
+  "note": "Cuyahoga Co. 1920 colonial, vacant, needs complete renovation; sold as-is, cash or hard money only. Page shows Active, 115 days on market, MLS 5239360. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-14",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "223 E Boston Ave, Youngstown, OH 44507",
+  "url": "https://www.zillow.com/homedetails/223-E-Boston-Ave-Youngstown-OH-44507/34854218_zpid/",
+  "price": 55000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1422,
+  "type": "MLS \u2013 investor special, vacant fixer, sold as-is",
+  "note": "Mahoning Co. 1934 vacant 3BR fixer sold as-is; Zillow shows Active, 215 days on Zillow, MLS 5209807. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-14",
+  "spread": null,
+  "status": "Active"
  }
 ]
