@@ -7963,5 +7963,35 @@
   "foundDate": "2026-12-14",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "15617 Rossini Dr, Detroit, MI 48205",
+  "url": "https://www.coldwellbanker.com/mi/detroit/15617-rossini-dr/lid-P00800000HLEMJJ0yCq10qnMfzlKFvyfrII2f4mk",
+  "price": 29900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 900,
+  "type": "MLS \u2013 cash buyers only, sold as-is, investor",
+  "note": "Wayne Co. 1950 bungalow, 3BR/1BA, 900 sq ft, 4,791 sq ft lot. Cash buyers only, sold as-is, site unseen with no interior access. Listing says SQUATTER OCCUPIED, so budget for eviction. Status Active, updated Dec 14, 2026; MLS 20261094879. Page loads. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-14",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "1411 Wilcox St, Jacksonville, FL 32209",
+  "url": "https://www.coldwellbanker.com/fl/jacksonville/1411-wilcox-st/lid-P00800000HGGW5AdAbSKyS7huwUYpPB0rSZml4FQ",
+  "price": 45000,
+  "value": null,
+  "valueSource": null,
+  "beds": 4,
+  "baths": 1,
+  "sqft": 1290,
+  "type": "MLS \u2013 fixer-upper, distressed, sold as-is",
+  "note": "Duval Co. 1918 4BR/1BA, 1,290 sq ft. Distressed, needs everything and a full renovation (or tear-down). Sold as-is, seller makes no repairs. Status Active, updated Dec 14, 2026; MLS 2161781. Page loads. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-14",
+  "spread": null,
+  "status": "Active"
  }
 ]
