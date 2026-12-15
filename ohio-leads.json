@@ -6878,5 +6878,53 @@
   "status": "Active",
   "foundDate": "2026-12-14",
   "metro": "Erie"
+ },
+ {
+  "address": "29 Colorado Ave, Dayton, OH 45410",
+  "url": "https://usdaproperties.com/property/oh/45410/3800564103/",
+  "price": 65000,
+  "value": 177500,
+  "valueSource": "Listing agent's stated after-repair value of \\$175-180K (AVMs show only ~\\$69K, so verify comps)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1304,
+  "type": "MLS - strictly as-is, cash or hard money, no inspections",
+  "note": "1907 Victorian, renovations needed, buyer handles trash-out. Listed 2026-03-14. Repair guess \\$30k.",
+  "spread": 29250,
+  "status": "Active",
+  "foundDate": "2026-12-15",
+  "metro": "Dayton"
+ },
+ {
+  "address": "1453 E 20th Ave, Columbus, OH 43211",
+  "url": "https://gilmoregrouphomes.com/idx/mls-226045064-1453_e_20th_avenue_columbus_oh_43211",
+  "price": 74900,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 672,
+  "type": "MLS - strictly as-is, cash or hard money only",
+  "note": "1951 ranch, vacant; basement has significant structural issues. Active, 6 days on market. No value estimate on listing, spread not calculated; verify comps.",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-15",
+  "metro": "Columbus"
+ },
+ {
+  "address": "3429 E 49th St, Cleveland, OH 44127",
+  "url": "https://smartlandrealty.com/single-family-residence/3429-49th-street-cleveland-oh/",
+  "price": 25000,
+  "value": null,
+  "valueSource": null,
+  "beds": 4,
+  "baths": 1,
+  "sqft": null,
+  "type": "Investor special - fire damaged, sold as-is",
+  "note": "On Cleveland's condemned list; needs significant rehab. No value estimate on listing, spread not calculated; verify comps.",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-15",
+  "metro": "Cleveland"
  }
 ]
