@@ -6942,5 +6942,21 @@
   "status": "Active",
   "foundDate": "2026-12-15",
   "metro": "Cleveland"
+ },
+ {
+  "address": "13111 Manor, Detroit, MI 48238",
+  "url": "https://www.coldwellbanker.com/mi/detroit/13111-manor/lid-P00800000HJgRwZ32ZCKd1bZShs4NKZiUubKxwxS",
+  "price": 49900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1152,
+  "type": "MLS - strictly as-is, cash or conventional only",
+  "note": "Vacant 1925 Colonial, needs repairs and updates. Active, listed about 1 month. No value estimate on listing, spread not calculated; verify comps.",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-15",
+  "metro": "Detroit"
  }
 ]
