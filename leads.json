@@ -8098,5 +8098,20 @@
   "foundDate": "2026-12-15",
   "spread": -11437,
   "status": "Active"
+ },
+ {
+  "address": "946 Gard Ave, Dayton, OH 45417",
+  "url": "https://www.zillow.com/homedetails/946-Gard-Ave-Dayton-OH-45417/35110126_zpid/",
+  "price": 45000,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 858,
+  "type": "MLS - as-is fixer-upper, cash or hard money recommended",
+  "note": "1900 build needing substantial renovation; 42 days on Zillow. No value estimate on listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-15",
+  "spread": null,
+  "status": "Active"
  }
 ]
