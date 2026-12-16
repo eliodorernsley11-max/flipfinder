@@ -5292,7 +5292,7 @@
   "note": "1906 4BR/1BA with basement; dropped from $37.5k to $25k since Sep. Redfin estimate is below ask so spread negative; repair guess $15k.",
   "foundDate": "2026-11-18",
   "spread": -23522,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "2815 E St, Toledo, OH 43608",
@@ -5352,7 +5352,7 @@
   "note": "1900 3BR/1BA, new roof and porch, cut from $24.9k; listed 2026-09-24. No value estimate shown, spread not calculated.",
   "foundDate": "2026-11-18",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 closed/sold"
  },
  {
   "address": "2716 E Water St, Rock Creek, OH 44084",
@@ -5622,7 +5622,7 @@
   "note": "1921 vacant duplex, needs significant renovation. Relisted Oct 16 2026 at $24,900 (cut $15k) after earlier pending periods. Seller ordering East Cleveland POS; buyer assumes POS requirements. No value estimate seen, spread not calculated; verify comps. Redfin blocks bot fetch; status seen via search snippet.",
   "foundDate": "2026-11-24",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 pending"
  },
  {
   "address": "3733 El Paso Ave, Dayton, OH 45406",
@@ -6027,7 +6027,7 @@
   "note": "MLS 5210265, Active per Redfin search result (page blocks automated fetch). No value estimate captured; verify comps.",
   "foundDate": "2026-11-28",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 closed/sold"
  },
  {
   "address": "113 Highway 118 W, Joiner, AR 72350",
@@ -6642,7 +6642,7 @@
   "note": "1900 two-story on 0.35 acres with garage; newer roof, furnace, electrical box. On market since 2026-10-08. No value estimate on listing, so spread not calculated; verify comps.",
   "foundDate": "2026-12-03",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 pending"
  },
  {
   "address": "62 McCrea Street, Fort Edward, NY 12828",
@@ -6852,7 +6852,7 @@
   "note": "Listed 2026-11-21 (MLS 848658, Coldwell Banker); complete gut rehab, as-is, cash only. Repair guess $25k; spread negative at AVM, thin unless real value higher; verify comps. Page 403s scripted fetch but showed Active via search.",
   "foundDate": "2026-12-06",
   "spread": -16404,
-  "status": "Active"
+  "status": "Gone \u2013 pending"
  },
  {
   "address": "5476 Highway 638, Manchester, KY 40962",
@@ -6927,7 +6927,7 @@
   "note": "Complete rehab colonial built 1915, sold as-is where-is, cash only (repair guess $50k+). MLS 5242582; page shows Active but listing last modified Sep 8, 2026, so confirm still available. No value estimate on listing, spread not calculated; verify comps and assignment terms.",
   "foundDate": "2026-12-07",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 closed/sold"
  },
  {
   "address": "5715 Hege Ave, Cleveland, OH 44105",
@@ -7527,7 +7527,7 @@
   "note": "Stark Co. 1960 3BR/1BA on 0.459 ac with detached outbuilding. Major repairs and substantial interior completion needed, including exposed framing and missing wall and ceiling finishes; sold as-is. Terms: Cash. Seller assisted by an attorney in fact. Status Active; added to site 17 days ago, updated 12/2/2026. MLS 5262442. Living area not listed. No value estimate on listing, spread not calculated; verify comps.",
   "foundDate": "2026-12-08",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 pending"
  },
  {
   "address": "2812 Richmond Ave NE, Canton, OH 44705",
@@ -8110,6 +8110,96 @@
   "sqft": 858,
   "type": "MLS - as-is fixer-upper, cash or hard money recommended",
   "note": "1900 build needing substantial renovation; 42 days on Zillow. No value estimate on listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-15",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "9775 Greenville Rd, Hopkinsville, KY 42240",
+  "url": "https://usdaproperties.com/property/ky/42240/4504158332/",
+  "price": 79900,
+  "value": 130538,
+  "valueSource": "Avg of Collateral Analytics, Cotality, Quantarium (usdaproperties.com)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 784,
+  "type": "MLS \u2013 as-is fixer-upper",
+  "note": "Fixer-upper that needs work, offered to investors/renovators; sold AS IS. 1960 build on ~0.57 ac with detached two-car garage. Estimates $132,000 / $150,700 / $108,915. Listed 2026-12-14. Repair guess $25k.",
+  "foundDate": "2026-12-15",
+  "spread": -13523,
+  "status": "Active"
+ },
+ {
+  "address": "3351 Brigham St, Toledo, OH 43608",
+  "url": "https://www.coldwellbanker.com/oh/toledo/3351-brigham-st/lid-P00800000HLV5RIVnpEnT82Zb8DyiKkjycntvHGi",
+  "price": 25000,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 810,
+  "type": "MLS \u2013 investor special, sold as-is",
+  "note": "1928 bungalow left mid-rehab after a burst pipe flooded the kitchen; interior down to the studs, needs electrical and foundation repair. Includes additional corner lot parcel. Listed 2026-12-04. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-15",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "9809 Jeffrey Dr, Saint Louis, MO 63137",
+  "url": "https://www.coldwellbankerhomes.com/mo/saint-louis/9809-jeffrey-dr/pid_75063077",
+  "price": 24900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1624,
+  "type": "MLS \u2013 investor special, as-is, cash only",
+  "note": "1930 ranch requiring substantial renovation; cash only, proof of funds required, seller prefers quick closing. Can be bought alone or as part of a three-property package. Listed ~2026-12-10. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-15",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "397 Horsecreek Rd, Cranberry, PA 16319",
+  "url": "https://www.coldwellbanker.com/pa/cranberry/397-horsecreek-rd/lid-P00800000HLr1chm1jY3owCEr7HZJ4GLbbCYRctd",
+  "price": 25000,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1080,
+  "type": "MLS \u2013 as-is, cash purchase only",
+  "note": "1930 ranch, not move-in ready, needs work; sold AS IS, no warranty, cash purchase only. 0.5 ac lot. Listed ~2026-12-09. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-15",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "612 N 58th Ave W, Duluth, MN 55807",
+  "url": "https://www.coldwellbankerhomes.com/mn/duluth/612-n-58th-ave-w/pid_72264386/",
+  "price": 19900,
+  "value": null,
+  "valueSource": null,
+  "beds": null,
+  "baths": null,
+  "sqft": 1272,
+  "type": "MLS \u2013 condemned, gutted, as-is, cash only",
+  "note": "1886 house, condemned and gutted to the studs; needs work with the City to become livable. Cash offers only with proof of funds; hold harmless required before showings. Reduced from $30,000. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-15",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "229 Huron Ave, Dayton, OH 45417",
+  "url": "https://youngkimrealty.com/home-search/listings/3567895838874352091-229-Huron",
+  "price": 65000,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1008,
+  "type": "MLS \u2013 investor opportunity, sold as-is",
+  "note": "1929 home needing renovation; full unfinished basement, covered porch, 2-car garage. Sold AS-IS, seller makes no repairs; cash or conventional preferred. Package deal possible with 250 Castlewood and 57 Ernst. Listed 2026-07-14. No value estimate on listing, spread not calculated; verify comps.",
   "foundDate": "2026-12-15",
   "spread": null,
   "status": "Active"
