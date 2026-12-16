@@ -69,10 +69,10 @@
   "baths": 1,
   "sqft": 864,
   "type": "MLS \u2013 cash only investment",
-  "note": "CASH ONLY investment ranch/bungalow with front porch, rear deck, and shed. Pitched for updates. Single AVM; verify comps. Listed 2026-09-25. Repair guess $15k.",
+  "note": "CASH ONLY investment ranch/bungalow with front porch, rear deck, and shed. Pitched for updates. Single AVM; verify comps. Listed 2026-09-25. Repair guess $15k. Re-checked 2026-12-16: listing says no longer on the market.",
   "foundDate": "2026-11-05",
   "spread": 7656,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "21 Cherry St, Dover Foxcroft, ME 04426",
@@ -2124,10 +2124,10 @@
   "baths": 1,
   "sqft": 1102,
   "type": "MLS \u2013 cash only",
-  "note": "Cash-only, AS-IS, quick close. Light rehab per listing; 3-car detached garage. Price cut from $84,900. AVMs spread wide, so verify comps. Repair guess $15k. Re-checked 2026-11-09: listing page loads and shows Active again.",
+  "note": "Cash-only, AS-IS, quick close. Light rehab per listing; 3-car detached garage. Price cut from $84,900. AVMs spread wide, so verify comps. Repair guess $15k. Re-checked 2026-11-09: listing page loads and shows Active again. Re-checked 2026-12-16: listing says no longer on the market.",
   "foundDate": "2026-10-27",
   "spread": 305,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "117 Smith Ave, Lansing, MI 48910",
@@ -8064,10 +8064,10 @@
   "baths": 2,
   "sqft": 1848,
   "type": "MLS \u2013 price reduced, motivated seller, as-is",
-  "note": "3BR/2BA manufactured home on corner lot, Madison Co.; listing says seller is highly motivated and carrying two homes. Listed 2026-07-09, Active. Single AVM only and manufactured home, so verify comps/financing. Repair guess $10k.",
+  "note": "3BR/2BA manufactured home on corner lot, Madison Co.; listing says seller is highly motivated and carrying two homes. Listed 2026-07-09, Active. Single AVM only and manufactured home, so verify comps/financing. Repair guess $10k. Re-checked 2026-12-16: listing says no longer on the market.",
   "foundDate": "2026-12-15",
   "spread": 60200,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "1944 Catalpa Ave, North College Hill, OH 45239",
@@ -8079,10 +8079,10 @@
   "baths": 1,
   "sqft": 792,
   "type": "MLS \u2013 value-add ranch",
-  "note": "1949 3BR/1BA 792 sq ft ranch near Cincinnati; listing pitches 'value-add updates', no condition detail. Listed 2026-07-17, Active. Repair guess $20k.",
+  "note": "1949 3BR/1BA 792 sq ft ranch near Cincinnati; listing pitches 'value-add updates', no condition detail. Listed 2026-07-17, Active. Repair guess $20k. Re-checked 2026-12-16: listing says no longer on the market.",
   "foundDate": "2026-12-15",
   "spread": 12293,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "141 S Torrence St, Dayton, OH 45403",
@@ -8094,10 +8094,10 @@
   "baths": 2,
   "sqft": 1458,
   "type": "MLS \u2013 investor, sold as-is",
-  "note": "All-brick 3BR/1.5BA, cosmetic updates needed, sold as-is; fenced yard and shed. Listed 2026-10-16, Active. Spread is negative at 70% rule with $25k repairs; only works at a lower price. Repair guess $25k.",
+  "note": "All-brick 3BR/1.5BA, cosmetic updates needed, sold as-is; fenced yard and shed. Listed 2026-10-16, Active. Spread is negative at 70% rule with $25k repairs; only works at a lower price. Repair guess $25k. Re-checked 2026-12-16: listing says no longer on the market.",
   "foundDate": "2026-12-15",
   "spread": -11437,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "946 Gard Ave, Dayton, OH 45417",
@@ -8124,10 +8124,10 @@
   "baths": 1,
   "sqft": 784,
   "type": "MLS \u2013 as-is fixer-upper",
-  "note": "Fixer-upper that needs work, offered to investors/renovators; sold AS IS. 1960 build on ~0.57 ac with detached two-car garage. Estimates $132,000 / $150,700 / $108,915. Listed 2026-12-14. Repair guess $25k.",
+  "note": "Fixer-upper that needs work, offered to investors/renovators; sold AS IS. 1960 build on ~0.57 ac with detached two-car garage. Estimates $132,000 / $150,700 / $108,915. Listed 2026-12-14. Repair guess $25k. Re-checked 2026-12-16: listing says no longer on the market.",
   "foundDate": "2026-12-15",
   "spread": -13523,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "3351 Brigham St, Toledo, OH 43608",
@@ -8201,6 +8201,156 @@
   "type": "MLS \u2013 investor opportunity, sold as-is",
   "note": "1929 home needing renovation; full unfinished basement, covered porch, 2-car garage. Sold AS-IS, seller makes no repairs; cash or conventional preferred. Package deal possible with 250 Castlewood and 57 Ernst. Listed 2026-07-14. No value estimate on listing, spread not calculated; verify comps.",
   "foundDate": "2026-12-15",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "2955 Collingwood St, Detroit, MI 48206",
+  "url": "https://www.realtor.com/realestateandhomes-detail/2955-Collingwood-St_Detroit_MI_48206_M37928-13031",
+  "price": 52000,
+  "value": 103670,
+  "valueSource": "Avg of Realtor.com home value estimates ($83.4k\u2013$127k)",
+  "beds": 3,
+  "baths": 1.5,
+  "sqft": 1670,
+  "type": "HUD home \u2013 rehab needed, sold as-is",
+  "note": "Wayne Co. 1923 two-story brick 3BR, basement. HUD-owned, sold as-is; listing says rehab needed, for owner-occupants or investors. Listed 2026-12-15, House for sale. HUD sales have their own bid process, so confirm it can be put under contract. Repair guess $25k.",
+  "foundDate": "2026-12-16",
+  "spread": -4431,
+  "status": "Active"
+ },
+ {
+  "address": "84 Juergens Ave, Cincinnati, OH 45220",
+  "url": "https://www.realtor.com/realestateandhomes-detail/84-Juergens-Ave_Cincinnati_OH_45220_M36732-90240",
+  "price": 60000,
+  "value": 113785,
+  "valueSource": "Avg of Realtor.com home value estimates ($61.2k\u2013$155.2k)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 850,
+  "type": "MLS \u2013 fixer-upper",
+  "note": "Hamilton Co. Clifton fixer-upper, flat yard, easy to show. Description says 2BR/1BA while listing data shows 3 beds. Listed 2026-11-23, House for sale. Estimates vary widely, so verify comps. Repair guess $25k.",
+  "foundDate": "2026-12-16",
+  "spread": -5350,
+  "status": "Active"
+ },
+ {
+  "address": "4001 E 177th St, Cleveland, OH 44128",
+  "url": "https://www.realtor.com/realestateandhomes-detail/4001-E-177th-St_Cleveland_OH_44128_M47365-72993",
+  "price": 42400,
+  "value": 84204,
+  "valueSource": "Avg of Realtor.com home value estimates ($42k\u2013$111k)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1206,
+  "type": "MLS \u2013 bank owned, needs renovation, sold as-is",
+  "note": "Cuyahoga Co. 1942 Cape Cod, 3BR/1BA, full basement, detached garage, 0.159 acre lot. Bank owned, in need of renovation, sold as-is. House for sale. One estimate is far lower ($42k), so verify comps. Repair guess $25k.",
+  "foundDate": "2026-12-16",
+  "spread": -8457,
+  "status": "Active"
+ },
+ {
+  "address": "20 E Helena St, Dayton, OH 45405",
+  "url": "https://www.realtor.com/realestateandhomes-detail/20-E-Helena-St_Dayton_OH_45405_M41321-19193",
+  "price": 45000,
+  "value": 71210,
+  "valueSource": "Avg of Realtor.com home value estimates ($60.8k\u2013$81.6k)",
+  "beds": 2,
+  "baths": 1.5,
+  "sqft": 1324,
+  "type": "MLS \u2013 fixer-upper, investor opportunity",
+  "note": "Montgomery Co. 1896 two-story 2BR/1.5BA pitched to investors, renovators and DIY buyers as a fixer-upper. Listed 2026-12-13, Active on Coldwell Banker. Repair guess $20k.",
+  "foundDate": "2026-12-16",
+  "spread": -15153,
+  "status": "Active"
+ },
+ {
+  "address": "10023 Artesian St, Detroit, MI 48228",
+  "url": "https://www.realtor.com/realestateandhomes-detail/10023-Artesian-St_Detroit_MI_48228_M33914-32936",
+  "price": 59900,
+  "value": 90488,
+  "valueSource": "Avg of Realtor.com home value estimates ($59.8k\u2013$134k)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1200,
+  "type": "MLS \u2013 investor/renovation, sold as-is",
+  "note": "Wayne Co. 1948 3BR/1BA, basement and detached garage. Ready for renovation, sold as-is. Listed 2026-12-15, House for sale. Estimates vary widely, so verify comps. Repair guess $25k.",
+  "foundDate": "2026-12-16",
+  "spread": -21558,
+  "status": "Active"
+ },
+ {
+  "address": "7204 Clement Ave, Cleveland, OH 44105",
+  "url": "https://www.realtor.com/realestateandhomes-detail/7204-Clement-Ave_Cleveland_OH_44105_M47891-58387",
+  "price": 44900,
+  "value": 59055,
+  "valueSource": "Avg of Realtor.com home value estimates ($32k\u2013$77.6k)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1246,
+  "type": "MLS \u2013 investor opportunity, needs repairs and renovations",
+  "note": "Cuyahoga Co. 1904 Cape Cod, 3BR/1BA, basement, enclosed rear porch. Listing says in need of repairs and renovations, aimed at investors and renovators. House for sale. Repair guess $20k.",
+  "foundDate": "2026-12-16",
+  "spread": -23562,
+  "status": "Active"
+ },
+ {
+  "address": "13311 Elmdale St, Detroit, MI 48213",
+  "url": "https://www.realtor.com/realestateandhomes-detail/13311-Elmdale-St_Detroit_MI_48213_M41316-58948",
+  "price": 38000,
+  "value": 55320,
+  "valueSource": "Avg of Realtor.com home value estimates ($51.9k\u2013$60.1k)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1094,
+  "type": "MLS \u2013 investor special, needs rehab, sold as-is",
+  "note": "Wayne Co. 1950 brick bungalow, 3BR/1BA, basement, detached garage. Investor special in need of rehab, sold as-is. Listed 2026-12-15, House for sale. Repair guess $25k.",
+  "foundDate": "2026-12-16",
+  "spread": -24276,
+  "status": "Active"
+ },
+ {
+  "address": "3469 Montclair St, Detroit, MI 48214",
+  "url": "https://www.realtor.com/realestateandhomes-detail/3469-Montclair-St_Detroit_MI_48214_M30818-05964",
+  "price": 59999,
+  "value": 107772,
+  "valueSource": "Avg of Realtor.com home value estimates ($63k\u2013$147.3k)",
+  "beds": 4,
+  "baths": 2.5,
+  "sqft": 2169,
+  "type": "MLS \u2013 duplex, full rehab, investor",
+  "note": "Wayne Co. 1915 duplex, two units, new roof and vinyl windows, updated exterior; listing says full rehab required and some renovation materials included. Listed 2026-12-15. Repair guess $40k.",
+  "foundDate": "2026-12-16",
+  "spread": -24559,
+  "status": "Active"
+ },
+ {
+  "address": "338 S Oakley Ave, Columbus, OH 43204",
+  "url": "https://www.realtor.com/realestateandhomes-detail/338-S-Oakley-Ave_Columbus_OH_43204_M42901-69864",
+  "price": 69900,
+  "value": 100311,
+  "valueSource": "Avg of Realtor.com home value estimates ($92k\u2013$104.9k)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 832,
+  "type": "MLS \u2013 as-is investor rehab",
+  "note": "Franklin Co. Hilltop, 1923 2BR/1BA plus basement. Sold as-is; listing cites seller ARV of $145k\u2013$160k, unverified. Listed 2026-12-07, House for sale. Repair guess $25k.",
+  "foundDate": "2026-12-16",
+  "spread": -24682,
+  "status": "Active"
+ },
+ {
+  "address": "284 Crosby St, Akron, OH 44303",
+  "url": "https://www.realtor.com/realestateandhomes-detail/284-Crosby-St_Akron_OH_44303_M36744-88344",
+  "price": 41568,
+  "value": null,
+  "valueSource": null,
+  "beds": 6,
+  "baths": 3,
+  "sqft": 3794,
+  "type": "MLS \u2013 historic rehab, major water damage",
+  "note": "Summit Co. 1902 Queen Anne, 6BR/3BA. Needs a contractor; major water damage from a burst pipe, structural work needs full evaluation; demolition postponed pending a rehab plan. Entry requires a waiver. Offer below list may need court approval. House for sale. No value estimate on listing, spread not calculated; verify comps.",
+  "foundDate": "2026-12-16",
   "spread": null,
   "status": "Active"
  }
