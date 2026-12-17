@@ -4029,9 +4029,9 @@
   "baths": 1,
   "sqft": 936,
   "type": "MLS \u2013 as-is, tenant-occupied",
-  "note": "'Attention Investors' brick 2/1 with tenant in place paying $1k/mo; sold as-is, seller makes no repairs; no showings until accepted contract. Estimates about $78k\u2013$80k. Repair guess $20k; thin spread but cash-flowing.",
+  "note": "'Attention Investors' brick 2/1 with tenant in place paying $1k/mo; sold as-is, seller makes no repairs; no showings until accepted contract. Estimates about $78k\u2013$80k. Repair guess $20k; thin spread but cash-flowing. Re-checked 2026-12-16: listing says no longer on the market.",
   "spread": -4704,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-11-01"
  },
  {
@@ -4614,10 +4614,10 @@
   "baths": 2,
   "sqft": 1182,
   "type": "MLS \u2013 investor opportunity, as-is",
-  "note": "1970 split-level with 2-car garage, sold as-is; seller disclosed AMG and asbestos. Estimates $147k\u2013$174k (2 sources). Repair guess $25k given asbestos.",
+  "note": "1970 split-level with 2-car garage, sold as-is; seller disclosed AMG and asbestos. Estimates $147k\u2013$174k (2 sources). Repair guess $25k given asbestos. Re-checked 2026-12-16: listing says no longer on the market.",
   "foundDate": "2026-11-01",
   "spread": 11374,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "106 Hines St, Lafayette, LA 70501",
@@ -8487,6 +8487,81 @@
   "note": "Ohio Co. 1952 3BR/1BA, 986 sq ft, one-car integral garage. Listing calls it a fix-and-flip or rental opportunity with a tenant already occupying. Listed 2026-10-13, Active (verified 2026-12-16 afternoon). Estimates $109,831 / $92,300 / $125,000. Repair guess $20k.",
   "foundDate": "2026-12-16",
   "spread": 1331,
+  "status": "Active"
+ },
+ {
+  "address": "214 W Washington St, Monticello, IN 47960",
+  "url": "https://usdaproperties.com/property/in/47960/4904536037/",
+  "price": 94000,
+  "value": 228224,
+  "valueSource": "Avg of Cotality, Collateral Analytics, Quantarium (usdaproperties.com); $216.9k\u2013$241.8k",
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2232,
+  "type": "MLS \u2013 price reduced, tons of potential",
+  "note": "White Co. 1900 two-story 4BR/2BA, 2,232 sq ft plus 1,116 sq ft unfinished below grade, original hardwood floors and woodwork, front sunroom, fully fenced side yard, large detached 2-car garage. Listing says tons of potential and vintage charm; no specific repair needs stated. Page shows Listed 2026-12-03 (price history shows an earlier 2026 listing at $220,000, changed to $215,000); now $94,000, Price reduced, Listing Status Active, InStock (verified 2026-12-16 evening). Price is above the ~$80k target. Estimates $241,800 / $226,000 / $216,873. Repair guess $25k.",
+  "foundDate": "2026-12-16",
+  "spread": 40757,
+  "status": "Active"
+ },
+ {
+  "address": "2154 Maplewood Ave, Toledo, OH 43620",
+  "url": "https://usdaproperties.com/property/oh/43620/4096781633/",
+  "price": 58000,
+  "value": 147270,
+  "valueSource": "Avg of Cotality, Collateral Analytics, Quantarium (usdaproperties.com); $74.9k\u2013$208k",
+  "beds": 5,
+  "baths": 2,
+  "sqft": 3562,
+  "type": "MLS \u2013 duplex, price well below estimates",
+  "note": "Lucas Co. Rosedale, 1897 two-story duplex, 2 units (lower 2BR/1BA, upper 3BR/1BA), 3,562 sq ft, radiator heat, driveway parking. No description text on the listing, so condition is unknown. Listing shows 1 unit leased, unit 2 actual rent $1,000. Listed 2026-09-30 at $75,000; page now shows $58,000. Listing Status Active, InStock (verified 2026-12-16 evening). Estimates disagree ($158,900 / $208,000 / $74,910), so verify comps. Repair guess $30k.",
+  "foundDate": "2026-12-16",
+  "spread": 15089,
+  "status": "Active"
+ },
+ {
+  "address": "15725 Grey Goose Dr, Spencer Township, MI 49326",
+  "url": "https://usdaproperties.com/property/mi/49326/3855458670/",
+  "price": 79990,
+  "value": 170696,
+  "valueSource": "Avg of Cotality, Quantarium, Collateral Analytics (usdaproperties.com); $104.9k\u2013$247k",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 980,
+  "type": "MLS \u2013 price cuts, needs updates",
+  "note": "Kent Co. 1978 two-story 3BR/2BA, 980 sq ft, 0.29 acre lot, 1-car attached garage with deck over it, steel roof, large yard. Listing says waiting for your updates; contents to be cleaned out before close. Listed 2026-09-22 at $249,900, cut to $152,900, $105,000, then $90,000; page now shows $79,990, Price reduced, Listing Status Active, InStock (verified 2026-12-16 evening). Estimates disagree a lot ($160,200 / $104,889 / $247,000), so verify comps. Repair guess $25k.",
+  "foundDate": "2026-12-16",
+  "spread": 14497,
+  "status": "Active"
+ },
+ {
+  "address": "829 Burch Ave, Lima, OH 45801",
+  "url": "https://www.realtor.com/realestateandhomes-detail/829-Burch-Ave_Lima_OH_45801_M48229-65078",
+  "price": 50000,
+  "value": 109818,
+  "valueSource": "Avg of 2 estimates (realtor.com)",
+  "beds": 4,
+  "baths": 1.5,
+  "sqft": 1586,
+  "type": "MLS \u2013 interior needs updating, sold as-is",
+  "note": "Allen Co. north Lima, 4BR/1.5BA, 1,586 sq ft on a 0.23 acre dead-end street. Listing says exterior is in nice condition while the interior needs updating; strong opportunity for an investor, renovation project or flip; sold as-is. Detached 2-car garage with workshop space; utilities connected and on. Listed 2026-11-19, House for sale (verified 2026-12-16 evening). Estimates $129,635 / $90,000. Repair guess $25k.",
+  "foundDate": "2026-12-16",
+  "spread": 1873,
+  "status": "Active"
+ },
+ {
+  "address": "432 W Obannon St, Morganfield, KY 42437",
+  "url": "https://usdaproperties.com/property/ky/42437/3647219913/",
+  "price": 49000,
+  "value": 100678,
+  "valueSource": "Avg of Collateral Analytics, Cotality, Quantarium (usdaproperties.com); $94.6k\u2013$107.4k",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1073,
+  "type": "MLS \u2013 investor project, sold as-is",
+  "note": "Union Co. 1971 one-story brick 3BR/1BA, 1,073 sq ft, 0.34 acre lot. Listing pitches it to investors; sold AS IS, seller making no repairs; cash or conventional financing only. Listed 2026-11-13 at $52,900, changed to $49,000 on 2026-11-30. Price reduced, Listing Status Active, InStock (verified 2026-12-16 evening). Estimates $100,000 / $107,400 / $94,634. Repair guess $20k.",
+  "foundDate": "2026-12-16",
+  "spread": 1475,
   "status": "Active"
  }
 ]
