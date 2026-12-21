@@ -1734,10 +1734,10 @@
   "baths": 2,
   "sqft": 2158,
   "type": "MLS \u2013 as-is duplex/SFH",
-  "note": "Up-and-down duplex on a corner lot, sold as is with all contents. Listing photos are partly digitally enhanced. Built 1915. Repair guess $25k.",
+  "note": "Up-and-down duplex on a corner lot, sold as is with all contents. Listing photos are partly digitally enhanced. Built 1915. Repair guess $25k. Re-checked 2026-12-21: listing says no longer on the market.",
   "foundDate": "2026-10-23",
   "spread": -9070,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "332 Burkhardt Ave, Dayton, OH 45403",
@@ -3324,10 +3324,10 @@
   "baths": 1,
   "sqft": 1488,
   "type": "MLS \u2013 fixer",
-  "note": "Fixer on a fenced lot with a possible guest house in back and 2-car garage. Price history shows $27,500 in April, listing shows $22,500 now; confirm with agent. Estimates $26k\u2013$61k. Repair guess $20k.",
+  "note": "Fixer on a fenced lot with a possible guest house in back and 2-car garage. Price history shows $27,500 in April, listing shows $22,500 now; confirm with agent. Estimates $26k\u2013$61k. Repair guess $20k. Re-checked 2026-12-21: listing says no longer on the market.",
   "foundDate": "2026-10-30",
   "spread": -10616,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "3523 Gelston Dr, Baltimore, MD 21229",
@@ -4854,10 +4854,10 @@
   "baths": 1,
   "sqft": 1300,
   "type": "MLS \u2013 as-is, investment",
-  "note": "Former long-term rental (original small mobile home with 2 added front rooms); sold as-is, no seller repairs. Roof 2025, new gas lines; no central air/heat (window units). Estimates $85k / $50k / $143k. Repair guess $10k.",
+  "note": "Former long-term rental (original small mobile home with 2 added front rooms); sold as-is, no seller repairs. Roof 2025, new gas lines; no central air/heat (window units). Estimates $85k / $50k / $143k. Repair guess $10k. Re-checked 2026-12-21: listing says no longer on the market.",
   "foundDate": "2026-11-03",
   "spread": 4972,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "2445 Hybrook Ln, Beaumont, TX 77703",
@@ -4944,10 +4944,10 @@
   "baths": 2,
   "sqft": 1356,
   "type": "MLS \u2013 HUD, as-is",
-  "note": "HUD home (Case #201-742769), as-is with all faults, bid process. Estimates $148.8k / $134.4k / $168k. HUD contracts usually can't be assigned, so a double close may be needed. Repair guess $15k.",
+  "note": "HUD home (Case #201-742769), as-is with all faults, bid process. Estimates $148.8k / $134.4k / $168k. HUD contracts usually can't be assigned, so a double close may be needed. Repair guess $15k. Re-checked 2026-12-18: Listing Status Pending.",
   "foundDate": "2026-11-03",
   "spread": 22787,
-  "status": "Active"
+  "status": "Gone \u2013 pending"
  },
  {
   "address": "209 W Berard St, Saint Martinville, LA 70582",
@@ -5079,10 +5079,10 @@
   "baths": 1.5,
   "sqft": 1300,
   "type": "MLS \u2013 investor special, as-is",
-  "note": "1920 home on 3 lots with carport, cellar and workshop; sold as-is, needs TLC. Estimates $89.6k / $74.4k / $74k. Repair guess $8k.",
+  "note": "1920 home on 3 lots with carport, cellar and workshop; sold as-is, needs TLC. Estimates $89.6k / $74.4k / $74k. Repair guess $8k. Re-checked 2026-12-21: listing says no longer on the market.",
   "foundDate": "2026-11-03",
   "spread": 2625,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "50 Bland St, Welch, WV 24801",
@@ -5469,10 +5469,10 @@
   "baths": 1,
   "sqft": null,
   "type": "MLS \u2013 full rehab, cash only, as-is",
-  "note": "1926 townhome, 3 stories; owner never occupied. Reduced to $19,900 per search snippet. No value estimate on listing, so spread not calculated; verify comps.",
+  "note": "1926 townhome, 3 stories; owner never occupied. Reduced to $19,900 per search snippet. No value estimate on listing, so spread not calculated; verify comps. Re-checked 2026-12-21: listing says no longer on the market.",
   "foundDate": "2026-11-22",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "716 N 10th St, Decatur, IN 46733",
@@ -5574,10 +5574,10 @@
   "baths": 1,
   "sqft": 924,
   "type": "MLS \u2013 investor/cash only, sold as-is",
-  "note": "1951 block ranch, Jackson Co. Listed 2026-04-11; ask is above estimates, no discount. Repair guess $20k.",
+  "note": "1951 block ranch, Jackson Co. Listed 2026-04-11; ask is above estimates, no discount. Repair guess $20k. Re-checked 2026-12-21: listing says no longer on the market.",
   "foundDate": "2026-11-24",
   "spread": -39208,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "Single Family (address not shown), McGehee, AR 71654",
@@ -6174,10 +6174,10 @@
   "baths": 1,
   "sqft": 836,
   "type": "MLS \u2013 cash deals only, fixer-upper strictly as-is",
-  "note": "1950 home on 1 acre; MLS updated 2026-11-06. No value estimate on listing, so spread not calculated; verify comps.",
+  "note": "1950 home on 1 acre; MLS updated 2026-11-06. No value estimate on listing, so spread not calculated; verify comps. Re-checked 2026-12-21: listing shows Pending.",
   "foundDate": "2026-11-30",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 pending"
  },
  {
   "address": "3220 Winslow Rd, Memphis, TN 38109",
@@ -6429,10 +6429,10 @@
   "baths": 1,
   "sqft": 1400,
   "type": "MLS \u2013 investor special major fixer-upper, sold as-is",
-  "note": "Listed 2026-10-07; extensive repairs needed, utilities off, former duplex converted to single-family. Listing does not state cash-only. No value estimate on listing, spread not calculated; verify comps.",
+  "note": "Listed 2026-10-07; extensive repairs needed, utilities off, former duplex converted to single-family. Listing does not state cash-only. No value estimate on listing, spread not calculated; verify comps. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-01",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "605 Edgar St, Marion, SC 29571",
@@ -6744,10 +6744,10 @@
   "baths": null,
   "sqft": 1230,
   "type": "MLS \u2013 investor special, sold as-is (gutted duplex)",
-  "note": "Gutted 1925 duplex, listed 2026-09-22 by Keller Williams Amarillo; sold AS IS, no cash-only wording but investor pitch. Single AVM (range $112.6k\u2013$180.3k), so verify comps. Repair guess $40k.",
+  "note": "Gutted 1925 duplex, listed 2026-09-22 by Keller Williams Amarillo; sold AS IS, no cash-only wording but investor pitch. Single AVM (range $112.6k\u2013$180.3k), so verify comps. Repair guess $40k. Re-checked 2026-12-21: listing says no longer on the market.",
   "foundDate": "2026-12-05",
   "spread": 2650,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "415 W Dale St, Oakland City, IN 47660",
@@ -7179,10 +7179,10 @@
   "baths": 1,
   "sqft": 1092,
   "type": "MLS \u2013 sold as-is",
-  "note": "Athens Co. 'Priced to sell', sold as-is. Listed 2026-11-11. Estimates range $40k\u2013$104k. Repair guess $15k.",
+  "note": "Athens Co. 'Priced to sell', sold as-is. Listed 2026-11-11. Estimates range $40k\u2013$104k. Repair guess $15k. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-07",
   "spread": -1401,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "112 S Elm St, Tionesta, PA 16353",
@@ -7494,10 +7494,10 @@
   "baths": 1,
   "sqft": 768,
   "type": "MLS \u2013 investor special, cash-only, as-is",
-  "note": "1921 2BR/1BA, 768 sq ft, basement. Investor special that could be a rehab, rental, or flip. Seller is accepting cash-only, AS-IS offers from buyers prepared to close quickly; highest and best cash, AS-IS offers reviewed after 5pm Wednesday 12/16/26. Page shows Active; added 1 day ago (checked 2026-12-08). MLS 202649007. No value estimate on listing, spread not calculated; verify comps.",
+  "note": "1921 2BR/1BA, 768 sq ft, basement. Investor special that could be a rehab, rental, or flip. Seller is accepting cash-only, AS-IS offers from buyers prepared to close quickly; highest and best cash, AS-IS offers reviewed after 5pm Wednesday 12/16/26. Page shows Active; added 1 day ago (checked 2026-12-08). MLS 202649007. No value estimate on listing, spread not calculated; verify comps. Re-checked 2026-12-18: listing shows Pending.",
   "foundDate": "2026-12-08",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 pending"
  },
  {
   "address": "19735 Greenview Ave, Detroit, MI 48219",
@@ -7899,10 +7899,10 @@
   "baths": 1,
   "sqft": 1302,
   "type": "MLS \u2013 double-lot renovation opportunity",
-  "note": "Montgomery Co. 1929 single-family, 4BR/1BA, 1,302 sq ft. Double-lot renovation opportunity; includes the adjoining lot at 2000 Kipling Dr, about 14,600 sq ft combined land. Requires a full renovation. Seller financing considered. Added to site 23 days ago. MLS 973117. Status Active. Page loads. No value estimate on listing, spread not calculated; verify comps.",
+  "note": "Montgomery Co. 1929 single-family, 4BR/1BA, 1,302 sq ft. Double-lot renovation opportunity; includes the adjoining lot at 2000 Kipling Dr, about 14,600 sq ft combined land. Requires a full renovation. Seller financing considered. Added to site 23 days ago. MLS 973117. Status Active. Page loads. No value estimate on listing, spread not calculated; verify comps. Re-checked 2026-12-21: listing page returns Property Not Found.",
   "foundDate": "2026-12-09",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "127 Michigan Ave, Hartford, MI 49057",
@@ -8349,10 +8349,10 @@
   "baths": 3,
   "sqft": 3794,
   "type": "MLS \u2013 historic rehab, major water damage",
-  "note": "Summit Co. 1902 Queen Anne, 6BR/3BA. Needs a contractor; major water damage from a burst pipe, structural work needs full evaluation; demolition postponed pending a rehab plan. Entry requires a waiver. Offer below list may need court approval. House for sale. No value estimate on listing, spread not calculated; verify comps.",
+  "note": "Summit Co. 1902 Queen Anne, 6BR/3BA. Needs a contractor; major water damage from a burst pipe, structural work needs full evaluation; demolition postponed pending a rehab plan. Entry requires a waiver. Offer below list may need court approval. House for sale. No value estimate on listing, spread not calculated; verify comps. Re-checked 2026-12-18: listing shows Pending.",
   "foundDate": "2026-12-16",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 pending"
  },
  {
   "address": "2410 Old Hobart St, Lake Station, IN 46405",
@@ -8364,10 +8364,10 @@
   "baths": 2,
   "sqft": 2500,
   "type": "MLS \u2013 price far below estimates",
-  "note": "Lake Co. 1962 brick ranch on 1.2 wooded acres, finished basement, 2-car detached garage. Description calls it a solid home in a great location, no condition detail; it opens with 'multiple offers, highest and best due by Thursday July 30', which looks stale. Price history shows listed 2026-07-24 at $155,000; page now shows $55,000. Listing Status Active, InStock (verified 2026-12-16 afternoon). Estimates $209,400 / $202,000 / $158,016. Repair guess $25k; verify price and condition with agent.",
+  "note": "Lake Co. 1962 brick ranch on 1.2 wooded acres, finished basement, 2-car detached garage. Description calls it a solid home in a great location, no condition detail; it opens with 'multiple offers, highest and best due by Thursday July 30', which looks stale. Price history shows listed 2026-07-24 at $155,000; page now shows $55,000. Listing Status Active, InStock (verified 2026-12-16 afternoon). Estimates $209,400 / $202,000 / $158,016. Repair guess $25k; verify price and condition with agent. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-16",
   "spread": 52864,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "2204 Flowery Mound Rd, McAlester, OK 74501",
@@ -8379,10 +8379,10 @@
   "baths": 2,
   "sqft": 1684,
   "type": "MLS \u2013 renovation opportunity, 5 acres",
-  "note": "Pittsburg Co. 1976 brick 3BR/2BA on 5 acres, 2-car attached garage, fireplace. Listing says opportunity for renovation and improvement; personal property and debris remain on-site and visible discoloration inside, source not determined. Listed 2026-12-14, Active (verified 2026-12-16 afternoon). Estimates $230,500 / $205,206 / $258,000. Price is slightly above the ~$80k target. Repair guess $30k.",
+  "note": "Pittsburg Co. 1976 brick 3BR/2BA on 5 acres, 2-car attached garage, fireplace. Listing says opportunity for renovation and improvement; personal property and debris remain on-site and visible discoloration inside, source not determined. Listed 2026-12-14, Active (verified 2026-12-16 afternoon). Estimates $230,500 / $205,206 / $258,000. Price is slightly above the ~$80k target. Repair guess $30k. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-16",
   "spread": 43864,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "2043 Felicia Ave, Youngstown, OH 44504",
@@ -8424,10 +8424,10 @@
   "baths": 2,
   "sqft": 2001,
   "type": "MLS \u2013 price cut, condition not stated",
-  "note": "Jefferson Co. Portland, 1900 two-story 3BR/2BA, ~2,000 sq ft, covered front porch. Description gives no condition detail and says agents should read MLS agent notes. Listed 2026-10-27 at $39,900, now $35,000. Active (verified 2026-12-16 afternoon). USDA estimates $111,000 / $97,665; Realtor.com estimates were lower ($35,137 / $100,000 / $34,800), so verify comps. Repair guess $25k.",
+  "note": "Jefferson Co. Portland, 1900 two-story 3BR/2BA, ~2,000 sq ft, covered front porch. Description gives no condition detail and says agents should read MLS agent notes. Listed 2026-10-27 at $39,900, now $35,000. Active (verified 2026-12-16 afternoon). USDA estimates $111,000 / $97,665; Realtor.com estimates were lower ($35,137 / $100,000 / $34,800), so verify comps. Repair guess $25k. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-16",
   "spread": 13032,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "7337 6 Mile Rd, Ramage, WV 25053",
@@ -8439,10 +8439,10 @@
   "baths": 2,
   "sqft": 1150,
   "type": "MLS \u2013 bathroom repairs needed",
-  "note": "Boone Co. 1952 one-story 2BR/2BA, 1.06 acres, 2-car garage. Listing says one bathroom needs redone (subfloor, shower, sink) and the other needs a stand-up shower replacement. Listed 2026-11-16, Active (verified 2026-12-16 afternoon). Only one value estimate shown, so verify comps. Repair guess $15k.",
+  "note": "Boone Co. 1952 one-story 2BR/2BA, 1.06 acres, 2-car garage. Listing says one bathroom needs redone (subfloor, shower, sink) and the other needs a stand-up shower replacement. Listed 2026-11-16, Active (verified 2026-12-16 afternoon). Only one value estimate shown, so verify comps. Repair guess $15k. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-16",
   "spread": 10140,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "710 S Bryan Ave, Aspermont, TX 79502",
@@ -8454,10 +8454,10 @@
   "baths": 1,
   "sqft": 770,
   "type": "MLS \u2013 investor opportunity, needs TLC",
-  "note": "Stonewall Co. 1950 3BR/1BA, 770 sq ft. Listing pitches it to investors; needs TLC, fix-and-flip or rental. Listed 2026-12-15, Active (verified 2026-12-16 afternoon). Estimates disagree a lot ($89,000 / $118,000 / $45,975), so verify comps. Repair guess $15k.",
+  "note": "Stonewall Co. 1950 3BR/1BA, 770 sq ft. Listing pitches it to investors; needs TLC, fix-and-flip or rental. Listed 2026-12-15, Active (verified 2026-12-16 afternoon). Estimates disagree a lot ($89,000 / $118,000 / $45,975), so verify comps. Repair guess $15k. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-16",
   "spread": 4127,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "14308 Rockdale St, Detroit, MI 48223",
@@ -8469,10 +8469,10 @@
   "baths": 1,
   "sqft": 704,
   "type": "MLS \u2013 investor, as-is",
-  "note": "Wayne Co. 1953 2BR/1BA ranch, 704 sq ft. Pitched to investors; seller selling as-is; property under surveillance. Listed 2026-10-16, Active (verified 2026-12-16 afternoon). Sold for $84,000 in Jan 2025. Estimates $71,000 / $78,277 / $60,500. Repair guess $15k.",
+  "note": "Wayne Co. 1953 2BR/1BA ranch, 704 sq ft. Pitched to investors; seller selling as-is; property under surveillance. Listed 2026-10-16, Active (verified 2026-12-16 afternoon). Sold for $84,000 in Jan 2025. Estimates $71,000 / $78,277 / $60,500. Repair guess $15k. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-16",
   "spread": 4048,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "9901 National Rd, Valley Grove, WV 26060",
@@ -8484,10 +8484,10 @@
   "baths": 1,
   "sqft": 986,
   "type": "MLS \u2013 fix and flip or tenant-occupied rental",
-  "note": "Ohio Co. 1952 3BR/1BA, 986 sq ft, one-car integral garage. Listing calls it a fix-and-flip or rental opportunity with a tenant already occupying. Listed 2026-10-13, Active (verified 2026-12-16 afternoon). Estimates $109,831 / $92,300 / $125,000. Repair guess $20k.",
+  "note": "Ohio Co. 1952 3BR/1BA, 986 sq ft, one-car integral garage. Listing calls it a fix-and-flip or rental opportunity with a tenant already occupying. Listed 2026-10-13, Active (verified 2026-12-16 afternoon). Estimates $109,831 / $92,300 / $125,000. Repair guess $20k. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-16",
   "spread": 1331,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "214 W Washington St, Monticello, IN 47960",
@@ -8514,10 +8514,10 @@
   "baths": 2,
   "sqft": 3562,
   "type": "MLS \u2013 duplex, price well below estimates",
-  "note": "Lucas Co. Rosedale, 1897 two-story duplex, 2 units (lower 2BR/1BA, upper 3BR/1BA), 3,562 sq ft, radiator heat, driveway parking. No description text on the listing, so condition is unknown. Listing shows 1 unit leased, unit 2 actual rent $1,000. Listed 2026-09-30 at $75,000; page now shows $58,000. Listing Status Active, InStock (verified 2026-12-16 evening). Estimates disagree ($158,900 / $208,000 / $74,910), so verify comps. Repair guess $30k.",
+  "note": "Lucas Co. Rosedale, 1897 two-story duplex, 2 units (lower 2BR/1BA, upper 3BR/1BA), 3,562 sq ft, radiator heat, driveway parking. No description text on the listing, so condition is unknown. Listing shows 1 unit leased, unit 2 actual rent $1,000. Listed 2026-09-30 at $75,000; page now shows $58,000. Listing Status Active, InStock (verified 2026-12-16 evening). Estimates disagree ($158,900 / $208,000 / $74,910), so verify comps. Repair guess $30k. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-16",
   "spread": 15089,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "15725 Grey Goose Dr, Spencer Township, MI 49326",
@@ -8529,10 +8529,10 @@
   "baths": 2,
   "sqft": 980,
   "type": "MLS \u2013 price cuts, needs updates",
-  "note": "Kent Co. 1978 two-story 3BR/2BA, 980 sq ft, 0.29 acre lot, 1-car attached garage with deck over it, steel roof, large yard. Listing says waiting for your updates; contents to be cleaned out before close. Listed 2026-09-22 at $249,900, cut to $152,900, $105,000, then $90,000; page now shows $79,990, Price reduced, Listing Status Active, InStock (verified 2026-12-16 evening). Estimates disagree a lot ($160,200 / $104,889 / $247,000), so verify comps. Repair guess $25k.",
+  "note": "Kent Co. 1978 two-story 3BR/2BA, 980 sq ft, 0.29 acre lot, 1-car attached garage with deck over it, steel roof, large yard. Listing says waiting for your updates; contents to be cleaned out before close. Listed 2026-09-22 at $249,900, cut to $152,900, $105,000, then $90,000; page now shows $79,990, Price reduced, Listing Status Active, InStock (verified 2026-12-16 evening). Estimates disagree a lot ($160,200 / $104,889 / $247,000), so verify comps. Repair guess $25k. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-16",
   "spread": 14497,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "829 Burch Ave, Lima, OH 45801",
@@ -8559,9 +8559,204 @@
   "baths": 1,
   "sqft": 1073,
   "type": "MLS \u2013 investor project, sold as-is",
-  "note": "Union Co. 1971 one-story brick 3BR/1BA, 1,073 sq ft, 0.34 acre lot. Listing pitches it to investors; sold AS IS, seller making no repairs; cash or conventional financing only. Listed 2026-11-13 at $52,900, changed to $49,000 on 2026-11-30. Price reduced, Listing Status Active, InStock (verified 2026-12-16 evening). Estimates $100,000 / $107,400 / $94,634. Repair guess $20k.",
+  "note": "Union Co. 1971 one-story brick 3BR/1BA, 1,073 sq ft, 0.34 acre lot. Listing pitches it to investors; sold AS IS, seller making no repairs; cash or conventional financing only. Listed 2026-11-13 at $52,900, changed to $49,000 on 2026-11-30. Price reduced, Listing Status Active, InStock (verified 2026-12-16 evening). Estimates $100,000 / $107,400 / $94,634. Repair guess $20k. Re-checked 2026-12-18: listing says no longer on the market.",
   "foundDate": "2026-12-16",
   "spread": 1475,
+  "status": "Gone \u2013 off market"
+ },
+ {
+  "address": "104 Grant Ave SE, Wagner, SD 57380",
+  "url": "https://usdaproperties.com/property/sd/57380/7105184150/",
+  "price": 50000,
+  "value": 140050,
+  "valueSource": "Avg of Collateral Analytics, Cotality (usdaproperties.com); $130.1k\u2013$150k",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1008,
+  "type": "MLS \u2013 investment opportunity, former rental, sold as-is",
+  "note": "Charles Mix Co. 1910 one-story frame ranch, 3BR/1BA, 1,008 sq ft, full basement, 7,000 sq ft lot (50 x 140), detached 1-car garage. Listing calls it an investment opportunity; previously used as an income-producing rental; sold as-is, potential for investors or renovators. Price history shows listed 2026-06-02 at $50,000; page shows Listed 2026-12-17 at $39,500. Listing Status Active, InStock (verified 2026-12-18 morning). Estimates $150,000 / $130,100. Repair guess $25k. Re-checked 2026-12-21: Listing Status Active, page now shows $50,000.",
+  "foundDate": "2026-12-18",
+  "spread": 23035,
+  "status": "Active"
+ },
+ {
+  "address": "1809 Benton St, Memphis, TN 38106",
+  "url": "https://www.realtor.com/realestateandhomes-detail/1809-Benton-St_Memphis_TN_38106_M72277-66633",
+  "price": 50000,
+  "value": 103340,
+  "valueSource": "Avg of 3 estimates (realtor.com)",
+  "beds": 4,
+  "baths": 1.5,
+  "sqft": 1585,
+  "type": "HUD home \u2013 needs TLC, sold as-is",
+  "note": "Shelby Co. 1959 brick 4BR/1.5BA, 1,585 sq ft, fenced backyard. Listing says it only requires some TLC; pitched to handy buyers, contractors and investors. HUD-owned, sold as-is, insured with escrow (IE); offers go through a HUD-registered agent on HUD Home Store. Listed 2026-12-17, House for sale, MLS status Active (verified 2026-12-18 morning). HUD sales have their own bid process, so confirm it can be put under contract. Estimates $99,900 / $115,120 / $95,000. Repair guess $25k. Re-checked 2026-12-21: realtor.com still shows House for sale at $50,000.",
+  "foundDate": "2026-12-18",
+  "spread": -2662,
+  "status": "Active"
+ },
+ {
+  "address": "66 Van Buren St, Lockport, NY 14094",
+  "url": "https://usdaproperties.com/property/ny/14094/4299414600/",
+  "price": 69900,
+  "value": 75809,
+  "valueSource": "Avg of Collateral Analytics, Cotality, Quantarium (usdaproperties.com); $50k\u2013$120.4k",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1261,
+  "type": "MLS \u2013 investor special, sold as-is, multiple price cuts",
+  "note": "Niagara Co. 1870 two-story, 3BR/1BA (one bedroom on main level), 1,261 sq ft, partial basement, 2,614 sq ft lot, driveway, no garage, fenced back yard, covered front porch. Listing calls it an Investor Special for a fix-and-flip or rental; sold as-is, priced to move. Listed 2026-03-24 at $79,900, cut repeatedly to $47,900 on 2026-09-16; page now shows $39,900, Price reduced, Listing Status Active, InStock (verified 2026-12-18 morning). Estimates disagree ($57,000 / $50,000 / $120,428), so verify comps. Repair guess $25k. Re-checked 2026-12-21: Listing Status Active, page now shows $69,900.",
+  "foundDate": "2026-12-18",
+  "spread": -41834,
+  "status": "Active"
+ },
+ {
+  "address": "2317 Grand Ave, Granite City, IL 62040",
+  "url": "https://www.craigslist.org/view/d/granite-city-contractor-special-bed/drFtnmgSY37wM2FeXM69sC",
+  "price": 22000,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1124,
+  "type": "Craigslist by owner \u2013 contractor special, cash sale",
+  "note": "2BR/1BA, about 1,124 sq ft. Post says the property needs significant repairs including electrical, plumbing and heating, and has been reported as red-tagged. Cash sale only, $22,000 or best offer, marked price drop. Seller claims ARV over $100,000, but no value estimate is shown, so spread not calculated; verify comps. Posted 2026-12-21; post loads (verified 2026-12-21 afternoon).",
+  "foundDate": "2026-12-21",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "1483 Wooddell Dr, Jackson, MS 39212",
+  "url": "https://usdaproperties.com/property/ms/39212/8536989200/",
+  "price": 33000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 2295,
+  "type": "MLS \u2013 investor opportunity, sold as-is, cash buyers",
+  "note": "Hinds Co. 1970 3BR/2BA, 2,295 sq ft, 0.32-acre corner lot in Oak Forest. Listing calls all investors and cash buyers; needs work, sold AS-IS, seller makes no repairs. Listed 2026-12-17. realtor.com shows House for sale at $33,000 and Crye-Leike shows Active (verified 2026-12-21 afternoon). No value estimate shown on the listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-21",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "5127 Adams Ave, Ashtabula, OH 44004",
+  "url": "https://usdaproperties.com/property/oh/44004/4331034797/",
+  "price": 34500,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": null,
+  "type": "MLS \u2013 significant renovation, priced for condition",
+  "note": "Ashtabula Co. 1910 3BR/1BA. Listing says significant renovation is needed throughout and is priced to reflect its current condition; pitched to investors and renovators. Listed 2026-12-18. realtor.com shows House for sale at $34,500 (verified 2026-12-21 afternoon). No value estimate shown on the listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-21",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "132 Merry Dr NW, Milledgeville, GA 31061",
+  "url": "https://usdaproperties.com/property/ga/31061/6805458980/",
+  "price": 39900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1248,
+  "type": "MLS \u2013 manufactured home, sold as-is, cash preferred",
+  "note": "Baldwin Co. 1994 manufactured home, 3BR/2BA, 1,248 sq ft, about 1.36 acres. Listing says sold as-is; cash is preferred, financed offers considered; seller assisted by an attorney in fact. Listed 2026-12-18. realtor.com shows House for sale at $39,900 (verified 2026-12-21 afternoon). No value estimate shown on the listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-21",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "809 Vandever Ave, Wilmington, DE 19802",
+  "url": "https://usdaproperties.com/property/de/19802/6263631958/",
+  "price": 49900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1125,
+  "type": "MLS \u2013 investor alert, complete rehab, cash offers only, as-is",
+  "note": "New Castle Co. 1900 rowhome, 3BR, 1,125 sq ft. Listing is an investor alert for a fix-and-flip or rental; requires extensive rehabilitation, sold strictly AS-IS WHERE-IS, seller makes no repairs, CASH OFFERS ONLY. realtor.com shows Townhouse for sale at $49,900 (verified 2026-12-21 afternoon). No value estimate shown on the listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-21",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "16155 Beaverland St, Detroit, MI 48219",
+  "url": "https://usdaproperties.com/property/mi/48219/4981957883/",
+  "price": 49900,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 903,
+  "type": "MLS \u2013 investor or sweat-equity buyer, needs TLC",
+  "note": "Wayne Co. 1939 3BR/1BA bungalow, 903 sq ft, Redford Highlands. Listing says perfect for an investor or first-time buyer not afraid of a little sweat; with some TLC it could be a starter home or rental. Listed 2026-12-18. realtor.com shows House for sale at $49,900 (verified 2026-12-21 afternoon). No value estimate shown on the listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-21",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "247 Dona Ave, Jackson, MS 39212",
+  "url": "https://usdaproperties.com/property/ms/39212/7280567431/",
+  "price": 60000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1812,
+  "type": "MLS \u2013 investor special, sold as-is",
+  "note": "Hinds Co. 1962 3BR/2BA, 1,812 sq ft, 0.34-acre lot. Listing is an investor special for investors, house flippers and renovation buyers; sold AS-IS. Listed 2026-12-18. Houzeo shows MLS status Active; realtor.com shows House for sale at $60,000 (verified 2026-12-21 afternoon). No value estimate shown on the listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-21",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "17501 Pierson St, Detroit, MI 48219",
+  "url": "https://usdaproperties.com/property/mi/48219/3872182487/",
+  "price": 75000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1.5,
+  "sqft": 1287,
+  "type": "MLS \u2013 full renovation, vacant",
+  "note": "Wayne Co. 1964 brick 3BR/1.5BA ranch, 1,287 sq ft, unfinished basement, 2-car garage. Listing says vacant and cleared out; full renovation opportunity: no appliances, garage doors, ceiling and roof need repairs, HVAC should be evaluated; pitched for flip, rental or BRRRR. Listed 2026-12-19. realtor.com shows House for sale at $75,000 (verified 2026-12-21 afternoon). No value estimate shown on the listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-21",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "37 Linden St, Avon, NY 14414",
+  "url": "https://usdaproperties.com/property/ny/14414/4655497680/",
+  "price": 75000,
+  "value": null,
+  "valueSource": null,
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1261,
+  "type": "MLS \u2013 investor renovation project",
+  "note": "Livingston Co. 1936 3BR/1BA ranch, 1,261 sq ft, nearly half acre, 2-car garage. Listing calls all investors, flippers and renovation buyers. Delayed negotiations, all offers due 1/04/27 at 11 AM. Listed 2026-12-19. realtor.com shows House for sale at $75,000 (verified 2026-12-21 afternoon). No value estimate shown on the listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-21",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "1430 35th Ave N, Birmingham, AL 35207",
+  "url": "https://usdaproperties.com/property/al/35207/7856301663/",
+  "price": 15000,
+  "value": 27355,
+  "valueSource": "Avg of Collateral Analytics, Cotality, Quantarium (usdaproperties.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1232,
+  "type": "MLS \u2013 investor/rental, needing TLC",
+  "note": "Jefferson Co. 1920 3BR/1BA, 1,232 sq ft, 6,534 sq ft lot, North Birmingham. Listing says perfect for a rental property, needing lots of TLC; pitched to investors and landlords. Listed 2026-12-18, Listing Status Active. Estimates $26,000 / $25,300 / $30,765. Repair guess $12k.",
+  "foundDate": "2026-12-21",
+  "spread": -7852,
   "status": "Active"
  }
 ]
