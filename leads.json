@@ -3821,7 +3821,7 @@
   "type": "MLS \u2013 as-is",
   "note": "1995 3/2 sold as-is; two rear rooms updated. Estimates $93k\u2013$101k. Repair guess $20k.",
   "spread": 7796,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-31"
  },
  {
@@ -9477,6 +9477,66 @@
   "note": "Attention Investors - Collier Heights Value-Add Opportunity. 1955 brick-and-siding 3BR/1BA single-level ranch. Pitched as a buy-and-hold rental or fix-and-flip. On the market 1 day, MLS# 7881640. Listing page loads and shows $69,700. Zillow Zestimate $168,000. Repair guess $25k.",
   "foundDate": "2026-12-23",
   "spread": 22900,
+  "status": "Active"
+ },
+ {
+  "address": "9945 Berkshire St, Detroit, MI 48224",
+  "url": "https://www.exprealty.com/detroit-mi-real-estate/outer-drive-hayes/9945-berkshire-st",
+  "price": 24900,
+  "value": 61900,
+  "valueSource": "Zestimate (Zillow)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1050,
+  "type": "MLS \u2013 investor rehab, sold as-is, foundation damage",
+  "note": "1968 brick ranch, 3BR/1BA, about 1,050 sq ft, full unfinished basement, 2-car detached garage. Listing: 'Calling all investors and experienced rehabbers!' Extensive foundation damage requiring structural repair. Vacant, sold AS-IS. Listing cites an estimated ARV around $135,000, which is an after-repair figure, not an as-is value. MLS# 20261099942, listed Dec 23, 2026, days active 0. eXp page loads and shows $24,900 and Not Sold Yet. Zillow Zestimate $61,900. Repair guess $35k because of the foundation damage.",
+  "foundDate": "2026-12-23",
+  "spread": -16570,
+  "status": "Active"
+ },
+ {
+  "address": "14614 Robson St, Detroit, MI 48227",
+  "url": "https://www.exprealty.com/detroit-mi-real-estate/14614-robson-st",
+  "price": 35000,
+  "value": 50700,
+  "valueSource": "Zestimate (Zillow)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1130,
+  "type": "MLS \u2013 investor special",
+  "note": "1924 3BR/1BA, about 1,130 sq ft, unfinished basement. Listing: 'Investor Special! Priced to sell!' Pitched for flip, rental portfolio, or BRRRR. MLS# 20261099963, listed Dec 23, 2026, days active 0. eXp page loads and shows $35,000 and Not Sold Yet. Zillow Zestimate $50,700. Repair guess $20k.",
+  "foundDate": "2026-12-23",
+  "spread": -19510,
+  "status": "Active"
+ },
+ {
+  "address": "2481 Peres Ave, Memphis, TN 38108",
+  "url": "https://www.exprealty.com/memphis-tn-real-estate/2481-peres-ave",
+  "price": 19990,
+  "value": null,
+  "valueSource": null,
+  "beds": 4,
+  "baths": 1,
+  "sqft": 1044,
+  "type": "MLS \u2013 investment opportunity, vacant renovation project",
+  "note": "1924 4BR/1BA, about 1,044 sq ft. Listing: 'Investment opportunity' and 'make this your next project'; vacant and easy to show. Potential to reconfigure into 3BR/2BA. MLS# 10236162, listed Dec 23, 2026, days active 0. eXp page loads and shows $19,990 and Not Sold Yet. No Zestimate on the Zillow search card, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-23",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "3369 Milwaukee St, Pittsburgh, PA 15219",
+  "url": "https://www.exprealty.com/pittsburgh-pa-real-estate/3369-milwaukee-st",
+  "price": 75000,
+  "value": null,
+  "valueSource": null,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 2479,
+  "type": "MLS \u2013 investor/contractor fixer, gutted to the studs",
+  "note": "1910 two-story, about 2,479 sq ft. Listing: 'Calling all investors and contractors!' Gutted to the studs and awaiting a complete transformation. Much of the demolition already done. MLS# 1786909, listed Dec 23, 2026, days active 0. eXp page loads and shows $75,000 and Not Sold Yet. No Zestimate on the Zillow search card, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-23",
+  "spread": null,
   "status": "Active"
  }
 ]
