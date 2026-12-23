@@ -521,7 +521,7 @@
   "type": "MLS",
   "note": "Reduced from $149k. Cash buyers only, full rehab, brick. Over $80k target.",
   "spread": -26589,
-  "status": "Active",
+  "status": "Gone \u2013 off market",
   "foundDate": "2026-10-21"
  },
  {
@@ -8787,7 +8787,7 @@
   "note": "1917 3BR single-family, 833 sq ft, about 1 acre, Southern Heights. Listing calls it an Investor Special and a renovation project, rental investment, or home to make your own. Description says 3-bedroom, 1.5-bath. Listed 2026-12-20. Listing page loads and shows InStock. No value estimate on the listing, so spread not calculated; verify comps.",
   "foundDate": "2026-12-22",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "8142 S Drexel Ave #1W, Chicago, IL 60619",
@@ -8817,7 +8817,7 @@
   "note": "1937 brick interior rowhome, 2BR/1BA, about 1,000 sq ft, Madison Eastend. Listing says offered as-is, a good opportunity for a buyer or investor ready to make it their own. Listed 2026-12-21. Listing page loads and shows InStock. No value estimate on the listing, so spread not calculated; verify comps.",
   "foundDate": "2026-12-22",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "6320 Jefferson St, Westport, KY 40077",
@@ -8847,7 +8847,7 @@
   "note": "1923 end-of-row brick townhome, 3BR. Listing header shows 2 baths and 1,617 sq ft; description says about 1,176 sq ft above grade and 1.5 baths. Requires substantial renovation and updating; sold strictly AS-IS. Seller says main tar roof rebuilt in 2020 and porch roof rebuilt in 2021. Listing page loads and shows InStock. No value estimate on the listing, so spread not calculated; verify comps.",
   "foundDate": "2026-12-22",
   "spread": null,
-  "status": "Active"
+  "status": "Gone \u2013 off market"
  },
  {
   "address": "214 S Pecan St, Dumas, AR",
@@ -8862,7 +8862,7 @@
   "note": "Post calls it a wholesale deal: ARV around $52K, estimated rehab $25K, rents for about $825/month. Sold as-is, cash or hard money, quick close. Value is the seller's ARV, not an independent estimate. Repair guess $25K (seller's estimate). Posted 2026-11-08; post loads (verified 2026-12-22 midday).",
   "foundDate": "2026-12-22",
   "spread": 1400,
-  "status": "Active"
+  "status": "Gone \u2013 listing removed"
  },
  {
   "address": "707 Hillmont Dr, Jackson, MS 39209",
@@ -8892,7 +8892,7 @@
   "note": "Post calls it a wholesale deal: ARV around $65K, estimated rehab $25K, rents for about $925/month. Sold as-is, cash or hard money, quick close. Value is the seller's ARV, not an independent estimate. Repair guess $25K (seller's estimate). Posted 2026-11-08; post loads (verified 2026-12-22 midday).",
   "foundDate": "2026-12-22",
   "spread": -9500,
-  "status": "Active"
+  "status": "Gone \u2013 listing removed"
  },
  {
   "address": "334 Eagle Ave, Lancaster, OH 43130",
@@ -9401,6 +9401,66 @@
   "type": "MLS \u2013 attention investors, sold as-is",
   "note": "1940, 2BR/1BA, 720 sq ft. Listing: 'Attention Investors! Hot water tank 2022. Property is sold AS IS.' Zillow shows Active, 4 hours on Zillow. No value estimate on the listing, so spread not calculated; verify comps. Page loads (verified 2026-12-22 evening).",
   "foundDate": "2026-12-22",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "5505 Yocum St, Philadelphia, PA 19143",
+  "url": "https://www.realtor.com/realestateandhomes-detail/5505-Yocum-St_Philadelphia_PA_19143_M35076-45937",
+  "price": 74900,
+  "value": 127347,
+  "valueSource": "Avg of 3 estimates on Realtor.com ($109,100 / $190,941 / $82,000)",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1131,
+  "type": "MLS \u2013 partially completed renovation, gutted, sold as-is where-is",
+  "note": "Two-story twin, 3BR, about 1,131 sq ft, built 1960. Interior largely gutted; renovation started (new entry door, framing, electrical wiring, 100-amp panel, PVC waste lines, PEX plumbing) but not finished. Pitched to investors, contractors and experienced renovators. Sold as-is, where-is. Realtor.com shows for sale. Estimates disagree a lot, so verify comps. Zillow Zestimate $110,500. Repair guess $35k.",
+  "foundDate": "2026-12-23",
+  "spread": -20757,
+  "status": "Active"
+ },
+ {
+  "address": "1609 2nd St W, Eveleth, MN 55734",
+  "url": "https://www.coldwellbankerhomes.com/mn/eveleth/1609-2nd-street-w/pid_75110977/",
+  "price": 29900,
+  "value": null,
+  "valueSource": null,
+  "beds": 5,
+  "baths": 2,
+  "sqft": 1728,
+  "type": "MLS \u2013 fixer-upper / fix-and-flip, cash terms",
+  "note": "1900 two-and-a-half-story, 5BR/2BA, about 1,728 sq ft, three parcels totaling about 0.36 acre, detached garage. Listing calls it a fixer-upper / fix-and-flip opportunity; plumbing and HVAC nonoperational, electrical condition unknown. Roof patched and partial foundation reinforcement done. Terms: cash. Status Active. Listed 2026-12-21. No value estimate on the listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-23",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "971 E Market St, Xenia, OH 45385",
+  "url": "https://www.localrealestateonline.com/property/ohdayton-1204238626/",
+  "price": 39900,
+  "value": 74000,
+  "valueSource": "Zestimate (Zillow)",
+  "beds": 2,
+  "baths": 1.5,
+  "sqft": 944,
+  "type": "MLS \u2013 strictly as-is, where-is",
+  "note": "1945 2BR, about 944 sq ft; sale includes a second parcel of about 7,110 sq ft. Listing says sold strictly AS-IS, WHERE-IS. MLS# 972889, status ACTIVE, 4 days on market. Zillow Zestimate $74,000. Repair guess $20k.",
+  "foundDate": "2026-12-23",
+  "spread": -8100,
+  "status": "Active"
+ },
+ {
+  "address": "293 S Miami Ave, Xenia, OH 45385",
+  "url": "https://www.residential.com/l/293-S-Miami-Ave-Xenia-OH-45385-d18f486438",
+  "price": 49900,
+  "value": null,
+  "valueSource": null,
+  "beds": 2,
+  "baths": 1,
+  "sqft": 964,
+  "type": "MLS \u2013 investor special, renovation started, sold as-is",
+  "note": "1900 2BR/1BA, about 964 sq ft, 0.18 acre. Listing: 'INVESTOR SPECIAL - OPPORTUNITY AWAITS!' Renovation started: new subflooring through much of the home, electrical updates, new electrical panel, some drywall. Sold as-is. MLS# 972748, status Active, listed Nov 12, 2026. Zillow shows no Zestimate, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-23",
   "spread": null,
   "status": "Active"
  }
