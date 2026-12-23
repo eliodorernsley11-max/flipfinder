@@ -7417,9 +7417,9 @@
   "baths": "2",
   "sqft": 1591,
   "type": "MLS \u2013 investment, needs some work",
-  "note": "Stark Co. 1915 colonial, 3BR/2BA; investment opportunity; home does need some work. MLS status Active; page loads. Realtor.com estimates $88,000 / $94,100 / $85,526. Repair guess $20k.",
+  "note": "Stark Co. 1915 colonial, 3BR/2BA; investment opportunity; home does need some work. MLS status Active; page loads. Realtor.com estimates $88,000 / $94,100 / $85,526. Repair guess $20k. Re-checked 2026-12-23: realtor.com shows Pending.",
   "spread": -7454,
-  "status": "Active",
+  "status": "Gone \u2013 pending",
   "foundDate": "2026-12-16",
   "metro": "Akron"
  },
@@ -9353,9 +9353,9 @@
   "baths": "2",
   "sqft": 1086,
   "type": "MLS \u2013 investment, cash offers, sold as-is",
-  "note": "Allen Co. 1920 ranch-style home on a corner lot, listed as 3BR/2BA, 1,086 sq ft, close to downtown and Ivy Tech; pitched to skilled homeowners or investors as an opportunity with potential; some windows look newer. Listing asks buyers to make their best cash offer; sold as-is; quick closing/possession before the holidays. Listed 2026-12-18. MLS status Active (for sale) on realtor.com; page loads (checked 2026-12-18). Realtor.com estimates $132,042 / $123,400 / $144,000. Repair guess $30k.",
+  "note": "Allen Co. 1920 ranch-style home on a corner lot, listed as 3BR/2BA, 1,086 sq ft, close to downtown and Ivy Tech; pitched to skilled homeowners or investors as an opportunity with potential; some windows look newer. Listing asks buyers to make their best cash offer; sold as-is; quick closing/possession before the holidays. Listed 2026-12-18. MLS status Active (for sale) on realtor.com; page loads (checked 2026-12-18). Realtor.com estimates $132,042 / $123,400 / $144,000. Repair guess $30k. Re-checked 2026-12-23: realtor.com shows Pending.",
   "spread": 10703,
-  "status": "Active",
+  "status": "Gone \u2013 pending",
   "foundDate": "2026-12-18",
   "metro": "Fort Wayne"
  },
