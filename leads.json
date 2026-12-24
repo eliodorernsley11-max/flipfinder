@@ -9718,5 +9718,20 @@
   "foundDate": "2026-12-24",
   "spread": null,
   "status": "Active"
+ },
+ {
+  "address": "18904 Huntington Rd, Detroit, MI 48219",
+  "url": "https://www.zillow.com/homedetails/18904-Huntington-Rd-Detroit-MI-48219/88657254_zpid/",
+  "price": 9900,
+  "value": 52900,
+  "valueSource": "Zestimate (Zillow)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 736,
+  "type": "MLS – investor special, motivated seller, sold as-is",
+  "note": "Northwest Detroit bungalow south of Seven Mile and east of Evergreen, 1941, 3BR/1BA, 736 sq ft, unfinished basement, covered front porch, 1-car detached garage, 5,227 sq ft lot. Listing: 'Investor special!' and 'Motivated Seller!'; sold as-is; can also be bought in a portfolio package of other Section 8 occupied and vacant homes; showings require a licensed agent; buyer pays Detroit Investment Co a $295 processing fee at closing. MLS# 20261100051, about 12 hours on Zillow. Zillow shows For sale, not pending. Zestimate $52,900. Repair scope not stated, so repair guess $20k is rough; verify condition and comps. Page loads (verified 2026-12-24 midday).",
+  "foundDate": "2026-12-24",
+  "spread": 7130,
+  "status": "Active"
  }
 ]
