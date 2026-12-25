@@ -10750,5 +10750,53 @@
   "status": "Active",
   "foundDate": "2026-12-25",
   "metro": "Akron"
+ },
+ {
+  "address": "7763 Brace St, Detroit, MI 48228",
+  "url": "https://www.realtor.com/realestateandhomes-detail/7763-Brace-St_Detroit_MI_48228_M37949-21965",
+  "price": 19000,
+  "value": 107800,
+  "valueSource": "Zestimate (Zillow)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 897,
+  "type": "MLS – fixer-upper",
+  "note": "1944 3BR/1BA ranch on large lot with detached garage, hardwood floors, full unfinished basement; listed Dec 24, 2026 at $19,000. Realtor.com page shows no AVM; Zillow search shows Zestimate $107,800. Heavy rehab assumed at this price. Repair guess $35k.",
+  "spread": 21460,
+  "status": "Active",
+  "foundDate": "2026-12-25",
+  "metro": "Detroit"
+ },
+ {
+  "address": "14614 Robson St, Detroit, MI 48227",
+  "url": "https://www.realtor.com/realestateandhomes-detail/14614-Robson-St_Detroit_MI_48227_M42678-23627",
+  "price": 35000,
+  "value": 77623,
+  "valueSource": "Avg of 3 estimates (realtor.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1130,
+  "type": "MLS – investor special",
+  "note": "1924 3BR/1BA home; listing says 'Investor Special! Priced to sell!' Pitched for flip, rental portfolio, or BRRRR. Realtor.com AVMs range $56,070-$98,000 (avg $77,623; Zillow Zestimate $50,700). Also tracked in national leads list. Repair guess $20k.",
+  "spread": -664,
+  "status": "Active",
+  "foundDate": "2026-12-25",
+  "metro": "Detroit"
+ },
+ {
+  "address": "12 W Wabash Ave, New Castle, PA 16102",
+  "url": "https://www.realtor.com/realestateandhomes-detail/12-W-Wabash-Ave_New-Castle_PA_16102_M40094-74560",
+  "price": 24900,
+  "value": 63361,
+  "valueSource": "Avg of 2 estimates (realtor.com)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1280,
+  "type": "MLS – as-is, rehab",
+  "note": "Mahoningtown section of New Castle (Lawrence Co.). 1910 2-story 2BR/1BA needing full interior renovation, including significant second-floor water and ceiling damage; pitched to investors/renovators and sold as-is. Realtor.com AVMs $58,022 and $68,700. Repair guess $30k.",
+  "spread": -10547,
+  "status": "Active",
+  "foundDate": "2026-12-25",
+  "metro": "Youngstown"
  }
 ]

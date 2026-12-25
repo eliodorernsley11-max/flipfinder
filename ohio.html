@@ -9,7 +9,7 @@ main{max-width:1100px;margin:auto;padding:20px}h1{margin:0 0 4px}.meta{color:var
 .c h3{font-weight:600;letter-spacing:-.01em}.p{font-weight:700!important;letter-spacing:-.03em}.tag{background:#f3f1ec!important;border-radius:999px!important;font-weight:600!important;padding:3px 10px!important}.tag.y{background:var(--ink)!important;color:var(--y2)}
 .pos{color:#2f7d55!important}.btn{background:var(--ink)!important;color:#fff!important;border-radius:12px!important;padding:11px!important;font-weight:600!important}.btn:hover{background:#2a2c33!important}h2{letter-spacing:.1em;font-size:12px!important;text-transform:uppercase}</style></head><body>
 <nav><div class="logo"><i>◆</i>FlipFinder AI</div><a href="index.html">BROWSE DEALS</a><a href="leads.html">LIVE LEADS</a><a class="on" href="ohio.html">OHIO &amp; NEARBY</a><a href="states.html">OTHER STATES</a><a href="guide.html">FIRST DEAL GUIDE</a><a href="calculator.html">PROFIT CALCULATOR</a><a href="#" onclick="GC.profile();return false">MY INFO</a></nav>
-<main><h1>Ohio & Nearby Leads</h1><div class="meta">Last updated: Dec 25, 2026, 9:41 AM ET · Real listings found on public sites</div>
+<main><h1>Ohio & Nearby Leads</h1><div class="meta">Last updated: Dec 25, 2026, 1:35 PM ET · Real listings found on public sites</div>
 <div class="warn"><b>Spreads are rough.</b> Spread = 70% of the listing's automated value estimate − a guessed repair cost − asking price. The estimates are as-is AVMs, not after-repair values. Verify comps, check that the listing is still active, and confirm the seller allows assignment before you make an offer.</div>
 <div id="mf" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0"><button class="btn" data-m="All" style="cursor:pointer">All</button></div><div class="grid" id="g"></div><h2 id="oh"></h2><div class="grid" id="o"></div></main>
 <script>const FALLBACK=[
@@ -10764,8 +10764,56 @@ main{max-width:1100px;margin:auto;padding:20px}h1{margin:0 0 4px}.meta{color:var
   "status": "Active",
   "foundDate": "2026-12-25",
   "metro": "Akron"
+ },
+ {
+  "address": "7763 Brace St, Detroit, MI 48228",
+  "url": "https://www.realtor.com/realestateandhomes-detail/7763-Brace-St_Detroit_MI_48228_M37949-21965",
+  "price": 19000,
+  "value": 107800,
+  "valueSource": "Zestimate (Zillow)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 897,
+  "type": "MLS – fixer-upper",
+  "note": "1944 3BR/1BA ranch on large lot with detached garage, hardwood floors, full unfinished basement; listed Dec 24, 2026 at $19,000. Realtor.com page shows no AVM; Zillow search shows Zestimate $107,800. Heavy rehab assumed at this price. Repair guess $35k.",
+  "spread": 21460,
+  "status": "Active",
+  "foundDate": "2026-12-25",
+  "metro": "Detroit"
+ },
+ {
+  "address": "14614 Robson St, Detroit, MI 48227",
+  "url": "https://www.realtor.com/realestateandhomes-detail/14614-Robson-St_Detroit_MI_48227_M42678-23627",
+  "price": 35000,
+  "value": 77623,
+  "valueSource": "Avg of 3 estimates (realtor.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1130,
+  "type": "MLS – investor special",
+  "note": "1924 3BR/1BA home; listing says 'Investor Special! Priced to sell!' Pitched for flip, rental portfolio, or BRRRR. Realtor.com AVMs range $56,070-$98,000 (avg $77,623; Zillow Zestimate $50,700). Also tracked in national leads list. Repair guess $20k.",
+  "spread": -664,
+  "status": "Active",
+  "foundDate": "2026-12-25",
+  "metro": "Detroit"
+ },
+ {
+  "address": "12 W Wabash Ave, New Castle, PA 16102",
+  "url": "https://www.realtor.com/realestateandhomes-detail/12-W-Wabash-Ave_New-Castle_PA_16102_M40094-74560",
+  "price": 24900,
+  "value": 63361,
+  "valueSource": "Avg of 2 estimates (realtor.com)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1280,
+  "type": "MLS – as-is, rehab",
+  "note": "Mahoningtown section of New Castle (Lawrence Co.). 1910 2-story 2BR/1BA needing full interior renovation, including significant second-floor water and ceiling damage; pitched to investors/renovators and sold as-is. Realtor.com AVMs $58,022 and $68,700. Repair guess $30k.",
+  "spread": -10547,
+  "status": "Active",
+  "foundDate": "2026-12-25",
+  "metro": "Youngstown"
  }
-]];
+];
 const $=n=>n==null?'—':'$'+Math.round(n).toLocaleString();
 function card(d){const s=d.spread==null?'<span class="na">No estimate</span>':`<span class="${d.spread>=0?'pos':'neg'}">${d.spread>=0?'+':'−'}${$(Math.abs(d.spread))}</span>`;
 return `<div class="c"><div><span class="tag ${d.status=='Active'?'y':''}">${d.status}</span> <span class="tag">${d.type}</span></div><h3>${d.address}</h3><div class="n">${d.metro||''}</div><div class="p">${$(d.price)}</div>
