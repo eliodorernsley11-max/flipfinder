@@ -191,7 +191,7 @@
   "type": "MLS",
   "note": "Tenant occupied, cash only.",
   "spread": -3346,
-  "status": "Active",
+  "status": "Gone – off market",
   "foundDate": "2026-10-20"
  },
  {
@@ -1436,7 +1436,7 @@
   "type": "MLS – duplex",
   "note": "Duplex in the Medical District, two blocks from Springfield Clinic and Memorial Medical Center; could convert back to single-family. Sold as-is, no condition details given. Built 1900. Repair guess $25k.",
   "spread": 9370,
-  "status": "Active",
+  "status": "Gone – off market",
   "foundDate": "2026-10-23"
  },
  {
@@ -1527,7 +1527,7 @@
   "note": "Brick two-unit, two 3-bed units, marketed to investors. No condition details given. Built 1923. Only one estimate, so check comps. Repair guess $25k.",
   "foundDate": "2026-10-23",
   "spread": 11360,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "2962 Pingree St, Detroit, MI 48206",
@@ -1572,7 +1572,7 @@
   "note": "Pitched to investors as a canvas for updates; hardwood floors, 0.51-acre lot. Sold for $110k in 2024. Built 1955. Repair guess $20k.",
   "foundDate": "2026-10-23",
   "spread": 9177,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "2999 Eagles Crest Cir Apt A, Indianapolis, IN 46214",
@@ -1647,7 +1647,7 @@
   "note": "INVESTOR ALERT: strictly as-is. Seller got it through a tax-lien foreclosure and has never been inside. Price cut from $59.9k. Built 1909. Repair guess $30k.",
   "foundDate": "2026-10-23",
   "spread": -2357,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "511 Shasta Dr, Toledo, OH 43609",
@@ -1872,7 +1872,7 @@
   "note": "Investor's special, needs work, sold as-is. 4 bed row home near Temple University. Estimates range widely ($69k–$147k). Built 1925. Repair guess $30k.",
   "foundDate": "2026-10-26",
   "spread": -15867,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "2720 N Hicks St, Philadelphia, PA 19132",
@@ -1887,7 +1887,7 @@
   "note": "Calling all cash buyers and investors; needs a complete renovation, sold strictly as-is, bring all offers. Built 1939. Repair guess $35k. Price cut to $39k (seen 10/30/26).",
   "foundDate": "2026-10-26",
   "spread": -10722,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "71 E Ashmead St, Philadelphia, PA 19144",
@@ -2277,7 +2277,7 @@
   "note": "Point Place 2-story, 3 bd, full basement, 2-car detached garage; newer furnace and A/C. Minimum-bid auction Nov 12, 3:00 PM (min bid $59k; final price will likely be higher). Auction terms usually don't allow assigning the contract, so confirm with the auction company first. Repair guess $25k.",
   "foundDate": "2026-10-28",
   "spread": 36235,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "2532 Beatrice St, Springfield, OH 45503",
@@ -2471,7 +2471,7 @@
   "type": "MLS – as-is fixer-upper",
   "note": "1976 brick ranch fixer-upper with an updated roof, sold as-is. Estimates disagree a lot, so check comps. Relisted 10/6/26 after coming off market in March. Repair guess $15k.",
   "spread": -11499,
-  "status": "Active",
+  "status": "Gone – off market",
   "foundDate": "2026-10-28"
  },
  {
@@ -3042,7 +3042,7 @@
   "note": "Brick attached 2/1; cosmetic and finish work remain plus front-porch repairs. Sold as-is, seller has an attorney in fact. Estimates range $35k–$80k. Repair guess $15k.",
   "foundDate": "2026-10-30",
   "spread": -1633,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "956 Bank St, East Liverpool, OH 43920",
@@ -3162,7 +3162,7 @@
   "note": "Two-story 3/1 with well-kept exterior; needs updating and TLC. Repair guess $15k.",
   "foundDate": "2026-10-30",
   "spread": -16191,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "2410 N Shore Dr, Linesville, PA 16424",
@@ -3222,7 +3222,7 @@
   "note": "Renovation started with walls opened up; 2 beds, working bath. Sold as-is, motivated seller (shed extra $4k). Repair guess $30k.",
   "foundDate": "2026-10-30",
   "spread": -18742,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "1723 Pulaski Ave, Coal Township, PA 17866",
@@ -4722,7 +4722,7 @@
   "note": "Cleaned out and ready for rehab, pitched to investors/flippers; seller accepts cash-only offers, quick close. Reduced from $55k. Estimates $54k–$116k (avg $83.6k). Repair guess $20k.",
   "foundDate": "2026-11-02",
   "spread": -10448,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "14337 Dacosta St, Detroit, MI 48223",
@@ -5142,7 +5142,7 @@
   "note": "Small bungalow pitched as a fixer-upper for rehab or flip, sold as-is. Estimates $110,000 / $116,124. Repair guess $25k.",
   "foundDate": "2026-11-03",
   "spread": 6196,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "429 7th Ave W, Huntington, WV 25701",
@@ -5157,7 +5157,7 @@
   "note": "Pitched as an investment opportunity, currently used as a rental; finished attic with bath. Only one estimate shown. Repair guess $25k.",
   "foundDate": "2026-11-03",
   "spread": 5845,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "3509 E 46th St, Cleveland, OH 44105",
@@ -5262,7 +5262,7 @@
   "note": "1898 1BR/1BA, sold AS-IS, ready for renovation, 1-car garage; listed 2026-10-05, Dayton MLS via Coldwell Banker Heritage. Asking is 27.7% below AVM average but 70% math is negative, so only works at a lower contract price. Repair guess $15k.",
   "foundDate": "2026-11-09",
   "spread": -16566,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "400 Chestnut St, Osawatomie, KS 66064",
@@ -5517,7 +5517,7 @@
   "note": "1858 2-story, new metal roof, 1-car detached garage; interior is a clean slate to finish. Listed 2026-10-09 (Meigs Co.). Estimates conflict ($30k vs $50k), verify comps. Repair guess $12k.",
   "foundDate": "2026-11-23",
   "spread": -13736,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "891 Louisiana St, Gary, IN 46402",
@@ -5532,7 +5532,7 @@
   "note": "1942 ranch on full basement, needs full rehab; utilities off and meters not present. Listed 2026-09-25. Estimates conflict, verify comps. Repair guess $30k.",
   "foundDate": "2026-11-23",
   "spread": -26927,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "13710 Mann Ave, Cleveland, OH 44112",
@@ -7167,7 +7167,7 @@
   "note": "Richland/Huron Co. Requires renovation, sold in current condition; liability waiver required to enter; cash or renovation financing suggested. Listed 2026-08-03. Estimates range $62k–$178k. Repair guess $35k.",
   "foundDate": "2026-12-07",
   "spread": -217,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "10 High St, Chauncey, OH 45719",
@@ -7242,7 +7242,7 @@
   "note": "Switzerland Co. 'Investors Special' 1860 Victorian fixer-upper; description says 3-4 bedrooms (header shows 2); two inoperable fireplaces, hardwood floors, fenced yard. Listed 2026-09-29 by River Ridge Realtors. Estimates split widely (Quantarium $168k vs Cotality $94k), so verify comps. Repair guess $25k.",
   "foundDate": "2026-12-07",
   "spread": -699,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "39150 Jewett Scio Rd, Jewett, OH 43986",
@@ -7257,7 +7257,7 @@
   "note": "Harrison Co., eastern Ohio. Small fixer-upper on almost an acre with 4-vehicle carport, sun porch and mudroom; needs upgrades; could be a rental or flip. Well/septic, oil heat. Listed 2026-10-13 by Sulek & Experts Real Estate. Repair guess $15k.",
   "foundDate": "2026-12-07",
   "spread": -5774,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "1324 Center St, Portsmouth, OH 45662",
@@ -7317,7 +7317,7 @@
   "note": "Two-family duplex (2 units, 2BR/1BA each) with extensive fire and smoke damage, mainly on first level; pitched to experienced investors/contractors; full basement. Listed 2026-08-08 by BHHS Stouffer Realty. Estimates split widely (Collateral Analytics $118k vs Cotality $46k), so verify comps. Repair guess $40k.",
   "foundDate": "2026-12-07",
   "spread": -29900,
-  "status": "Active"
+  "status": "Gone – off market"
  },
  {
   "address": "817 Faulkner Ave, Dayton, OH 45402",
@@ -9042,7 +9042,7 @@
   "note": "2BR/1BA with full basement. Pitched as a flip or rental rehab project; sold strictly as-is, where-is; cash sale or seller financing. Seller says it settles back taxes or liens at closing. Updated 2026-12-20; post loads (verified 2026-12-22 midday). No value estimate on the listing, so spread not calculated; verify comps.",
   "foundDate": "2026-12-22",
   "spread": null,
-  "status": "Active"
+  "status": "Gone – listing removed"
  },
  {
   "address": "572 Alberts Dr, Monessen, PA 15062",
@@ -9897,6 +9897,51 @@
   "note": "1890 3BR/1BA Colonial in Slavic Village, about 2,281 sq ft, full basement, detached two-car garage. Listing pitches a value-add opportunity for investors to renovate and resell or BRRR. Unfinished upstairs space. About 1 day on Zillow when checked. Zillow shows for sale. Page loads (verified 2026-12-24 evening). No value estimate shown on the listing, so spread not calculated; verify comps.",
   "foundDate": "2026-12-24",
   "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "2611 Georgetown Rd, Baltimore, MD 21230",
+  "url": "https://www.zillow.com/homedetails/2611-Georgetown-Rd-Baltimore-MD-21230/36546209_zpid/",
+  "price": 29900,
+  "value": 153900,
+  "valueSource": "Zestimate (Zillow)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1274,
+  "type": "Foreclosure – investment opportunity",
+  "note": "1920 2BR/1BA single-family in Morrell Park, about 1,274 sq ft, corner lot, walkout basement, side entrance. Listing pitches it as an investment opportunity for rental income or a retreat. Zillow shows Foreclosure and For sale, about 1 day on Zillow when checked. Zestimate $153,900. Page loads (verified 2026-12-25 morning). Repair scope not stated, so repair guess $20k is rough; verify condition and comps.",
+  "foundDate": "2026-12-25",
+  "spread": 57830,
+  "status": "Active"
+ },
+ {
+  "address": "5609 Bales Ave, Kansas City, MO 64130",
+  "url": "https://www.zillow.com/homedetails/5609-Bales-Ave-Kansas-City-MO-64130/2361765_zpid/",
+  "price": 69000,
+  "value": null,
+  "valueSource": null,
+  "beds": 4,
+  "baths": 2,
+  "sqft": 1429,
+  "type": "MLS – motivated seller, partially renovated, interior gutted",
+  "note": "Partially renovated bungalow, planned 4BR/2BA, about 1,429 sq ft. Listing says motivated seller; new roof, new siding, new HVAC and furnace, updated electrical, plumbing rough-in. Interior is gutted and framed, and interior completion is required. Pitched as a resale or rental project. About 23 days on Zillow when checked. Zillow shows for sale. Page loads (verified 2026-12-25 morning). No value estimate shown on the listing, so spread not calculated; verify comps.",
+  "foundDate": "2026-12-25",
+  "spread": null,
+  "status": "Active"
+ },
+ {
+  "address": "2222 Presstman St, Baltimore, MD 21216",
+  "url": "https://www.zillow.com/homedetails/2222-Presstman-St-Baltimore-MD-21216/36505541_zpid/",
+  "price": 65000,
+  "value": 66100,
+  "valueSource": "Zestimate (Zillow)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1360,
+  "type": "MLS – investor opportunity, needs rehab, strictly as-is",
+  "note": "1920 3BR/1BA brick townhome, about 1,360 sq ft, basement, covered front porch, private rear off-street parking. Listing: investor opportunity that requires rehabilitation, including roof repairs. Electricity is on and water is operational. Sold strictly as-is; seller will make no repairs or remove remaining personal property. Zillow shows for sale. Zestimate $66,100. Page loads (verified 2026-12-25 morning). Repair guess $25k.",
+  "foundDate": "2026-12-25",
+  "spread": -43730,
   "status": "Active"
  }
 ]
