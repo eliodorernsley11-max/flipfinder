@@ -6265,9 +6265,9 @@
   "baths": 2,
   "sqft": 1492,
   "type": "MLS – investor special, cash as-is",
-  "note": "Cash as-is; offer acceptance subject to probate and Detroit Land Bank approval. Listing text says fully rehabbed yet also as-is, so verify condition. Built 1911. MLS 61043194. No value estimate; spread not calculated; verify comps and assignment terms.",
+  "note": "Cash as-is; offer acceptance subject to probate and Detroit Land Bank approval. Listing text says fully rehabbed yet also as-is, so verify condition. Built 1911. MLS 61043194. No value estimate; spread not calculated; verify comps and assignment terms. Re-checked 2026-12-25 evening: Danberry page shows Pending.",
   "spread": null,
-  "status": "Active",
+  "status": "Gone – pending",
   "foundDate": "2026-12-06",
   "metro": "Detroit"
  },
@@ -10798,5 +10798,37 @@
   "status": "Active",
   "foundDate": "2026-12-25",
   "metro": "Youngstown"
+ },
+ {
+  "address": "216 Schwalm Ave NE, Canton, OH 44704",
+  "url": "https://www.realtor.com/realestateandhomes-detail/216-Schwalm-Ave-NE_Canton_OH_44704_M49249-29375",
+  "price": 30000,
+  "value": 69162,
+  "valueSource": "Avg of 3 estimates (realtor.com)",
+  "beds": 5,
+  "baths": 1,
+  "sqft": 2120,
+  "type": "MLS – fixer-upper",
+  "note": "1886 Canton colonial, 5BR/1BA, 2,120 sq ft, front and side porches. Listing asks 'Looking for your next fixer-upper?' and says the house has so much potential. Realtor.com AVMs $74,800, $51,687 and $81,000 (avg $69,162). Active when checked. Repair guess $30k.",
+  "spread": -11587,
+  "status": "Active",
+  "foundDate": "2026-12-25",
+  "metro": "Akron"
+ },
+ {
+  "address": "940 Clarendon Ave, Columbus, OH 43223",
+  "url": "https://www.realtor.com/realestateandhomes-detail/940-Clarendon-Ave_Columbus_OH_43223_M43917-45451",
+  "price": 98000,
+  "value": 145415,
+  "valueSource": "Avg of 3 estimates (realtor.com)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1001,
+  "type": "MLS – investor rehab",
+  "note": "1940 3BR/1BA, 1,001 sq ft, large lot. Listing says curb offers only, calling all investors, rehab to make it your own. Sale is contingent on the seller closing on their next home; do not disturb occupants. Realtor.com AVMs $154,400, $117,845 and $164,000 (avg $145,415). Active when checked. Repair guess $25k.",
+  "spread": -21210,
+  "status": "Active",
+  "foundDate": "2026-12-25",
+  "metro": "Columbus"
  }
 ]
