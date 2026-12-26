@@ -6985,9 +6985,9 @@
   "baths": 1.5,
   "sqft": null,
   "type": "MLS – needs updating, sold as-is",
-  "note": "Mahoning Co. 1927 one-story bungalow in Crandall Park North, 2BR/1.5BA, basement half bath, detached garage, fenced yard. Listing says needs updating, sold as-is. MLS status Active; page loads. Realtor.com estimates $121,000 / $120,715. Repair guess $20k.",
+  "note": "Mahoning Co. 1927 one-story bungalow in Crandall Park North, 2BR/1.5BA, basement half bath, detached garage, fenced yard. Listing says needs updating, sold as-is. MLS status Active; page loads. Realtor.com estimates $121,000 / $120,715. Repair guess $20k. Re-checked 2026-12-26 afternoon: Realtor.com shows Pending.",
   "spread": 19601,
-  "status": "Active",
+  "status": "Gone – pending",
   "foundDate": "2026-12-16",
   "metro": "Youngstown"
  },
@@ -10809,9 +10809,9 @@
   "baths": 1,
   "sqft": 2120,
   "type": "MLS – fixer-upper",
-  "note": "1886 Canton colonial, 5BR/1BA, 2,120 sq ft, front and side porches. Listing asks 'Looking for your next fixer-upper?' and says the house has so much potential. Realtor.com AVMs $74,800, $51,687 and $81,000 (avg $69,162). Active when checked. Repair guess $30k.",
+  "note": "1886 Canton colonial, 5BR/1BA, 2,120 sq ft, front and side porches. Listing asks 'Looking for your next fixer-upper?' and says the house has so much potential. Realtor.com AVMs $74,800, $51,687 and $81,000 (avg $69,162). Active when checked. Repair guess $30k. Re-checked 2026-12-26 afternoon: Realtor.com shows Pending.",
   "spread": -11587,
-  "status": "Active",
+  "status": "Gone – pending",
   "foundDate": "2026-12-25",
   "metro": "Akron"
  },
