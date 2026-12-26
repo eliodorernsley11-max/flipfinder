@@ -10830,5 +10830,37 @@
   "status": "Active",
   "foundDate": "2026-12-25",
   "metro": "Columbus"
+ },
+ {
+  "address": "137 Annadale Ave, Akron, OH 44304",
+  "url": "https://usdaproperties.com/property/oh/44304/4992409773/",
+  "price": 50000,
+  "value": 113000,
+  "valueSource": "Collateral Analytics estimate on usdaproperties.com",
+  "beds": 9,
+  "baths": 4,
+  "sqft": 2400,
+  "type": "MLS – investor renovation, sold as-is, triplex",
+  "note": "1901 triplex with three 3BR/1BA units, about 2,400 sq ft. Listing is an investor opportunity to take on a renovation, sold as-is, and subject to city violations. Seller will not finance. Listed 2026-12-18. Listing status Active. Asking price is 55.8% below the average estimate. Page loads (verified 2026-12-26 morning). Repair guess $30k.",
+  "spread": -900,
+  "status": "Active",
+  "foundDate": "2026-12-26",
+  "metro": "Akron"
+ },
+ {
+  "address": "117 Deersville Ave, Uhrichsville, OH 44683",
+  "url": "https://usdaproperties.com/property/oh/44683/4361589047/",
+  "price": 49900,
+  "value": 77031,
+  "valueSource": "Avg of Cotality, Quantarium, Collateral Analytics (usdaproperties.com)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1762,
+  "type": "MLS – renovation project, investor",
+  "note": "1900 2BR/1BA, about 1,762 sq ft, full basement. Listing asks buyers to bring renovation ideas and pitches it to investors or buyers looking to take on a renovation project. Listed 2026-12-23. Listing status Active. Asking price is 35.2% below the average estimate. Page loads (verified 2026-12-26 morning). Repair guess $15k.",
+  "spread": -10978,
+  "status": "Active",
+  "foundDate": "2026-12-26",
+  "metro": "Other Ohio"
  }
 ]
