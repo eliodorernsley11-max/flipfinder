@@ -8537,9 +8537,9 @@
   "baths": "1",
   "sqft": 945,
   "type": "MLS – needs complete rehabilitation, investor",
-  "note": "Wayne Co. 3BR bungalow in need of a complete rehabilitation; pitched to investors and contractors. Listed 2026-12-12. MLS status Active on realtor.com; page loads (checked 2026-12-17). Realtor.com estimate $59,400. Repair guess $40k.",
+  "note": "Wayne Co. 3BR bungalow in need of a complete rehabilitation; pitched to investors and contractors. Listed 2026-12-12. MLS status Active on realtor.com; page loads (checked 2026-12-17). Realtor.com estimate $59,400. Repair guess $40k. Re-checked 2026-12-26 evening: Realtor.com shows Pending.",
   "spread": -18419,
-  "status": "Active",
+  "status": "Gone – pending",
   "foundDate": "2026-12-17",
   "metro": "Detroit"
  },
@@ -8745,9 +8745,9 @@
   "baths": "1.5",
   "sqft": 1480,
   "type": "MLS – needs substantial work, sold as-is",
-  "note": "Wayne Co. Parkside Manor brick home, 1929, 3BR/1.5BA, 1,480 sq ft, newer roof; needs substantial work; sold as-is, seller makes no repairs; seller will consider land contract offers. Listing cites comparable rent of $1,300-$1,400/mo and ARV of $115,000-$130,000 after renovation (listing agent's figures). Listed 2026-12-10. MLS status Active on realtor.com; page loads (checked 2026-12-17). Realtor.com estimates $76,706 / $70,900 / $124,000. Repair guess $35k.",
+  "note": "Wayne Co. Parkside Manor brick home, 1929, 3BR/1.5BA, 1,480 sq ft, newer roof; needs substantial work; sold as-is, seller makes no repairs; seller will consider land contract offers. Listing cites comparable rent of $1,300-$1,400/mo and ARV of $115,000-$130,000 after renovation (listing agent's figures). Listed 2026-12-10. MLS status Active on realtor.com; page loads (checked 2026-12-17). Realtor.com estimates $76,706 / $70,900 / $124,000. Repair guess $35k. Re-checked 2026-12-26 evening: Realtor.com shows Pending.",
   "spread": -31626,
-  "status": "Active",
+  "status": "Gone – pending",
   "foundDate": "2026-12-17",
   "metro": "Detroit"
  },
@@ -10862,5 +10862,21 @@
   "status": "Active",
   "foundDate": "2026-12-26",
   "metro": "Other Ohio"
+ },
+ {
+  "address": "5472 Parker St, Detroit, MI 48213",
+  "url": "https://www.realtor.com/realestateandhomes-detail/5472-Parker-St_Detroit_MI_48213_M46243-21829",
+  "price": 40000,
+  "value": 63409,
+  "valueSource": "Avg of 3 estimates on Realtor.com ($62,300 / $61,000 / $66,928)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1428,
+  "type": "MLS – renovation project, sold as-is, probate",
+  "note": "1912 3BR/1BA, about 1,428 sq ft, basement, adjoining lot at 5476 Parker included. Listing: opportunity to renovate and complete unfinished projects; sold as-is, including remaining contents; sale subject to probate court approval. Listed 2026-12-26. Realtor.com shows for sale. Zillow Zestimate in search results was $37,200, below the asking price, so verify comps. Page loads (verified 2026-12-26 evening). Repair guess $20k.",
+  "foundDate": "2026-12-26",
+  "spread": -15613,
+  "status": "Active",
+  "metro": "Detroit"
  }
 ]
