@@ -10813,5 +10813,35 @@
     "foundDate": "2026-12-27",
     "spread": -37101,
     "status": "Active"
+  },
+  {
+    "address": "1024 Wagner Ave, Philadelphia, PA 19141",
+    "url": "https://www.zillow.com/homedetails/1024-Wagner-Ave-Philadelphia-PA-19141/10465990_zpid/",
+    "price": 82900,
+    "value": 171353,
+    "valueSource": "Avg of 3 estimates on Realtor.com ($170,600 / $189,460 / $154,000)",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1278,
+    "type": "Foreclosure / bank-owned",
+    "note": "1945 3BR/1BA, about 1,278 sq ft, covered front porch, basement, rear driveway, garage, and yard. Zillow marks it foreclosure and bank-owned and shows for sale. Realtor.com status for sale, listed 2026-12-24. Listing says it is eligible under the Freddie Mac First Look initiative until 1/22/2027, so investor offers may be limited until then. Description does not detail repairs. Estimates $170,600 / $189,460 / $154,000; Zillow Zestimate $154,400. Page loads (verified 2026-12-27 afternoon). Repair guess $25k.",
+    "foundDate": "2026-12-27",
+    "spread": 12047,
+    "status": "Active"
+  },
+  {
+    "address": "2210 Culver Rd, Rochester, NY 14609",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2210-Culver-Rd_Rochester_NY_14609_M43072-49802",
+    "price": 69900,
+    "value": 115400,
+    "valueSource": "Realtor.com estimate",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 714,
+    "type": "Foreclosure / bank-owned – so much potential",
+    "note": "1940 cape cod, 3BR/2BA, about 714 sq ft. Listing says the cape has so much potential, with 2 enclosed porches and 1st floor laundry. A rear 0.02 acre section of the yard in the Town of Irondequoit is included. Realtor.com marks it foreclosure and status for sale, new listing 2026-12-27. Zillow shows for sale and marks it foreclosure and bank-owned, with no Zestimate. Condition details are thin, so repair guess is rough at $25k. Page loads (verified 2026-12-27 afternoon). Repair guess $25k.",
+    "foundDate": "2026-12-27",
+    "spread": -14120,
+    "status": "Active"
   }
 ]
