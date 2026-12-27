@@ -8904,10 +8904,10 @@
     "baths": 1,
     "sqft": 1512,
     "type": "Craigslist – off-market investment, sold as-is by assignment",
-    "note": "Vacant 1900 2-story, 3BR/1BA, 1,512 sq ft, basement. Metal roof, new electric and panel, new PEX water lines already done; interior renovation needed. Seller's ARV opinion $160,000; estimated rehab $45,000-$60,000. Cash, hard money or private financing; close by January 13, 2027; sold as-is by assignment. Value is the seller's ARV, not an independent estimate. Repair guess $52,500 (midpoint of seller's range). Posted 2026-12-21; post loads (verified 2026-12-22 midday).",
+    "note": "Vacant 1900 2-story, 3BR/1BA, 1,512 sq ft, basement. Metal roof, new electric and panel, new PEX water lines already done; interior renovation needed. Seller's ARV opinion $160,000; estimated rehab $45,000-$60,000. Cash, hard money or private financing; close by January 13, 2027; sold as-is by assignment. Value is the seller's ARV, not an independent estimate. Repair guess $52,500 (midpoint of seller's range). Posted 2026-12-21; post loads (verified 2026-12-22 midday). Re-checked 2026-12-27 afternoon: Craigslist says this posting has been flagged for removal (HTTP 410).",
     "foundDate": "2026-12-22",
     "spread": -20400,
-    "status": "Active"
+    "status": "Gone – listing removed"
   },
   {
     "address": "1613 Oxford Ave NW, Canton, OH 44708",
@@ -10277,16 +10277,16 @@
   {
     "address": "791 W Thornton St, Akron, OH 44307",
     "url": "https://usdaproperties.com/property/oh/44307/4941131836/",
-    "price": 69200,
+    "price": 72000,
     "value": 115894,
     "valueSource": "Avg of Quantarium, Collateral Analytics, Cotality (usdaproperties.com)",
     "beds": 3,
     "baths": 1,
     "sqft": null,
     "type": "MLS – fixer-upper, as-is",
-    "note": "Value-add fixer-upper needing comprehensive repairs and updates; pitched to investors or experienced renovators. Sold as-is. Listing status Active. Page loads (verified 2026-12-25 evening). Repair guess $30k.",
+    "note": "Value-add fixer-upper needing comprehensive repairs and updates; pitched to investors or experienced renovators. Sold as-is. Listing status Active. Page loads (verified 2026-12-25 evening). Repair guess $30k. Re-checked 2026-12-27 afternoon: asking price is now $72,000 (was $69,200); spread recalculated.",
     "foundDate": "2026-12-25",
-    "spread": -18074,
+    "spread": -20874,
     "status": "Active"
   },
   {
@@ -10782,6 +10782,36 @@
     "note": "1860 3BR/1BA, about 1,812 sq ft, 1.15 acres, partial basement, well and septic. Listing calls it an investor's paradise for a flip, rental, or full renovation, sold as-is. Listed 2026-12-26. Listing status Active. No value estimate on listing, so spread not calculated; verify comps. Page loads (verified 2026-12-27 morning).",
     "foundDate": "2026-12-27",
     "spread": null,
+    "status": "Active"
+  },
+  {
+    "address": "1327 Nicholas St, Memphis, TN 38107",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1327-Nicholas-St_Memphis_TN_38107_M80091-43172",
+    "price": 16350,
+    "value": 30719,
+    "valueSource": "Avg of 2 estimates on Realtor.com ($46,438 / $15,000)",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 945,
+    "type": "MLS – investor special, sold strictly as-is",
+    "note": "1920 2BR/1BA, about 945 sq ft. Listing calls it an investor special with great potential, sold strictly as-is; office or residential use subject to zoning. Realtor.com status for sale, new listing 2026-12-27. Estimates $46,438 and $15,000 disagree, so verify comps. Zillow shows for sale with no Zestimate. Page loads (verified 2026-12-27 afternoon). Repair guess $18k.",
+    "foundDate": "2026-12-27",
+    "spread": -12847,
+    "status": "Active"
+  },
+  {
+    "address": "269 Lemon St, Buffalo, NY 14204",
+    "url": "https://www.realtor.com/realestateandhomes-detail/269-Lemon-St_Buffalo_NY_14204_M45919-43993",
+    "price": 84900,
+    "value": 103999,
+    "valueSource": "Avg of 3 estimates on Realtor.com ($103,100 / $123,898 / $85,000)",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 990,
+    "type": "MLS – investor opportunity, sold as-is",
+    "note": "1880 3BR/1BA Craftsman bungalow, about 990 sq ft, vacant. Listing says investor opportunity, sold as-is, solid bones but needs finishing: bathroom fully gutted, kitchen needs to be put back together, flooring needed. Realtor.com status for sale, new listing 2026-12-27. Estimates $103,100 / $123,898 / $85,000. Zillow shows for sale with Zestimate $84,300, slightly under asking. Page loads (verified 2026-12-27 afternoon). Repair guess $25k.",
+    "foundDate": "2026-12-27",
+    "spread": -37101,
     "status": "Active"
   }
 ]
