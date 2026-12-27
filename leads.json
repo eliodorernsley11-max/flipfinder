@@ -10584,10 +10584,10 @@
     "baths": 2,
     "sqft": 1862,
     "type": "MLS – investment opportunity, sold as-is, full restoration",
-    "note": "1893 5BR/2BA, about 1,862 sq ft. Listing: investment opportunity, sold AS-IS, requires full restoration; investors, developers, or buyers looking to bring their vision. Bring your best offer. Listed 2026-12-26. Realtor.com shows for sale. Page loads (verified 2026-12-26 afternoon). Repair guess $35k.",
+    "note": "1893 5BR/2BA, about 1,862 sq ft. Listing: investment opportunity, sold AS-IS, requires full restoration; investors, developers, or buyers looking to bring their vision. Bring your best offer. Listed 2026-12-26. Realtor.com shows for sale. Page loads (verified 2026-12-26 afternoon). Repair guess $35k. Realtor.com now shows Off Market (checked 2026-12-26 evening).",
     "foundDate": "2026-12-26",
     "spread": -14860,
-    "status": "Active"
+    "status": "Gone – off market"
   },
   {
     "address": "5472 Parker St, Detroit, MI 48213",
@@ -10632,6 +10632,21 @@
     "note": "4BR/1BA on the west side in the Jay Street neighborhood near Ames. Needs general repairs and updates including the rear roof. Occupied, but can be made available right away. Owner is very motivated and looking for cash offers; owner will not finance. Street number not shown. Posted 2026-12-26; post loads (verified 2026-12-26 afternoon). No value estimate on the listing, so spread not calculated; verify comps.",
     "foundDate": "2026-12-26",
     "spread": null,
+    "status": "Active"
+  },
+  {
+    "address": "4365 25th Ave, Vero Beach, FL 32967",
+    "url": "https://www.craigslist.org/view/d/coral-springs-vero-beach-est-value/1zdCwkw2A5i4mjM53kZnye",
+    "price": 69000,
+    "value": 160000,
+    "valueSource": "Estimated market value stated on the Craigslist listing",
+    "beds": 2,
+    "baths": 1,
+    "sqft": null,
+    "type": "Craigslist – wholesale deal, cash or hard money",
+    "note": "2BR/1BA frame house. Advertised as a wholesale deal. Listing says plumbing, electrical, and interior work were reported completed by the seller. Cash or hard money only. The price shown on the post is $69,000; the description also says $69,900. Posted 2026-12-26 03:49; post loads (verified 2026-12-26 evening). Estimated market value $160,000 is the seller's figure, not an independent estimate. Repair guess $0 because the listing says the interior, plumbing, and electrical work were completed; verify condition.",
+    "foundDate": "2026-12-26",
+    "spread": 43000,
     "status": "Active"
   }
 ]
