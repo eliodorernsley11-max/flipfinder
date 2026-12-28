@@ -4361,7 +4361,7 @@
     "type": "MLS – investor project, as-is",
     "note": "3/1 on 0.75 ac pitched to investors; needs TLC and updating; sold as-is. Estimates $134k–$161k. Repair guess $25k.",
     "spread": 17936,
-    "status": "Active",
+    "status": "Gone – under contract",
     "foundDate": "2026-11-01"
   },
   {
@@ -7947,7 +7947,7 @@
     "note": "Cuyahoga Co. 1920 colonial, vacant, needs complete renovation; sold as-is, cash or hard money only. Page shows Active, 115 days on market, MLS 5239360. No value estimate on listing, spread not calculated; verify comps.",
     "foundDate": "2026-12-14",
     "spread": null,
-    "status": "Active"
+    "status": "Gone – pending"
   },
   {
     "address": "223 E Boston Ave, Youngstown, OH 44507",
@@ -8397,7 +8397,7 @@
     "note": "Mahoning Co. 1927 one-story bungalow in Crandall Park North, 2BR/1.5BA, basement half bath, detached garage, fenced yard. Listing says needs updating, sold as is. Price-reduced flag on Realtor.com (card shows a $30k cut). House for sale (verified 2026-12-16 afternoon). Realtor.com estimates $121,000 / $120,715. Repair guess $20k.",
     "foundDate": "2026-12-16",
     "spread": 19601,
-    "status": "Active"
+    "status": "Gone – pending"
   },
   {
     "address": "550 E Main St, Batavia, OH 45103",
@@ -10047,7 +10047,7 @@
     "note": "1928 2BR/1BA Cape Cod in Cincinnati, about 1,162 sq ft with 2-car garage on bus line. Listing says great for a flip or rental and sold as-is. Realtor.com shows for sale. Page loads (verified 2026-12-25 afternoon). Repair guess $25k.",
     "foundDate": "2026-12-25",
     "spread": 5289,
-    "status": "Active"
+    "status": "Gone – pending"
   },
   {
     "address": "4404 W 29th St, Little Rock, AR 72204",
@@ -10197,7 +10197,7 @@
     "note": "1886 Canton colonial, 5BR/1BA, 2,120 sq ft. Listing asks 'Looking for your next fixer-upper?' and says the house has so much potential. Realtor.com shows for sale. Page loads (verified 2026-12-25 evening). Repair guess $30k.",
     "foundDate": "2026-12-25",
     "spread": -11587,
-    "status": "Active"
+    "status": "Gone – pending"
   },
   {
     "address": "1340 5th Pl NW, Center Point, AL 35215",
@@ -10977,6 +10977,156 @@
     "note": "5-bedroom single-family house in the Eastmain / Goodman Street area, plus a finished attic with 2 large rooms, driveway, fenced yard, and garage. Needs general repairs and updates including the roof. Occupied. Looking for cash offers; owner will not finance. Street address not shown. Posted 2026-12-28. Page loads (verified 2026-12-28 morning). No value estimate on the listing, so spread not calculated; verify comps.",
     "foundDate": "2026-12-28",
     "spread": null,
+    "status": "Active"
+  },
+  {
+    "address": "4414 W Martin St, San Antonio, TX 78207",
+    "url": "https://www.realtor.com/realestateandhomes-detail/4414-W-Martin-St_San-Antonio_TX_78207_M84022-68325",
+    "price": 69000,
+    "value": 196097,
+    "valueSource": "Avg of 2 estimates on Realtor.com ($198,194 / $194,000)",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 1155,
+    "type": "MLS – investor or renovation opportunity",
+    "note": "1970 2BR/1BA single family, about 1,155 sq ft. Listing markets the home to investors and renovators and highlights an oversized backyard. Realtor.com status for sale; source listing status Active. Estimates $198,194 / $194,000. Page loads (verified 2026-12-28 midday). Repair guess $30k.",
+    "foundDate": "2026-12-28",
+    "spread": 38268,
+    "status": "Active"
+  },
+  {
+    "address": "51583 Kenilworth Rd, South Bend, IN 46637",
+    "url": "https://www.realtor.com/realestateandhomes-detail/51583-Kenilworth-Rd_South-Bend_IN_46637_M44225-04220",
+    "price": 65000,
+    "value": 158600,
+    "valueSource": "Avg of 2 estimates on Realtor.com ($171,000 / $146,200)",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 1075,
+    "type": "MLS – investment opportunity, handyman, short sale",
+    "note": "1945 2BR/1BA single family, about 1,075 sq ft. Listing is an investment opportunity for a handyman or DIY buyer and needs renovation. Realtor.com flags it as a short sale and price reduced; short sales typically require lender approval. Realtor.com status for sale; source listing status Active. Estimates $171,000 / $146,200. Page loads (verified 2026-12-28 midday). Repair guess $30k.",
+    "foundDate": "2026-12-28",
+    "spread": 16020,
+    "status": "Active"
+  },
+  {
+    "address": "138 Hickory St, Wilkes Barre, PA 18702",
+    "url": "https://www.realtor.com/realestateandhomes-detail/138-Hickory-St_Wilkes-Barre_PA_18702_M37178-26861",
+    "price": 75000,
+    "value": 156839,
+    "valueSource": "Avg of 3 estimates on Realtor.com ($157,000 / $161,318 / $152,200)",
+    "beds": 3,
+    "baths": 1.5,
+    "sqft": 1500,
+    "type": "MLS – renovation project, investor",
+    "note": "3BR/1.5BA single family, about 1,500 sq ft. Listing describes the home as a renovation project suitable for an investment. Description says 2 baths; structured listing data says 1.5. Realtor.com status for sale; source listing status Active. Estimates $157,000 / $161,318 / $152,200. Page loads (verified 2026-12-28 midday). Repair guess $30k.",
+    "foundDate": "2026-12-28",
+    "spread": 4787,
+    "status": "Active"
+  },
+  {
+    "address": "335-1/2 Whiley Ave, Lancaster, OH 43130",
+    "url": "https://www.realtor.com/realestateandhomes-detail/335-Whiley-Ave_Lancaster_OH_43130_M41842-15817",
+    "price": 54900,
+    "value": 112203,
+    "valueSource": "Avg of 3 estimates on Realtor.com ($108,000 / $103,010 / $125,600)",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 705,
+    "type": "MLS – needs work, investor project",
+    "note": "1940 1BR/1BA single family, about 705 sq ft. Listing says the home needs work and is priced accordingly; suggests adding a second bedroom. Roof was replaced last year and the gas furnace is new. Realtor.com status for sale; source listing status Active. Estimates $108,000 / $103,010 / $125,600. Page loads (verified 2026-12-28 midday). Repair guess $20k.",
+    "foundDate": "2026-12-28",
+    "spread": 3642,
+    "status": "Active"
+  },
+  {
+    "address": "115 N 39th St, Louisville, KY 40212",
+    "url": "https://www.realtor.com/realestateandhomes-detail/115-N-39th-St_Louisville_KY_40212_M43562-50511",
+    "price": 55000,
+    "value": 121388,
+    "valueSource": "Avg of 3 estimates on Realtor.com ($118,800 / $81,365 / $164,000)",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 896,
+    "type": "MLS – fixer-upper, investor",
+    "note": "1928 2BR/1BA single family, about 896 sq ft. Listing calls the home an investor's dream project and a fixer-upper for a flip or rental. Description says approximately 800 sq ft; structured listing data says 896 sq ft. Realtor.com status for sale; source listing status Active. Estimates $118,800 / $81,365 / $164,000. Page loads (verified 2026-12-28 midday). Repair guess $30k.",
+    "foundDate": "2026-12-28",
+    "spread": -28,
+    "status": "Active"
+  },
+  {
+    "address": "816 Buckeye St, Hamilton, OH 45011",
+    "url": "https://www.realtor.com/realestateandhomes-detail/816-Buckeye-St_Hamilton_OH_45011_M30938-17826",
+    "price": 59900,
+    "value": 117531,
+    "valueSource": "Avg of 3 estimates on Realtor.com ($125,200 / $133,000 / $94,393)",
+    "beds": 2,
+    "baths": 1,
+    "sqft": null,
+    "type": "MLS – as-is, cash buyers only",
+    "note": "1925 2BR/1BA single family. Listing says the home is being sold as-is to cash buyers only. Realtor.com status for sale; source listing status Active. Estimates $125,200 / $133,000 / $94,393. Page loads (verified 2026-12-28 midday). Repair guess $30k.",
+    "foundDate": "2026-12-28",
+    "spread": -7628,
+    "status": "Active"
+  },
+  {
+    "address": "3075 Winchester Rd, Memphis, TN 38118",
+    "url": "https://www.realtor.com/realestateandhomes-detail/3075-Winchester-Rd_Memphis_TN_38118_M80337-30470",
+    "price": 64900,
+    "value": 120816,
+    "valueSource": "Avg of 3 estimates on Realtor.com ($117,500 / $130,000 / $114,948)",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1542,
+    "type": "MLS – unfinished rehab, as-is, investor",
+    "note": "1957 3BR/2BA single family, about 1,542 sq ft. Listing says renovations started by the previous owner were not completed and the home is offered as-is. Realtor.com status for sale; source listing status Active. Estimates $117,500 / $130,000 / $114,948. Page loads (verified 2026-12-28 midday). Repair guess $30k.",
+    "foundDate": "2026-12-28",
+    "spread": -10329,
+    "status": "Active"
+  },
+  {
+    "address": "6406 Micollet St, Houston, TX 77016",
+    "url": "https://www.realtor.com/realestateandhomes-detail/6406-Micollet-St_Houston_TX_77016_M87891-78624",
+    "price": 69900,
+    "value": 161132,
+    "valueSource": "Avg of 3 estimates on Realtor.com ($163,000 / $165,800 / $154,597)",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1201,
+    "type": "MLS – fire damage, sold as-is",
+    "note": "1960 3BR/1BA single family, about 1,201 sq ft. Listing says the home has had fire damage and is being sold as-is. Realtor.com status for sale; source listing status Active. Estimates $163,000 / $165,800 / $154,597. Page loads (verified 2026-12-28 midday). Repair guess $60k.",
+    "foundDate": "2026-12-28",
+    "spread": -17108,
+    "status": "Active"
+  },
+  {
+    "address": "16240 Manning St, Detroit, MI 48205",
+    "url": "https://www.realtor.com/realestateandhomes-detail/16240-Manning-St_Detroit_MI_48205_M45676-96368",
+    "price": 49900,
+    "value": 86522,
+    "valueSource": "Avg of 3 estimates on Realtor.com ($77,665 / $105,000 / $76,900)",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 848,
+    "type": "MLS – foreclosure, sold as-is, investor",
+    "note": "1946 3BR/1BA single family, about 848 sq ft. Foreclosure sold as-is; listing mentions homeowners or investors. Realtor.com status for sale; source listing status Active. Estimates $77,665 / $105,000 / $76,900. Page loads (verified 2026-12-28 midday). Repair guess $30k.",
+    "foundDate": "2026-12-28",
+    "spread": -19335,
+    "status": "Active"
+  },
+  {
+    "address": "1144 Wildwood Ave, Dayton, OH 45417",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1144-Wildwood-Ave_Dayton_OH_45417_M44517-86447",
+    "price": 54900,
+    "value": 83514,
+    "valueSource": "Avg of 3 estimates on Realtor.com ($73,900 / $63,641 / $113,000)",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1228,
+    "type": "MLS – needs rehabilitation, investor",
+    "note": "1915 3BR/1BA single family, about 1,228 sq ft. Listing says the home needs rehabilitation and is ready for a complete transformation. Realtor.com status for sale; source listing status Active. Estimates $73,900 / $63,641 / $113,000. Page loads (verified 2026-12-28 midday). Repair guess $35k.",
+    "foundDate": "2026-12-28",
+    "spread": -31440,
     "status": "Active"
   }
 ]
