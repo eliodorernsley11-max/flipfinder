@@ -774,9 +774,9 @@
     "baths": 1,
     "sqft": 2085,
     "type": "MLS",
-    "note": "Brick 4-bed project house marketed to investors/builders. Built 1930. Reduced from $35k.",
+    "note": "Brick 4-bed project house marketed to investors/builders. Built 1930. Reduced from $35k. Re-checked 2026-12-27 evening: listing says this home is no longer on the market.",
     "spread": 1711,
-    "status": "Active",
+    "status": "Gone – off market",
     "foundDate": "2026-10-22"
   },
   {
@@ -4802,16 +4802,16 @@
   {
     "address": "1031 Chestney St, Macon, GA 31217",
     "url": "https://usdaproperties.com/property/ga/31217/6164991361/",
-    "price": 14900,
+    "price": 12400,
     "value": 44505,
     "valueSource": "Quantarium (usdaproperties.com)",
     "beds": 4,
     "baths": 2,
     "sqft": 876,
     "type": "MLS – investor special, as-is",
-    "note": "Investor special needing full renovation, former duplex zoned R-2. Strictly as-is, cash buyers only, seller requires an in-person visit before offers. Also sold as a 3-house package (1031, 1039, 1043 Chestney) for $44.9k. Repair guess $15k.",
+    "note": "Investor special needing full renovation, former duplex zoned R-2. Strictly as-is, cash buyers only, seller requires an in-person visit before offers. Also sold as a 3-house package (1031, 1039, 1043 Chestney) for $44.9k. Repair guess $15k. Re-checked 2026-12-27 evening: asking price shown is $12,400 (was $14,900 on this list).",
     "foundDate": "2026-11-02",
-    "spread": 1253,
+    "spread": 3753,
     "status": "Active"
   },
   {
@@ -10689,10 +10689,10 @@
     "baths": 2,
     "sqft": 1736,
     "type": "Craigslist – assignment of contract, off-market, needs rehab",
-    "note": "Off-market single family, 4BR/2BA, about 1,736 sq ft, 0.36 acre. Post says assignment of contract and that the property needs rehabbing. Seller says after-rehab value $160,000 and as-is comps averaged about $80,000. Value is the seller's after-rehab figure, not an independent estimate. Posted 2026-12-26; post loads (verified 2026-12-27 morning). Repair guess $35k.",
+    "note": "Off-market single family, 4BR/2BA, about 1,736 sq ft, 0.36 acre. Post says assignment of contract and that the property needs rehabbing. Seller says after-rehab value $160,000 and as-is comps averaged about $80,000. Value is the seller's after-rehab figure, not an independent estimate. Posted 2026-12-26; post loads (verified 2026-12-27 morning). Repair guess $35k. Re-checked 2026-12-27 evening: Craigslist returned HTTP 410 and the posting is deleted or expired.",
     "foundDate": "2026-12-27",
     "spread": 27500,
-    "status": "Active"
+    "status": "Gone – listing removed"
   },
   {
     "address": "1701 Darley Ave, Baltimore, MD 21213",
@@ -10842,6 +10842,51 @@
     "note": "1940 cape cod, 3BR/2BA, about 714 sq ft. Listing says the cape has so much potential, with 2 enclosed porches and 1st floor laundry. A rear 0.02 acre section of the yard in the Town of Irondequoit is included. Realtor.com marks it foreclosure and status for sale, new listing 2026-12-27. Zillow shows for sale and marks it foreclosure and bank-owned, with no Zestimate. Condition details are thin, so repair guess is rough at $25k. Page loads (verified 2026-12-27 afternoon). Repair guess $25k.",
     "foundDate": "2026-12-27",
     "spread": -14120,
+    "status": "Active"
+  },
+  {
+    "address": "68 S Hazelwood Ave, Youngstown, OH 44509",
+    "url": "https://www.realtor.com/realestateandhomes-detail/68-S-Hazelwood-Ave_Youngstown_OH_44509_M30385-58334",
+    "price": 79900,
+    "value": 115585,
+    "valueSource": "Avg of 3 estimates on Realtor.com ($120,000 / $129,800 / $96,954)",
+    "beds": 3,
+    "baths": 1,
+    "sqft": null,
+    "type": "MLS – needs TLC, sold as is",
+    "note": "1925 3BR/1BA. First floor has a living room with fireplace, dining room with built-in storage and beveled glass oak doors, and a kitchen with eating area. Bedrooms and bath are on the second floor. A 135 x 60 lot is attached in the back. Listing says it needs some TLC and is sold as is, and that it is full of potential for an investment or a home. Realtor.com status for sale, page updated 12/28. Zillow shows house for sale, listed today. Estimates $120,000 / $129,800 / $96,954. Page loads (verified 2026-12-27 evening). Repair guess $15k.",
+    "foundDate": "2026-12-27",
+    "spread": -13990,
+    "status": "Active"
+  },
+  {
+    "address": "542 W Ravenwood Ave, Youngstown, OH 44511",
+    "url": "https://usdaproperties.com/property/oh/44511/4827819403/",
+    "price": 45000,
+    "value": 68400,
+    "valueSource": "Avg of Collateral Analytics, Cotality, Quantarium (usdaproperties.com)",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 944,
+    "type": "MLS – vacant investor portfolio home",
+    "note": "1929 2BR/1BA brick ranch, about 944 sq ft. Listing says the home is vacant and unoccupied, and that an investor can set the rent and choose the tenant. It is part of a 15-home single-family portfolio and can be bought on its own or as part of a package. Condition is not described as a rehab. Listing status Active. Asking price is 34.2% below the average estimate. Estimates $67,000 / $86,200 / $51,999. Page loads (verified 2026-12-27 evening). Repair guess $25k.",
+    "foundDate": "2026-12-27",
+    "spread": -22120,
+    "status": "Active"
+  },
+  {
+    "address": "7248 S Green St, Chicago, IL 60621",
+    "url": "https://www.realtor.com/realestateandhomes-detail/7248-S-Green-St_Chicago_IL_60621_M80932-51977",
+    "price": 74900,
+    "value": null,
+    "valueSource": null,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 909,
+    "type": "MLS – investment opportunity, needs rehabilitation",
+    "note": "1891 3BR/2BA single family, about 909 sq ft, aluminum siding, asphalt roof. Listing calls it an investment opportunity for investors and rehabbers and says it is in need of rehabilitation. Realtor.com status for sale, page updated 12/25. Weichert shows Active. No value estimate on the listing, so spread not calculated; verify comps. Page loads (verified 2026-12-27 evening). Repair guess $30k.",
+    "foundDate": "2026-12-27",
+    "spread": null,
     "status": "Active"
   }
 ]
