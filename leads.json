@@ -4479,9 +4479,9 @@
     "baths": 2,
     "sqft": 1516,
     "type": "MLS – needs TLC",
-    "note": "4/2 on large lot; proof of funds required; needs TLC. Estimates $120k–$174k. Repair guess $15k.",
+    "note": "4/2 on large lot; proof of funds required; needs TLC. Estimates $120k–$174k. Repair guess $15k. Re-checked 2026-12-29 afternoon: listing says this home is no longer on the market.",
     "spread": 7278,
-    "status": "Active",
+    "status": "Gone – off market",
     "foundDate": "2026-11-01"
   },
   {
@@ -11064,10 +11064,10 @@
     "baths": 1,
     "sqft": null,
     "type": "MLS – as-is, cash buyers only",
-    "note": "1925 2BR/1BA single family. Listing says the home is being sold as-is to cash buyers only. Realtor.com status for sale; source listing status Active. Estimates $125,200 / $133,000 / $94,393. Page loads (verified 2026-12-28 midday). Repair guess $30k.",
+    "note": "1925 2BR/1BA single family. Listing says the home is being sold as-is to cash buyers only. Realtor.com status for sale; source listing status Active. Estimates $125,200 / $133,000 / $94,393. Page loads (verified 2026-12-28 midday). Repair guess $30k. Re-checked 2026-12-29 afternoon: Realtor.com marks this listing pending.",
     "foundDate": "2026-12-28",
     "spread": -7628,
-    "status": "Active"
+    "status": "Gone – pending"
   },
   {
     "address": "3075 Winchester Rd, Memphis, TN 38118",
@@ -11259,10 +11259,10 @@
     "baths": 1,
     "sqft": 1182,
     "type": "MLS – as-is, cash offers only, investor",
-    "note": "1947 3BR/1BA, about 1,182 sq ft. Listing says one-story home in San Pedro Place, sold as-is and needs repairs; cash offers only. Realtor.com status for sale; source listing status Active. Estimates $172,000 / $178,200 / $154,788. Page loads (verified 2026-12-28 evening). Repair guess $25k.",
+    "note": "1947 3BR/1BA, about 1,182 sq ft. Listing says one-story home in San Pedro Place, sold as-is and needs repairs; cash offers only. Realtor.com status for sale; source listing status Active. Estimates $172,000 / $178,200 / $154,788. Page loads (verified 2026-12-28 evening). Repair guess $25k. Re-checked 2026-12-29 afternoon: Realtor.com marks this listing contingent.",
     "foundDate": "2026-12-28",
     "spread": 22830,
-    "status": "Active"
+    "status": "Gone – under contract"
   },
   {
     "address": "6247 E Old Highway 50, Vincennes, IN 47591",
@@ -11679,10 +11679,10 @@
     "baths": 1,
     "sqft": 1209,
     "type": "MLS – short sale, investor special, major renovations",
-    "note": "1950 3BR/1BA, about 1,209 sq ft. Short sale. Listing calls it an investor special needing major renovations. Realtor.com status for sale; source listing status Active. No value estimate on the listing, so spread not calculated. Page loads (verified 2026-12-28 evening). Repair guess $40k.",
+    "note": "1950 3BR/1BA, about 1,209 sq ft. Short sale. Listing calls it an investor special needing major renovations. Realtor.com status for sale; source listing status Active. No value estimate on the listing, so spread not calculated. Page loads (verified 2026-12-28 evening). Repair guess $40k. Re-checked 2026-12-29 afternoon: Realtor.com marks this listing contingent.",
     "foundDate": "2026-12-28",
     "spread": null,
-    "status": "Active"
+    "status": "Gone – under contract"
   },
   {
     "address": "718 E 1st Ave N, Columbus, MT 59019",
@@ -11757,6 +11757,126 @@
     "note": "1900 3BR/1BA two-story, about 1,134 sq ft. Listing calls it a blank slate for renovation, says it has been partially demoed, and says sold as is. Realtor.com status for sale; source listing status Active. No value estimate on the listing, so spread not calculated. Page loads (verified 2026-12-29 morning). Repair guess $35k.",
     "foundDate": "2026-12-29",
     "spread": null,
+    "status": "Active"
+  },
+  {
+    "address": "3430 W Laurel, San Antonio, TX 78228",
+    "url": "https://www.realtor.com/realestateandhomes-detail/3430-W-Laurel_San-Antonio_TX_78228_M76721-83542",
+    "price": 60000,
+    "value": 102222,
+    "valueSource": "Avg of Realtor.com estimates ($94,000 / $118,800 / $93,865)",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 768,
+    "type": "MLS – needs TLC",
+    "note": "1948 2BR/1BA, about 768 sq ft, in Prospect Hill. Listing says the property needs TLC but has great upside. Realtor.com status for sale, new listing. Estimates $94,000 / $118,800 / $93,865. Page loads (verified 2026-12-29 afternoon). Repair guess $20k.",
+    "spread": -8445,
+    "foundDate": "2026-12-29",
+    "status": "Active"
+  },
+  {
+    "address": "150 Wainwright St, San Antonio, TX 78211",
+    "url": "https://www.realtor.com/realestateandhomes-detail/150-Wainwright-St_San-Antonio_TX_78211_M83486-09740",
+    "price": 60000,
+    "value": 124811,
+    "valueSource": "Avg of Realtor.com estimates ($124,500 / $128,933 / $121,000)",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 984,
+    "type": "MLS – as-is, cash preferred, motivated seller, complete renovation",
+    "note": "1986 3BR/1BA, about 984 sq ft, on about 0.168 acre in South San Antonio. Price reduced to $60,000. Listing calls all investors, builders and flippers, says motivated seller, cash preferred, quick closing desired, and sold AS-IS. It describes a complete renovation, investment rental, or new construction, so verify condition. Realtor.com status for sale. Estimates $124,500 / $128,933 / $121,000. Page loads (verified 2026-12-29 afternoon). Repair guess $40k.",
+    "spread": -12632,
+    "foundDate": "2026-12-29",
+    "status": "Active"
+  },
+  {
+    "address": "328 W River Rd N, Elyria, OH 44035",
+    "url": "https://www.realtor.com/realestateandhomes-detail/328-W-River-Rd-N_Elyria_OH_44035_M43794-61169",
+    "price": 59900,
+    "value": 111590,
+    "valueSource": "Avg of Realtor.com estimates ($113,379 / $109,800)",
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2085,
+    "type": "MLS – investor/handyman, full renovation",
+    "note": "1900 4BR/2BA, about 2,085 sq ft. Listing welcomes investors and handymen for a fix-and-flip or BRRRR, says most of the demo and clean-out are done, the roof is brand new, and the property needs a full renovation. Realtor.com status for sale. Estimates $113,379 / $109,800. Page loads (verified 2026-12-29 afternoon). Repair guess $35k.",
+    "spread": -16787,
+    "foundDate": "2026-12-29",
+    "status": "Active"
+  },
+  {
+    "address": "20168 Wyoming Ave, Detroit, MI 48221",
+    "url": "https://www.realtor.com/realestateandhomes-detail/20168-Wyoming-St_Detroit_MI_48221_M34099-38366",
+    "price": 70000,
+    "value": 85837,
+    "valueSource": "Avg of Realtor.com estimates ($87,500 / $102,012 / $68,000)",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1043,
+    "type": "MLS – needs a little TLC",
+    "note": "1956 3BR/1BA, about 1,043 sq ft. Listing says it needs a little TLC, including fresh paint, new flooring, and a few minor repairs, and that the furnace and hot water heater have been updated. Realtor.com status for sale, new listing. Estimates $87,500 / $102,012 / $68,000. Page loads (verified 2026-12-29 afternoon). Repair guess $12k.",
+    "spread": -21914,
+    "foundDate": "2026-12-29",
+    "status": "Active"
+  },
+  {
+    "address": "1012 17th St NW, Canton, OH 44703",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1012-17th-St-NW_Canton_OH_44703_M46517-70016",
+    "price": 70000,
+    "value": 97095,
+    "valueSource": "Avg of Realtor.com estimates ($95,185 / $118,100 / $78,000)",
+    "beds": 4,
+    "baths": 1,
+    "sqft": 1680,
+    "type": "MLS – investor renovation project",
+    "note": "1913 4BR/1BA, about 1,680 sq ft. Listing is aimed at experienced investors and renovators and says there is plenty of potential and work to be done. Realtor.com status for sale. Estimates $95,185 / $118,100 / $78,000. Page loads (verified 2026-12-29 afternoon). Repair guess $30k.",
+    "spread": -32034,
+    "foundDate": "2026-12-29",
+    "status": "Active"
+  },
+  {
+    "address": "5246 W 4th Ave, Gary, IN 46406",
+    "url": "https://www.realtor.com/realestateandhomes-detail/5246-W-4th-Ave_Gary_IN_46406_M38221-92473",
+    "price": 14999,
+    "value": null,
+    "valueSource": null,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1484,
+    "type": "MLS – full renovation, sold as-is",
+    "note": "1939 3BR/2BA Cape Cod, about 1,484 sq ft, with full basement. Listing calls it a full renovation opportunity and says sold as-is. Realtor.com status for sale, new listing. No value estimate on the listing, so spread not calculated. Page loads (verified 2026-12-29 afternoon). Repair guess $30k.",
+    "spread": null,
+    "foundDate": "2026-12-29",
+    "status": "Active"
+  },
+  {
+    "address": "51 Linden St, Natrona, PA 15065",
+    "url": "https://www.craigslist.org/view/d/natrona-heights-house-for-sale-for/92qR3L8KWgdjUUD6Kc9NGN",
+    "price": 18000,
+    "value": null,
+    "valueSource": null,
+    "beds": 3,
+    "baths": 1.5,
+    "sqft": null,
+    "type": "Craigslist – by owner, flip, mostly cosmetic",
+    "note": "3BR/1.5BA with large basement, attic storage, detached garage, and small fenced yard. Seller says no roof leaks, needs a couple of windows, and otherwise the work is cosmetic after the last tenant left it a mess. Asking $18,000. Posted 2026-12-29 9:16 AM ET. No value estimate on the listing, so spread not calculated. Page loads (verified 2026-12-29 afternoon). Repair guess $10k.",
+    "spread": null,
+    "foundDate": "2026-12-29",
+    "status": "Active"
+  },
+  {
+    "address": "145 Oakview Ave, Pittsburgh, PA 15218",
+    "url": "https://www.realtor.com/realestateandhomes-detail/145-Oakview-Ave_Pittsburgh_PA_15218_M38614-29321",
+    "price": 44900,
+    "value": null,
+    "valueSource": null,
+    "beds": 6,
+    "baths": 2,
+    "sqft": 2628,
+    "type": "MLS – investor special, sold as-is",
+    "note": "1920 6BR/2BA brick house, about 2,628 sq ft, in Edgewood Borough. Listing calls it an investor special with plenty of potential for renovation, rental income, or resale, and says it is sold as is. Realtor.com status for sale, new listing. No value estimate on the listing, so spread not calculated. Page loads (verified 2026-12-29 afternoon). Repair guess $40k.",
+    "spread": null,
+    "foundDate": "2026-12-29",
     "status": "Active"
   }
 ]
