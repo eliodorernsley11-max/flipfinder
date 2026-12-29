@@ -8997,7 +8997,7 @@
     "note": "4BR/2BA, 2,120 sq ft, covered front porch, large rear yard, 4-car detached garage. Post says it will make a good rental or investment once fixed; sold as-is. Updated 2026-12-19; post loads (verified 2026-12-22 midday). No value estimate on the listing, so spread not calculated; verify comps.",
     "foundDate": "2026-12-22",
     "spread": null,
-    "status": "Active"
+    "status": "Gone – listing removed"
   },
   {
     "address": "12127 Forrer St, Detroit, MI 48227",
@@ -10737,7 +10737,7 @@
     "note": "3BR/1.5BA, about 1,152 sq ft. Post says needs full rehab, roof age unknown, no HVAC unit, clean title. Street number not shown. Seller ARV $155,000 and repair estimate $35,000. Value is the seller's ARV, not an independent estimate. Posted 2026-11-17; post loads (verified 2026-12-27 morning). Repair guess $35k (seller's estimate).",
     "foundDate": "2026-12-27",
     "spread": -4000,
-    "status": "Active"
+    "status": "Gone – listing removed"
   },
   {
     "address": "1818 Mosher St, Baltimore, MD 21217",
@@ -11681,6 +11681,81 @@
     "type": "MLS – short sale, investor special, major renovations",
     "note": "1950 3BR/1BA, about 1,209 sq ft. Short sale. Listing calls it an investor special needing major renovations. Realtor.com status for sale; source listing status Active. No value estimate on the listing, so spread not calculated. Page loads (verified 2026-12-28 evening). Repair guess $40k.",
     "foundDate": "2026-12-28",
+    "spread": null,
+    "status": "Active"
+  },
+  {
+    "address": "718 E 1st Ave N, Columbus, MT 59019",
+    "url": "https://usdaproperties.com/property/mt/59019/7454266126/",
+    "price": 90000,
+    "value": 205902,
+    "valueSource": "Avg of Cotality, Collateral Analytics, Quantarium (usdaproperties.com)",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 760,
+    "type": "MLS – as-is, investor/flipper, renovation needed",
+    "note": "1945 2BR/1BA, about 760 sq ft, on a 7,000 sq ft lot. Listing offers it to investors, contractors, and house flippers, says renovation and repairs are needed, and says it is sold AS IS, WHERE IS. Cash or in-house bank financing will likely be necessary. Estimates $204,400 / $218,000 / $195,305. Listing status Active. Avg. estimated value $205,902. Asking price is a bit above the usual $80k range. Page loads (verified 2026-12-29 morning). Repair guess $40k.",
+    "foundDate": "2026-12-29",
+    "spread": 14131,
+    "status": "Active"
+  },
+  {
+    "address": "1513 Sycamore Ln, Mount Pleasant, PA 15666",
+    "url": "https://usdaproperties.com/property/pa/15666/4445149530/",
+    "price": 40000,
+    "value": 85429,
+    "valueSource": "Avg of Quantarium, Collateral Analytics, Cotality (usdaproperties.com)",
+    "beds": 1,
+    "baths": 1,
+    "sqft": null,
+    "type": "MLS – cash only, needs TLC, possible short sale",
+    "note": "1BR/1BA cottage on just over 1 acre. Listing says needs some TLC, cash only, possible short sale. Estimates $81,986 / $119,000 / $55,300, which disagree, so verify comps. Listing status Active. Avg. estimated value $85,429. Page loads (verified 2026-12-29 morning). Repair guess $15k.",
+    "foundDate": "2026-12-29",
+    "spread": 4800,
+    "status": "Active"
+  },
+  {
+    "address": "3015 Perrysville Rd, Danville, IL 61834",
+    "url": "https://usdaproperties.com/property/il/61834/8592639602/",
+    "price": 49900,
+    "value": 69901,
+    "valueSource": "Avg of Collateral Analytics, Quantarium (usdaproperties.com)",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 605,
+    "type": "MLS – investor/handyman fixer-upper, significant TLC",
+    "note": "1960 1BR/1BA, about 605 sq ft, on nearly half an acre. Listing is aimed at investors and handymen and says the home needs significant TLC, including flooring repairs and smoke-odor remediation. Estimates $76,000 / $63,802. Listing status Active. Avg. estimated value $69,901. Page loads (verified 2026-12-29 morning). Repair guess $20k.",
+    "foundDate": "2026-12-29",
+    "spread": -20969,
+    "status": "Active"
+  },
+  {
+    "address": "8115 Laumer Ave, Cleveland, OH 44105",
+    "url": "https://www.realtor.com/realestateandhomes-detail/8115-Laumer-Ave_Cleveland_OH_44105_M47464-22575",
+    "price": 55000,
+    "value": 79797,
+    "valueSource": "Avg of Realtor.com estimates ($79,800 / $93,000 / $66,592)",
+    "beds": 3,
+    "baths": 1,
+    "sqft": null,
+    "type": "MLS – needs total rehab",
+    "note": "1910 3BR/1BA with unfinished basement and 2-car garage. Listing says it needs total rehab. Realtor.com status for sale; source listing status Active. Estimates $79,800 / $93,000 / $66,592. Page loads (verified 2026-12-29 morning). Repair guess $40k.",
+    "foundDate": "2026-12-29",
+    "spread": -39142,
+    "status": "Active"
+  },
+  {
+    "address": "1010 Maple Ave, West Alexander, PA 15376",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1010-Maple-Ave_West-Alexander_PA_15376_M47776-73934",
+    "price": 23000,
+    "value": null,
+    "valueSource": null,
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1134,
+    "type": "MLS – as-is, partially demoed renovation project",
+    "note": "1900 3BR/1BA two-story, about 1,134 sq ft. Listing calls it a blank slate for renovation, says it has been partially demoed, and says sold as is. Realtor.com status for sale; source listing status Active. No value estimate on the listing, so spread not calculated. Page loads (verified 2026-12-29 morning). Repair guess $35k.",
+    "foundDate": "2026-12-29",
     "spread": null,
     "status": "Active"
   }
