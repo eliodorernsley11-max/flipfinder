@@ -5659,7 +5659,7 @@
   "type": "MLS – probate estate, as-is",
   "note": "Probate estate sale, as-is, no repairs/credits; SUBJECT TO COURT APPROVAL; part of 4-home estate (MLS 5245318/5245340/5245343), seller prefers all together but entertains individual offers; cash terms; buyer assumes East Cleveland POS. MLS 5245332. Repair guess $20k. No value estimate on listing, spread not calculated; verify comps.",
   "spread": null,
-  "status": "Active",
+  "status": "Gone – pending",
   "foundDate": "2026-12-03",
   "metro": "Cleveland"
  },
@@ -5867,7 +5867,7 @@
   "type": "MLS – cash sale only, investor",
   "note": "Cash sale only, no contingencies; needs cosmetics/cleaning, a few windows; drive-by showings only. Listing says offered by auction (buyer pays closing costs). MLS 974200. No value estimate on listing, spread not calculated; verify comps and assignment terms.",
   "spread": null,
-  "status": "Active",
+  "status": "Gone – pending",
   "foundDate": "2026-12-04",
   "metro": "Dayton"
  },
@@ -5883,7 +5883,7 @@
   "type": "MLS – cash sale only, investor",
   "note": "Cash only, proof of funds, no contingencies; needs large cleanout; drive-by viewings only; auction buyer's premium mentioned. MLS 974182. No value estimate on listing, spread not calculated; verify comps and assignment terms.",
   "spread": null,
-  "status": "Active",
+  "status": "Gone – pending",
   "foundDate": "2026-12-04",
   "metro": "Dayton"
  },
@@ -12158,5 +12158,37 @@
   "status": "Active",
   "foundDate": "2026-12-31",
   "metro": "Columbus"
+ },
+ {
+  "address": "5410 Newfield Ave, Cincinnati, OH 45237",
+  "url": "https://www.realtor.com/realestateandhomes-detail/5410-Newfield-Ave_Cincinnati_OH_45237_M32886-05288",
+  "price": 125000,
+  "value": 182043,
+  "valueSource": "Avg of 3 estimates on Realtor.com ($193,600 / $122,528 / $230,000)",
+  "beds": 3,
+  "baths": 1,
+  "sqft": 1539,
+  "type": "MLS – estate sale, as-is, investor",
+  "note": "Cincinnati. 3BR/1BA, about 1,539 sq ft. Listing calls for investors, contractors, and savvy buyers, describes it as a blank canvas for a renovation project, and says this is an estate sale sold as-is. New listing. Asking is below two of three estimates; estimates disagree, so verify comps. Repair guess $25,000. Realtor.com status for sale; page loads (verified 2026-12-31 evening).",
+  "spread": -22570,
+  "status": "Active",
+  "foundDate": "2026-12-31",
+  "metro": "Cincinnati"
+ },
+ {
+  "address": "1302 Broadway St, Toledo, OH 43609",
+  "url": "https://www.realtor.com/realestateandhomes-detail/1302-Broadway-St_Toledo_OH_43609_M33956-34297",
+  "price": 55000,
+  "value": 79850,
+  "valueSource": "Avg of 2 estimates on Realtor.com ($73,700 / $86,000)",
+  "beds": 5,
+  "baths": 2,
+  "sqft": 3474,
+  "type": "MLS – as-is",
+  "note": "Toledo. Early-20th-century two-story, 5BR/2BA, about 3,474 sq ft, full-width front porch. Listing says the property is being sold as-is. The description opens with “304 Broadway St,” which does not match the listing address, so confirm the property details. New listing. Asking is below both estimates. Rehab scope not stated, so no repair guess or spread. Realtor.com status for sale; page loads (verified 2026-12-31 evening).",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-31",
+  "metro": "Toledo"
  }
 ]
