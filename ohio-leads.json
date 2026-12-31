@@ -12110,5 +12110,53 @@
   "status": "Active",
   "foundDate": "2026-12-31",
   "metro": "Youngstown"
+ },
+ {
+  "address": "15860 Northlawn St, Detroit, MI 48238",
+  "url": "https://www.zillow.com/homedetails/15860-Northlawn-St-Detroit-MI-48238/88540301_zpid/",
+  "price": 49900,
+  "value": 175000,
+  "valueSource": "Seller-stated after-repair value on the Zillow FSBO listing ($175,000–$185,000); Zillow shows no Zestimate, so verify comps",
+  "beds": 5,
+  "baths": 2.5,
+  "sqft": 1616,
+  "type": "FSBO – as-is, cash buyers preferred",
+  "note": "Fitzgerald neighborhood, Detroit. Vacant 1926 brick colonial, 5BR, about 1,616 sq ft. For sale by owner; listing says sold as-is, cash buyers preferred, renovation already underway, roof and windows in good condition, and a contractor scope of work with a $60,000 renovation budget is available. Listing header shows 1 bath but the description says 2.5 baths. Spread uses the seller-stated $175,000 low ARV and the seller $60,000 budget. Zillow status for sale by owner; page loads via web fetch (direct curl got a 403) (verified 2026-12-31 afternoon).",
+  "spread": 12600,
+  "status": "Active",
+  "foundDate": "2026-12-31",
+  "metro": "Detroit"
+ },
+ {
+  "address": "13985 Toepfer Rd, Warren, MI 48089",
+  "url": "https://www.realtor.com/realestateandhomes-detail/13985-Toepfer-Rd_Warren_MI_48089_M30542-97891",
+  "price": 54950,
+  "value": 65118,
+  "valueSource": "Avg of 3 estimates on Realtor.com ($71,900 / $75,453 / $48,000)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 744,
+  "type": "MLS – foreclosure, investor opportunity",
+  "note": "Warren, Macomb County. Foreclosure, new listing. 2BR/1BA Dutch Colonial, about 744 sq ft, detached garage. Listing says much of the updating already started, upstairs bedroom flooring ready for your finish, and calls it a great opportunity for an investor. Asking is below two of three estimates. Repair guess $15,000. Realtor.com status for sale; page loads (verified 2026-12-31 afternoon).",
+  "spread": -24367,
+  "status": "Active",
+  "foundDate": "2026-12-31",
+  "metro": "Detroit"
+ },
+ {
+  "address": "131 W Park Ave, Columbus, OH 43222",
+  "url": "https://www.realtor.com/realestateandhomes-detail/131-W-Park-Ave_Columbus_OH_43222_M40790-58300",
+  "price": 108000,
+  "value": 129062,
+  "valueSource": "Avg of 3 estimates on Realtor.com ($115,000 / $163,000 / $109,186)",
+  "beds": 3,
+  "baths": 3,
+  "sqft": 1416,
+  "type": "MLS – investor special, value-add",
+  "note": "Franklinton, Columbus. 1908 house, 3BR/3BA, about 1,416 sq ft. Listing says Investor Special, a value-add opportunity with architect, engineering and city approvals already done and paid for; seller includes a 1-car metal garage package. Price cut $10K on 12/19. Rehab scope not stated, so no repair guess or spread. Asking is below all three estimates. Realtor.com status for sale; page loads (verified 2026-12-31 afternoon).",
+  "spread": null,
+  "status": "Active",
+  "foundDate": "2026-12-31",
+  "metro": "Columbus"
  }
 ]
