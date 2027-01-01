@@ -5673,9 +5673,9 @@
   "baths": 2,
   "sqft": 1332,
   "type": "MLS – as-is, needs rehab",
-  "note": "Fort McKinley, 1928 two-story, full basement, detached garage; outdated, needs rehab/cosmetics; sold as-is. MLS 967426. Repair guess $25k. No value estimate on listing, spread not calculated; verify comps.",
+  "note": "Fort McKinley, 1928 two-story, full basement, detached garage; outdated, needs rehab/cosmetics; sold as-is. MLS 967426. Repair guess $25k. No value estimate on listing, spread not calculated; verify comps. Re-checked 2027-01-01 afternoon: the Coldwell Banker listing page returns 404 and says the property is no longer on the market.",
   "spread": null,
-  "status": "Active",
+  "status": "Gone – listing page removed (404)",
   "foundDate": "2026-12-03",
   "metro": "Dayton"
  },
@@ -6201,9 +6201,9 @@
   "baths": 1,
   "sqft": 2064,
   "type": "MLS – as-is cash offers only, tenant-occupied",
-  "note": "As-is cash only; month-to-month tenant at $850/mo (24h notice to show). Listing agent estimates $30-40k repairs and ARV $145-160k (seller-side opinion, not verified). Built 1925. MLS 202642418. No value estimate; spread not calculated; verify comps and assignment terms.",
+  "note": "As-is cash only; month-to-month tenant at $850/mo (24h notice to show). Listing agent estimates $30-40k repairs and ARV $145-160k (seller-side opinion, not verified). Built 1925. MLS 202642418. No value estimate; spread not calculated; verify comps and assignment terms. Re-checked 2027-01-01 afternoon: the reindiana.com listing redirects to a search page, and Zillow shows Closed.",
   "spread": null,
-  "status": "Active",
+  "status": "Gone – off market",
   "foundDate": "2026-12-06",
   "metro": "Fort Wayne"
  },
@@ -9881,9 +9881,9 @@
   "baths": 2,
   "sqft": 2356,
   "type": "MLS – investor fixer-upper, fire damage, sold as-is",
-  "note": "Marion Co., near northside. 1930, 3BR/2BA, 2,356 sq ft, large city lot. Attention investors; fixer-upper that needs restoration; fire damaged; sold as is, where is. Could be bought as a package with another listing. Zillow shows Active. Page loads (checked 2026-12-22). No value estimate shown; spread not calculated; verify comps.",
+  "note": "Marion Co., near northside. 1930, 3BR/2BA, 2,356 sq ft, large city lot. Attention investors; fixer-upper that needs restoration; fire damaged; sold as is, where is. Could be bought as a package with another listing. Zillow shows Active. Page loads (checked 2026-12-22). No value estimate shown; spread not calculated; verify comps. Re-checked 2027-01-01 afternoon: Zillow shows Sold for $100,000.",
   "spread": null,
-  "status": "Active",
+  "status": "Gone – off market",
   "foundDate": "2026-12-22",
   "metro": "Indianapolis"
  },
@@ -12222,5 +12222,21 @@
   "status": "Active",
   "foundDate": "2027-01-01",
   "metro": "Detroit"
+ },
+ {
+  "address": "451 Metcalf Rd, Elyria, OH 44035",
+  "url": "https://www.realtor.com/realestateandhomes-detail/451-Metcalf-Rd_Elyria_OH_44035_M36399-98455",
+  "price": 79900,
+  "value": 177951,
+  "valueSource": "Avg of 3 estimates on Realtor.com ($169,300 / $196,000 / $168,552)",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 2032,
+  "type": "MLS – cash buyers only, needs updating and repairs",
+  "note": "Elyria, Lorain County. 1952 single-story, 3BR/2BA, about 2,032 sq ft, 1-car garage. Listing says the property is in need of updating, repairs and some TLC, and that because of the current condition it is cash buyers only. New furnace installed in 2024 and glass block windows in the basement. Asking is below all three estimates. Repair guess $25,000. Realtor.com status for sale; page loads (verified 2027-01-01 afternoon).",
+  "spread": 19666,
+  "status": "Active",
+  "foundDate": "2027-01-01",
+  "metro": "Cleveland"
  }
 ]
