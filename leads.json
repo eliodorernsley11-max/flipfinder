@@ -5592,7 +5592,7 @@
     "note": "1978 slab home, may need foundation work and full cosmetics. Listed 2026-06-29; price history shows a change to $24,900 on 2026-08-26 while page header shows $26,000 - verify. Repair guess $15k. Page header now shows $24,900 (checked 2026-12-22 evening).",
     "foundDate": "2026-11-24",
     "spread": -20583,
-    "status": "Active"
+    "status": "Gone – off market"
   },
   {
     "address": "4233 Riverpoint Dr, Fayetteville, NC 28306",
@@ -5697,7 +5697,7 @@
     "note": "1900 bungalow, 6,098 sqft lot; cash or reno financing preferred. Active, updated 11/24/2026. No value estimate on page, spread not calculated; verify comps.",
     "foundDate": "2026-11-24",
     "spread": null,
-    "status": "Active"
+    "status": "Gone – listing removed"
   },
   {
     "address": "19439 W Chicago St, Detroit, MI 48228",
@@ -5877,7 +5877,7 @@
     "note": "Page shows Active; could convert to 3bd/2ba. No value estimate on listing; verify comps.",
     "foundDate": "2026-11-26",
     "spread": null,
-    "status": "Active"
+    "status": "Gone – listing page 404 (removed)"
   },
   {
     "address": "12506 Walton Ave, New Port Richey, FL 34654",
@@ -8187,7 +8187,7 @@
     "note": "1886 house, condemned and gutted to the studs; needs work with the City to become livable. Cash offers only with proof of funds; hold harmless required before showings. Reduced from $30,000. No value estimate on listing, spread not calculated; verify comps.",
     "foundDate": "2026-12-15",
     "spread": null,
-    "status": "Active"
+    "status": "Gone – listing removed"
   },
   {
     "address": "229 Huron Ave, Dayton, OH 45417",
@@ -13481,6 +13481,96 @@
     "type": "MLS – investor special, short sale, sold as-is, cash or renovation financing",
     "note": "1987, 2BR, 1.5BA, about 1,168 sq ft. 1987. Listing calls it an investor special, short sale subject to lender approval, sold as-is. Ceiling damage in the kitchen and the half bathroom has been gutted. Cash or renovation financing only. No value estimate shown on the listing, so value and spread not calculated. New listing. Realtor.com status for sale. Page loads (verified 2026-12-31 evening).",
     "foundDate": "2026-12-31",
+    "spread": null,
+    "status": "Active"
+  },
+  {
+    "address": "5268 Rock Dove Loop, Lakeland, FL 33810",
+    "url": "https://usdaproperties.com/property/fl/33810/6061306382/",
+    "price": 5000,
+    "value": 221241,
+    "valueSource": "Avg of Quantarium, Collateral Analytics, Cotality (usdaproperties.com)",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1215,
+    "type": "MLS – short sale, as-is, conventional or cash, sub-floor repairs",
+    "note": "3BR/2BA manufactured home, about 1,215 sq ft, on a 0.6-acre lot. Short sale listed at the bank-approved price, sold as-is, conventional or cash only. Listing says the sub-floor needs repairs, and photos are virtually staged. Estimates $227,823 / $220,000 / $215,900. Listed 2026-12-31. Source listing status Active. Page loads (verified 2027-01-01 morning). Short sale needs lender approval. Repair guess $15k.",
+    "foundDate": "2027-01-01",
+    "spread": 134869,
+    "status": "Active"
+  },
+  {
+    "address": "16 Robin Rd, Austell, GA 30168",
+    "url": "https://usdaproperties.com/property/ga/30168/6256802109/",
+    "price": 82000,
+    "value": 205512,
+    "valueSource": "Avg of Cotality, Quantarium, Collateral Analytics (usdaproperties.com)",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 940,
+    "type": "MLS – renovation project, investment opportunity",
+    "note": "1BR/2BA plus a bonus room, about 940 sq ft, 0.28-acre lot. Listing says several updates are already in place and the home is ready for someone to finish the job, pitched as a renovation project or investment opportunity. Estimates $214,000 / $214,535 / $188,000. Listed 2027-01-01. Source listing status Active. Page loads (verified 2027-01-01 morning). Repair guess $20k.",
+    "foundDate": "2027-01-01",
+    "spread": 41858,
+    "status": "Active"
+  },
+  {
+    "address": "120 B St SW, Inola, OK 74036",
+    "url": "https://usdaproperties.com/property/ok/74036/7007823712/",
+    "price": 58000,
+    "value": 140068,
+    "valueSource": "Avg of Cotality, Quantarium (usdaproperties.com)",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1441,
+    "type": "MLS – renovations needed, investor opportunity, sold as-is",
+    "note": "3BR/2BA, about 1,441 sq ft, with a detached two-car garage. Two lots sold together: the home and a vacant corner lot (205 2nd St SW). Listing says renovations are needed and calls it an opportunity for investors or renovators, sold as-is. Estimates $147,700 / $132,437. Listed 2026-12-31. Source listing status Active. Page loads (verified 2027-01-01 morning). Repair guess $25k.",
+    "foundDate": "2027-01-01",
+    "spread": 15048,
+    "status": "Active"
+  },
+  {
+    "address": "909 Pittman St, Waycross, GA 31501",
+    "url": "https://usdaproperties.com/property/ga/31501/5611338436/",
+    "price": 20000,
+    "value": 52086,
+    "valueSource": "Avg of Collateral Analytics, Quantarium (usdaproperties.com)",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 1092,
+    "type": "MLS – investor special, complete renovation, cash buyers only, sold as-is",
+    "note": "2BR/1BA, about 1,092 sq ft. Listing is addressed to investors and contractors, says the home is ready for a complete renovation, interior condition unknown, sold strictly as-is, cash buyers only. Seller is related to the listing agent. Estimates $59,000 / $45,171. Listed 2026-12-31. Source listing status Active. Page loads (verified 2027-01-01 morning). Repair guess $25k.",
+    "foundDate": "2027-01-01",
+    "spread": -8540,
+    "status": "Active"
+  },
+  {
+    "address": "920 Evans Way, Waycross, GA 31501",
+    "url": "https://usdaproperties.com/property/ga/31501/5597550037/",
+    "price": 15000,
+    "value": 43817,
+    "valueSource": "Quantarium (usdaproperties.com)",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 1112,
+    "type": "MLS – investor opportunity, extensive repairs, sold as-is",
+    "note": "2BR/1BA, about 1,112 sq ft, 0.07-acre lot. Listing calls it an investor opportunity ready for redevelopment or a complete renovation, in need of extensive repairs, sold strictly as-is. Seller is related to the listing agent. Only one value estimate shown, so verify comps. Listed 2026-12-31. Source listing status Active. Page loads (verified 2027-01-01 morning). Repair guess $25k.",
+    "foundDate": "2027-01-01",
+    "spread": -9328,
+    "status": "Active"
+  },
+  {
+    "address": "148 N Main St, Bude, MS 39630",
+    "url": "https://usdaproperties.com/property/ms/39630/9852891599/",
+    "price": 45000,
+    "value": null,
+    "valueSource": null,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1407,
+    "type": "MLS – fixer-upper, sold as-is",
+    "note": "1926, 3BR/2BA, about 1,407 sq ft, on three lots. Listing calls it a fixer-upper, sold as-is. Seller says it was rewired in 2008 and got a new roof in 2020. No value estimate shown on the listing, so value and spread not calculated. Listed 2026-12-31. Source listing status Active. Page loads (verified 2027-01-01 morning).",
+    "foundDate": "2027-01-01",
     "spread": null,
     "status": "Active"
   }
