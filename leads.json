@@ -130,9 +130,9 @@
     "sqft": 1100,
     "type": "MLS – mobile home on 1.44 ac",
     "note": "As-is, cash offers only. Estimate likely includes land; may overstate a mobile home.",
+    "foundDate": "2026-10-20",
     "spread": 36910,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-20"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "118 Allen St, Dunmore, PA 18512",
@@ -145,9 +145,9 @@
     "sqft": 1045,
     "type": "MLS",
     "note": "Fire damage, cash only.",
+    "foundDate": "2026-10-20",
     "spread": 8900,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-20"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "4008 Alderman Camp Rd, Alcolu, SC 29001",
@@ -160,9 +160,9 @@
     "sqft": 1571,
     "type": "MLS",
     "note": "As-is, cash only, quick close preferred. 1 acre.",
+    "foundDate": "2026-10-20",
     "spread": 6378,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-20"
+    "status": "Gone – off market"
   },
   {
     "address": "218 Monroe St, Roanoke Rapids, NC 27870",
@@ -175,9 +175,9 @@
     "sqft": 1328,
     "type": "MLS",
     "note": "Reduced to $28k on Oct 5. Cash only, contents convey.",
+    "foundDate": "2026-10-20",
     "spread": -966,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-20"
+    "status": "Gone – off market"
   },
   {
     "address": "122 E Caroline St, Union City, OH 45390",
@@ -190,9 +190,9 @@
     "sqft": 925,
     "type": "MLS",
     "note": "Tenant occupied, cash only.",
+    "foundDate": "2026-10-20",
     "spread": -3346,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-20"
+    "status": "Gone – off market"
   },
   {
     "address": "8321 L Ave, Fayette, IA 52142",
@@ -205,9 +205,9 @@
     "sqft": 1800,
     "type": "MLS – foreclosure/auction",
     "note": "Poor condition, no interior access. Auction property, likely not assignable. Re-checked 2026-12-22: listing says no longer on the market.",
+    "foundDate": "2026-10-20",
     "spread": -6465,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-20"
+    "status": "Gone – off market"
   },
   {
     "address": "150 Beresford St, Highland Park, MI 48203",
@@ -220,9 +220,9 @@
     "sqft": 2584,
     "type": "MLS",
     "note": "Cash only, occupied, back taxes owed.",
+    "foundDate": "2026-10-20",
     "spread": -12108,
-    "status": "Active",
-    "foundDate": "2026-10-20"
+    "status": "Active"
   },
   {
     "address": "124P A Sanders Rd, Sopchoppy, FL 32358",
@@ -235,9 +235,9 @@
     "sqft": 520,
     "type": "MLS",
     "note": "Stripped to studs, no power, cash only.",
+    "foundDate": "2026-10-20",
     "spread": -20771,
-    "status": "Active",
-    "foundDate": "2026-10-20"
+    "status": "Active"
   },
   {
     "address": "116 E Park Ave, DuBois, PA 15801",
@@ -250,9 +250,9 @@
     "sqft": 2080,
     "type": "MLS",
     "note": "As-is, cash only. Listing page showed asking $85,000 on Oct 30 (was recorded at $75,000).",
+    "foundDate": "2026-10-20",
     "spread": -22000,
-    "status": "Active",
-    "foundDate": "2026-10-20"
+    "status": "Active"
   },
   {
     "address": "Address not shown, Gary, IN 46407",
@@ -265,9 +265,9 @@
     "sqft": 1034,
     "type": "MLS",
     "note": "Full gut rehab, cash only.",
+    "foundDate": "2026-10-20",
     "spread": -23698,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-20"
+    "status": "Gone – off market"
   },
   {
     "address": "1525 W 5th St, Jacksonville, FL 32209",
@@ -280,9 +280,9 @@
     "sqft": 1050,
     "type": "MLS",
     "note": "Reduced, corporate seller, as-is, cash/hard money.",
+    "foundDate": "2026-10-20",
     "spread": null,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-20"
+    "status": "Gone – off market"
   },
   {
     "address": "432 Pine Ave, Cumberland, MD 21502",
@@ -295,9 +295,9 @@
     "sqft": 1218,
     "type": "MLS",
     "note": "Listing says 'Bring your cash buyers!'",
+    "foundDate": "2026-10-20",
     "spread": null,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-20"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "1059 Fort Hill St, Macon, GA 31217",
@@ -310,9 +310,9 @@
     "sqft": 1052,
     "type": "MLS",
     "note": "Reduced to $48k. Built 1997, roof <15 yrs, cash only, no blind offers.",
+    "foundDate": "2026-10-20",
     "spread": null,
-    "status": "Active",
-    "foundDate": "2026-10-20"
+    "status": "Active"
   },
   {
     "address": "808 Indian Ave, Rossville, GA 30741",
@@ -325,9 +325,9 @@
     "sqft": 1325,
     "type": "MLS",
     "note": "Investor special, cash only, 92 days on market.",
+    "foundDate": "2026-10-20",
     "spread": null,
-    "status": "Active",
-    "foundDate": "2026-10-20"
+    "status": "Active"
   },
   {
     "address": "830 Georgia St, Gary, IN 46402",
@@ -340,9 +340,9 @@
     "sqft": 3537,
     "type": "MLS – duplex",
     "note": "Two 2-bed units, utilities/meters not present, cash only. Price reduced to $40,000 (usdaproperties.com, 2026-11-23); repair guess $25k.",
+    "foundDate": "2026-10-20",
     "spread": -22192,
-    "status": "Active",
-    "foundDate": "2026-10-20"
+    "status": "Active"
   },
   {
     "address": "3133 Maltby Rd, Oakfield, NY 14125",
@@ -355,9 +355,9 @@
     "sqft": 1080,
     "type": "MLS – estate sale",
     "note": "Estate sale, as-is, cash or rehab financing, no repairs. Almost half an acre. 48 hrs for offer review.",
+    "foundDate": "2026-10-21",
     "spread": 17284,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-21"
+    "status": "Gone – under contract"
   },
   {
     "address": "2002 Moscow Ave, Hickman, KY 42050",
@@ -370,9 +370,9 @@
     "sqft": 1800,
     "type": "MLS",
     "note": "Handyman special, needs repairs and cosmetics. Cash only, as-is. Built 1925. Re-checked 2026-12-31 afternoon: usdaproperties.com page now says this home is no longer on the market (may have been sold or withdrawn).",
+    "foundDate": "2026-10-21",
     "spread": -10151,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "8094 Highway 393, Laurel Hill, FL 32567",
@@ -385,9 +385,9 @@
     "sqft": 1452,
     "type": "MLS",
     "note": "Needs renovation, cash only. Deep well, paved road.",
+    "foundDate": "2026-10-21",
     "spread": -11805,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-21"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "16008 Foundry Row NW, Mount Savage, MD 21545",
@@ -400,9 +400,9 @@
     "sqft": 1228,
     "type": "MLS",
     "note": "Reduced from $34.9k. As-is, cash buyers only, buyer pays all closing costs. Built 1930, needs renovation. Re-checked 2026-12-23: listing says no longer on the market.",
+    "foundDate": "2026-10-21",
     "spread": 7229,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "24678 Oak View Ct, Loxley, AL 36551",
@@ -415,9 +415,9 @@
     "sqft": 1848,
     "type": "MLS – mobile home",
     "note": "As-is, cash only, needs significant renovation. Estimate may overstate a mobile home. Re-checked 2026-12-16: listing says no longer on the market.",
+    "foundDate": "2026-10-21",
     "spread": -1740,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "567 County Road 338, Plantersville, AL 36758",
@@ -430,9 +430,9 @@
     "sqft": 1066,
     "type": "MLS",
     "note": "Fixer-upper on 1.44 ac, as-is, cash buyers only.",
+    "foundDate": "2026-10-21",
     "spread": -11767,
-    "status": "Active",
-    "foundDate": "2026-10-21"
+    "status": "Active"
   },
   {
     "address": "1196 Sopchoppy Hwy, Sopchoppy, FL 32358",
@@ -445,9 +445,9 @@
     "sqft": 1296,
     "type": "MLS – manufactured home",
     "note": "Handyman special, reduced from $69.9k. As-is, cash only. 0.36 ac.",
+    "foundDate": "2026-10-21",
     "spread": -13280,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "511 Seymour Rd, Crothersville, IN 47229",
@@ -460,9 +460,9 @@
     "sqft": 1096,
     "type": "MLS",
     "note": "Investor special, as-is, cash only. Built 1904.",
+    "foundDate": "2026-10-21",
     "spread": -20005,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "1111 N McKinley Ave, Rensselaer, IN 47978",
@@ -475,9 +475,9 @@
     "sqft": 1340,
     "type": "MLS",
     "note": "Fixer-upper, as-is, cash only.",
+    "foundDate": "2026-10-21",
     "spread": -20039,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "6873 James St, Brown City, MI 48416",
@@ -490,9 +490,9 @@
     "sqft": 1200,
     "type": "MLS",
     "note": "As-is, cash only. New boiler/water heater included (buyer installs).",
+    "foundDate": "2026-10-21",
     "spread": -20389,
-    "status": "Active",
-    "foundDate": "2026-10-21"
+    "status": "Active"
   },
   {
     "address": "501 S Jackson St, Ripley, MS 38663",
@@ -505,9 +505,9 @@
     "sqft": 1120,
     "type": "MLS",
     "note": "Investor special, reduced. Needs full rewire, roof and repairs. Cash only, no owner financing.",
+    "foundDate": "2026-10-21",
     "spread": -24318,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-21"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "10908 Brownstone Rd, Princess Anne, MD 21853",
@@ -520,9 +520,9 @@
     "sqft": 1390,
     "type": "MLS",
     "note": "Reduced from $149k. Cash buyers only, full rehab, brick. Over $80k target.",
+    "foundDate": "2026-10-21",
     "spread": -26589,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "2315 Butcher Ridge Rd, Cumberland Furnace, TN 37051",
@@ -535,9 +535,9 @@
     "sqft": 1000,
     "type": "MLS – mobile home + tiny home on 1.2 ac",
     "note": "Price reduced. Structures sold as-is, cash only. Estimate likely leans on the land.",
+    "foundDate": "2026-10-21",
     "spread": -11820,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "510 E Broadway St, Panhandle, TX 79068",
@@ -550,9 +550,9 @@
     "sqft": 1188,
     "type": "MLS – estate sale",
     "note": "Estate, sold as-is, cash only. Gas leak disclosed in attachments.",
+    "foundDate": "2026-10-21",
     "spread": -14098,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "701 Circle Hill Dr, Selmer, TN 38375",
@@ -565,9 +565,9 @@
     "sqft": 896,
     "type": "MLS",
     "note": "Cash buyers only, won't qualify for financing. Needs renovation. 0.31 ac.",
+    "foundDate": "2026-10-21",
     "spread": -24044,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "7599 Paige Ave, Warren, MI 48091",
@@ -580,9 +580,9 @@
     "sqft": 718,
     "type": "MLS – estate/probate",
     "note": "Estate sale, cash only, subject to probate court approval. Newer roof and electric. No split closings.",
+    "foundDate": "2026-10-21",
     "spread": -27652,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-21"
+    "status": "Gone – under contract"
   },
   {
     "address": "33 Bridge St, South Bethlehem, NY 12158",
@@ -595,9 +595,9 @@
     "sqft": 1093,
     "type": "MLS – assignment of contract",
     "note": "Listing says 'Investor / wholesale opportunity, cash buyers only, assignment of contract.' Needs roof and boiler. Reduced from $85k. No value estimate shown.",
+    "foundDate": "2026-10-21",
     "spread": null,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-21"
+    "status": "Gone – under contract"
   },
   {
     "address": "35385 Wango Rd, Pittsville, MD 21850",
@@ -610,9 +610,9 @@
     "sqft": 1216,
     "type": "MLS – bank-owned manufactured home",
     "note": "Bank-owned, sold as-is, cash or renovation buyers. Currently not livable. 0.45 ac. Estimate may overstate a manufactured home.",
+    "foundDate": "2026-10-21",
     "spread": 15580,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-21"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "16838 Shawano Dr NE, Sand Lake, MI 49343",
@@ -625,9 +625,9 @@
     "sqft": 800,
     "type": "MLS – fire-damaged lake home",
     "note": "Calling all cash buyers. Fire-gutted, demo done, new electric service. Deck rotted. On Maston Lake. Over $80k target.",
+    "foundDate": "2026-10-21",
     "spread": 13424,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "49 Lintal Rd, Horseheads, NY 14845",
@@ -640,9 +640,9 @@
     "sqft": 1572,
     "type": "MLS",
     "note": "Cash or rehab loan only. Needs TLC incl. foundation/structural repair at one corner. Brick, newer metal roof. Over $80k target.",
+    "foundDate": "2026-10-21",
     "spread": 13391,
-    "status": "Active",
-    "foundDate": "2026-10-21"
+    "status": "Active"
   },
   {
     "address": "207 Wood St, Belle Vernon, PA 15012",
@@ -655,9 +655,9 @@
     "sqft": 1231,
     "type": "MLS",
     "note": "Reduced from $29k. Unfinished remodel, sold as-is. Cash preferred, financed offers considered. Seller assisted by Attorney in Fact.",
+    "foundDate": "2026-10-21",
     "spread": 10891,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-21"
+    "status": "Gone – off market"
   },
   {
     "address": "1456 W Wackerly Rd, Sanford, MI 48657",
@@ -670,9 +670,9 @@
     "sqft": 614,
     "type": "MLS – manufactured home on 1.25 ac",
     "note": "Cash sale only. Needs TLC, septic and city water in place. Estimate likely leans on the land.",
+    "foundDate": "2026-10-21",
     "spread": 7465,
-    "status": "Active",
-    "foundDate": "2026-10-21"
+    "status": "Active"
   },
   {
     "address": "154 Oliverda Dr, Sherwood, MI 49089",
@@ -685,9 +685,9 @@
     "sqft": 1023,
     "type": "MLS",
     "note": "Fixer-upper, cash only, sold as-is. Detached garage. Estimates re-checked 2026-11-29 now avg $50.5k (was $108k); price history shows a cut to $34,900 on 2026-10-30 but page headline still shows $49,900, so confirm current price with agent. Repair guess $15k.",
+    "foundDate": "2026-10-21",
     "spread": -29542,
-    "status": "Active",
-    "foundDate": "2026-10-21"
+    "status": "Active"
   },
   {
     "address": "2685 W Howard Rd, Beaverton, MI 48612",
@@ -700,9 +700,9 @@
     "sqft": 1000,
     "type": "MLS – singlewide on 2.5 ac",
     "note": "Cash sale only. Fixer interior, metal roof, pond, cabin, garage. Reduced from $84.9k. Estimate likely leans on the land.",
+    "foundDate": "2026-10-21",
     "spread": 5777,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-21"
+    "status": "Gone – under contract"
   },
   {
     "address": "229 McLister Ave, Mingo Junction, OH 43938",
@@ -715,9 +715,9 @@
     "sqft": 1682,
     "type": "MLS",
     "note": "Investor special, sold as-is, needs significant updates/full rehab. Reduced from $62k.",
+    "foundDate": "2026-10-21",
     "spread": 1777,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-21"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "18 Home Ave, Terre Haute, IN 47803",
@@ -730,9 +730,9 @@
     "sqft": 2592,
     "type": "MLS – former up/down duplex",
     "note": "Sold as-is, needs repairs and updates. Was a 3bd/1ba upper + 3bd/2ba lower duplex; built 1885. Reduced from $44k.",
+    "foundDate": "2026-10-22",
     "spread": 9681,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-22"
+    "status": "Gone – off market"
   },
   {
     "address": "327 N 23rd St, Terre Haute, IN 47807",
@@ -745,9 +745,9 @@
     "sqft": 1274,
     "type": "MLS – foreclosure",
     "note": "Foreclosure 'priced to sell', needs TLC. Built 1905. Reduced from $39.9k.",
+    "foundDate": "2026-10-22",
     "spread": 4705,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-22"
+    "status": "Gone – off market"
   },
   {
     "address": "1918 Laketon Rd, Pittsburgh, PA 15221",
@@ -760,9 +760,9 @@
     "sqft": 1060,
     "type": "MLS",
     "note": "Listing says it needs cosmetic updates, not a full renovation. Built 1952. Only one estimate shown, so check comps.",
+    "foundDate": "2026-10-22",
     "spread": 4300,
-    "status": "Active",
-    "foundDate": "2026-10-22"
+    "status": "Active"
   },
   {
     "address": "7350 Bennett St, Pittsburgh, PA 15208",
@@ -775,9 +775,9 @@
     "sqft": 2085,
     "type": "MLS",
     "note": "Brick 4-bed project house marketed to investors/builders. Built 1930. Reduced from $35k. Re-checked 2026-12-27 evening: listing says this home is no longer on the market.",
+    "foundDate": "2026-10-22",
     "spread": 1711,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-22"
+    "status": "Gone – off market"
   },
   {
     "address": "3411 Buckeye St, Toledo, OH 43608",
@@ -790,9 +790,9 @@
     "sqft": 788,
     "type": "MLS",
     "note": "Flip/rental project with work started: bathroom gutted, kitchen cabinets in, dimensional roof, new side door.",
+    "foundDate": "2026-10-22",
     "spread": -2126,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-22"
+    "status": "Gone – off market"
   },
   {
     "address": "149 SW 15th St, Richmond, IN 47374",
@@ -805,9 +805,9 @@
     "sqft": 2352,
     "type": "MLS",
     "note": "Sold as-is. Listing warns of health/safety risks; hold-harmless agreement required to enter. Built 1941. Single estimate likely high for condition.",
+    "foundDate": "2026-10-22",
     "spread": -2300,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-22"
+    "status": "Gone – under contract"
   },
   {
     "address": "365 Adelite Ave, Dayton, OH 45417",
@@ -820,9 +820,9 @@
     "sqft": 1220,
     "type": "MLS",
     "note": "Investor special, cash or hard money only, sold as-is. Roof and siding replaced 2023; interior needs work. On City of Dayton nuisance list. (Listing text says 1 bath.)",
+    "foundDate": "2026-10-22",
     "spread": -11356,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-22"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "1431 S Tibbs Ave, Indianapolis, IN 46241",
@@ -835,9 +835,9 @@
     "sqft": 440,
     "type": "MLS – 440 sqft studio house",
     "note": "Fixer-upper studio on a semi-private lot, built 1930. Very small house; estimates likely lean on the lot.",
+    "foundDate": "2026-10-22",
     "spread": 6709,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-22"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "4245 13th Ave N, Birmingham, AL 35212",
@@ -850,9 +850,9 @@
     "sqft": 694,
     "type": "MLS",
     "note": "Fixer-upper. Seller notes roof is under 2 years old. Built 1952.",
+    "foundDate": "2026-10-22",
     "spread": 4557,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-22"
+    "status": "Gone – off market"
   },
   {
     "address": "1028 Grand Ave, Pittsburgh, PA 15212",
@@ -865,9 +865,9 @@
     "sqft": 1364,
     "type": "MLS",
     "note": "Fixer-upper, listing says it needs some work. Brighton Heights two-story, built 1915. AVMs split $69k–$118k.",
+    "foundDate": "2026-10-22",
     "spread": 3076,
-    "status": "Active",
-    "foundDate": "2026-10-22"
+    "status": "Active"
   },
   {
     "address": "12801 Riverview St, Detroit, MI 48223",
@@ -880,9 +880,9 @@
     "sqft": 1518,
     "type": "MLS",
     "note": "Sold as-is, no repairs, no mechanicals included. Listing text says just under 800 sqft (data says 1,518).",
+    "foundDate": "2026-10-22",
     "spread": 2608,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-22"
+    "status": "Gone – under contract"
   },
   {
     "address": "8467 Pierson St, Detroit, MI 48228",
@@ -895,9 +895,9 @@
     "sqft": 1004,
     "type": "MLS",
     "note": "Investor special, cash buyers only. Seller pays $13,330 past-due water + $3,882 back taxes on a full-price offer only. Can be bought with 17603 Albion. One AVM outlier at $88k.",
+    "foundDate": "2026-10-22",
     "spread": 1955,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-22"
+    "status": "Gone – off market"
   },
   {
     "address": "71 Pilgrim St, Highland Park, MI 48203",
@@ -910,9 +910,9 @@
     "sqft": 2490,
     "type": "MLS",
     "note": "Sold as-is, needs renovation; marketed to investors/contractors. Owner will also consider land contract at $50k w/ $20k down. Only one estimate shown, so check comps.",
+    "foundDate": "2026-10-22",
     "spread": -520,
-    "status": "Active",
-    "foundDate": "2026-10-22"
+    "status": "Active"
   },
   {
     "address": "3368 34th St N, Birmingham, AL 35207",
@@ -925,9 +925,9 @@
     "sqft": 1200,
     "type": "MLS",
     "note": "Listed as \"Investor special.\" No condition details given. AVMs split $50k–$84k.",
+    "foundDate": "2026-10-22",
     "spread": -2537,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-22"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "4038 Pingree St, Detroit, MI 48204",
@@ -940,9 +940,9 @@
     "sqft": null,
     "type": "MLS – duplex",
     "note": "Investor special, needs full rehab. Seller already added new windows (both units + basement) and an upper-unit furnace. Area rents $1.2k–$1.5k/unit per listing.",
+    "foundDate": "2026-10-22",
     "spread": -8045,
-    "status": "Active",
-    "foundDate": "2026-10-22"
+    "status": "Active"
   },
   {
     "address": "1744 Lee Ave SW, Birmingham, AL 35211",
@@ -955,9 +955,9 @@
     "sqft": 1670,
     "type": "MLS",
     "note": "Sold as-is, needs renovation; marketed to investors. Built 1925.",
+    "foundDate": "2026-10-22",
     "spread": -8078,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-22"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "19766 Stahelin, Detroit, MI 48219",
@@ -970,9 +970,9 @@
     "sqft": 1094,
     "type": "MLS",
     "note": "Sold as-is with a history of fire damage. One AVM is much lower ($25k) than the other two (~$74k).",
+    "foundDate": "2026-10-22",
     "spread": -9656,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-22"
+    "status": "Gone – off market"
   },
   {
     "address": "2183 E 31st St, Cleveland, OH 44115",
@@ -985,9 +985,9 @@
     "sqft": null,
     "type": "MLS",
     "note": "Fixer-upper near downtown Cleveland. Built 1880. AVMs $71k–$100k.",
+    "foundDate": "2026-10-22",
     "spread": -11111,
-    "status": "Active",
-    "foundDate": "2026-10-22"
+    "status": "Active"
   },
   {
     "address": "1717 Root Ave NE, Canton, OH 44705",
@@ -1000,9 +1000,9 @@
     "sqft": 920,
     "type": "MLS",
     "note": "Investor/builder opportunity priced for the land; 1920 house sold as-is. AVMs split $36k vs ~$96k.",
+    "foundDate": "2026-10-22",
     "spread": -11547,
-    "status": "Active",
-    "foundDate": "2026-10-22"
+    "status": "Active"
   },
   {
     "address": "12707 Harvard Ave, Cleveland, OH 44105",
@@ -1015,9 +1015,9 @@
     "sqft": null,
     "type": "MLS",
     "note": "Listed as a project house (\"have your crew bring this home back\"). Built 1916. AVMs split $51k–$107k.",
+    "foundDate": "2026-10-22",
     "spread": -12963,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-22"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "2621 20th Place Ensley, Birmingham, AL 35208",
@@ -1030,9 +1030,9 @@
     "sqft": 2864,
     "type": "MLS",
     "note": "Historic Bush Hills home, needs significant renovation, no working utilities, sold in present condition. Has a lower-level unit with own kitchen. AVMs very wide ($69k–$207k).",
+    "foundDate": "2026-10-22",
     "spread": -13961,
-    "status": "Active",
-    "foundDate": "2026-10-22"
+    "status": "Active"
   },
   {
     "address": "633 Huffman Ave, Dayton, OH 45403",
@@ -1045,9 +1045,9 @@
     "sqft": 1683,
     "type": "MLS",
     "note": "Cash only, sold as-is. Needs a lot of TLC and rehab, price reflects condition. Built 1895. AVMs split $50k–$116k. Still active on Coldwell Banker as of 10/30/26: https://www.coldwellbanker.com/oh/dayton/633-huffman-ave/lid-P00800000HDg32UZgps7UGHsKcUEDDejvyMUDlMd",
+    "foundDate": "2026-10-22",
     "spread": -15450,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-22"
+    "status": "Gone – off market"
   },
   {
     "address": "14112 Mayfair Ave, East Cleveland, OH 44112",
@@ -1060,9 +1060,9 @@
     "sqft": null,
     "type": "MLS – duplex",
     "note": "\"Total rehab\" duplex, needs everything; marketed to investors/flippers.",
+    "foundDate": "2026-10-22",
     "spread": -18550,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-22"
+    "status": "Gone – under contract"
   },
   {
     "address": "1106 Mississippi Blvd, Memphis, TN 38126",
@@ -1075,9 +1075,9 @@
     "sqft": 1687,
     "type": "MLS",
     "note": "Gutted to the studs, rodent exclusion done. Seller open to seller financing / creative terms. Listing claims ARV $210k–$220k (AVMs lower).",
+    "foundDate": "2026-10-22",
     "spread": -21785,
-    "status": "Active",
-    "foundDate": "2026-10-22"
+    "status": "Active"
   },
   {
     "address": "7 Longmeadow Dr, Pine Bluff, AR 71603",
@@ -1090,9 +1090,9 @@
     "sqft": 4295,
     "type": "MLS",
     "note": "Very large (4,295 sqft) fixer-upper sold as-is. Built 1953. Caution: sold for $28k in Jul 2026 and relisted at $80k (likely a flipper/wholesaler resale), and the only estimate is very wide, so verify comps.",
+    "foundDate": "2026-10-22",
     "spread": 40201,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-22"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "308 Northland Ave, Buffalo, NY 14208",
@@ -1105,9 +1105,9 @@
     "sqft": 2200,
     "type": "MLS – duplex",
     "note": "Vacant up/down duplex sold strictly as-is, separate electric. Built 1900. Listing says the renovated duplex next door is listed at $260k. Reduced from $79.9k.",
+    "foundDate": "2026-10-22",
     "spread": 26616,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-22"
+    "status": "Gone – off market"
   },
   {
     "address": "4216 E 38th St, Little Rock, AR 72206",
@@ -1120,9 +1120,9 @@
     "sqft": 1152,
     "type": "MLS – mobile home",
     "note": "2009 mobile home that needs some repairs and updates; marketed to investors/handymen. Only one estimate, and it may overstate a mobile home, so check comps.",
+    "foundDate": "2026-10-22",
     "spread": 22690,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-22"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "2407 S State St, Syracuse, NY 13205",
@@ -1135,9 +1135,9 @@
     "sqft": 1722,
     "type": "MLS – two-unit",
     "note": "Fire/smoke damage in the main house (rear 1-bed apartment undamaged). Sold strictly as-is, no repairs or credits; proof of funds required. Built 1907. Only one estimate.",
+    "foundDate": "2026-10-22",
     "spread": 920,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-22"
+    "status": "Gone – under contract"
   },
   {
     "address": "4222 Osceola St, Saint Louis, MO 63116",
@@ -1150,9 +1150,9 @@
     "sqft": 1858,
     "type": "MLS",
     "note": "Offered as-is with all utilities off. Built 1908, detached garage. AVMs split ($89k vs ~$165k).",
+    "foundDate": "2026-10-22",
     "spread": -7731,
-    "status": "Active",
-    "foundDate": "2026-10-22"
+    "status": "Active"
   },
   {
     "address": "4055 Gallemore Ln, Shreveport, LA 71107",
@@ -1165,9 +1165,9 @@
     "sqft": 1216,
     "type": "MLS – manufactured home on ~1.5 ac",
     "note": "Investor special, sold as-is, no repairs. 2008 manufactured home; estimates likely include the land. Listing now shows $65k (earlier entry had $55k).",
+    "foundDate": "2026-10-22",
     "spread": -15240,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-22"
+    "status": "Gone – off market"
   },
   {
     "address": "3135 Milam St, Shreveport, LA 71103",
@@ -1180,9 +1180,9 @@
     "sqft": 2308,
     "type": "MLS",
     "note": "Needs TLC. 3bd/1ba upstairs + 2bd/1ba lower level with separate stairs. Built 1960. Reduced from $38.5k.",
+    "foundDate": "2026-10-22",
     "spread": -10600,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-22"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "243 Shumway St, Buffalo, NY 14212",
@@ -1195,9 +1195,9 @@
     "sqft": 1660,
     "type": "MLS",
     "note": "Sold as-is. Built 1910. No condition details given. Reduced from $75k.",
+    "foundDate": "2026-10-22",
     "spread": -9860,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-22"
+    "status": "Gone – under contract"
   },
   {
     "address": "836 S 33rd St, Louisville, KY 40211",
@@ -1210,9 +1210,9 @@
     "sqft": 1393,
     "type": "MLS",
     "note": "Investor special for rehabbers/cash buyers; needs major renovations. Sold as-is. Built 1917.",
+    "foundDate": "2026-10-22",
     "spread": -9930,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-22"
+    "status": "Gone – under contract"
   },
   {
     "address": "3223 N Dover St, Philadelphia, PA 19129",
@@ -1225,9 +1225,9 @@
     "sqft": 1263,
     "type": "MLS – rowhome",
     "note": "Investor special / fixer-upper, needs complete renovation. Strictly as-is, cash-only sale, no city cert; buyer clears any violations. Built 1940.",
+    "foundDate": "2026-10-22",
     "spread": 7717,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-22"
+    "status": "Gone – under contract"
   },
   {
     "address": "3268 Southmont Dr, Montgomery, AL 36105",
@@ -1240,9 +1240,9 @@
     "sqft": 1530,
     "type": "MLS",
     "note": "Investor special, sold as-is. Roof about 7 years old, A/C about 4. Listing claims ARV $115k and rent about $1,200/mo (AVMs lower). Built 1948. Listing banner says this home is no longer on the market (checked 2026-12-08).",
+    "foundDate": "2026-10-22",
     "spread": 5973,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-22"
+    "status": "Gone – off market"
   },
   {
     "address": "650 E Michigan St, Evansville, IN 47711",
@@ -1255,9 +1255,9 @@
     "sqft": 1224,
     "type": "MLS",
     "note": "Marketed to investors and DIY buyers; needs TLC and renovations. Built 1904. AVMs $58k–$74k.",
+    "foundDate": "2026-10-22",
     "spread": 1277,
-    "status": "Active",
-    "foundDate": "2026-10-22"
+    "status": "Active"
   },
   {
     "address": "1023 Raspberry St, Erie, PA 16502",
@@ -1270,9 +1270,9 @@
     "sqft": 1416,
     "type": "MLS",
     "note": "Needs updating and TLC; sold as-is, seller makes no repairs. Built 1919. AVMs tight at $117k–$120k.",
+    "foundDate": "2026-10-22",
     "spread": -1188,
-    "status": "Active",
-    "foundDate": "2026-10-22"
+    "status": "Active"
   },
   {
     "address": "2462 Richardson St, Mobile, AL 36610",
@@ -1285,9 +1285,9 @@
     "sqft": 1250,
     "type": "MLS",
     "note": "Listed as an investor special (flip or fix-and-rent). No condition details. Only one estimate shown, so check comps. Built 1975.",
+    "foundDate": "2026-10-22",
     "spread": -5500,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-22"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "4732 Melrose St, Philadelphia, PA 19137",
@@ -1300,9 +1300,9 @@
     "sqft": 1068,
     "type": "MLS – rowhome",
     "note": "Marketed to investors, sold as-is; buyer handles all certifications. Seller never occupied. One AVM is much lower ($59k) than the other two (~$150k).",
+    "foundDate": "2026-10-22",
     "spread": -10387,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-22"
+    "status": "Gone – under contract"
   },
   {
     "address": "4195 Rich Fork Rd, Charleston, WV 25312",
@@ -1315,9 +1315,9 @@
     "sqft": 720,
     "type": "MLS",
     "note": "Pitched as a fixer-upper/flip. Upper level in better shape; lower level needs a complete renovation, may allow two living spaces. Built 1953. Repair guess $30k. Re-checked 2026-12-30 evening: usdaproperties.com page now says this home is no longer on the market (may have been sold or withdrawn).",
+    "foundDate": "2026-10-23",
     "spread": 167,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-23"
+    "status": "Gone – off market"
   },
   {
     "address": "4000 NW 15th St, Oklahoma City, OK 73107",
@@ -1330,9 +1330,9 @@
     "sqft": 1216,
     "type": "MLS",
     "note": "Needs some repairs and updates, marketed to investors. Large corner lot, extra living space upstairs. Built 1948. AVMs tight. Repair guess $20k.",
+    "foundDate": "2026-10-23",
     "spread": 140,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-23"
+    "status": "Gone – under contract"
   },
   {
     "address": "4185 Rich Fork Rd, Charleston, WV 25312",
@@ -1345,9 +1345,9 @@
     "sqft": 768,
     "type": "MLS",
     "note": "Sold as-is, pitched as a rental or renovation. Next door to 4195 Rich Fork Rd. AVMs very wide ($60k–$144k), so check comps. Repair guess $20k. Re-checked 2026-12-30 evening: usdaproperties.com page now says this home is no longer on the market (may have been sold or withdrawn).",
+    "foundDate": "2026-10-23",
     "spread": 8728,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-23"
+    "status": "Gone – off market"
   },
   {
     "address": "523 Buschman St, Hattiesburg, MS 39401",
@@ -1360,9 +1360,9 @@
     "sqft": 1904,
     "type": "MLS",
     "note": "Built 1910, sold as-is, downtown. Seller will also sell 517, 523, 525 and 531 Buschman together for $175k. AVMs split. Repair guess $25k.",
+    "foundDate": "2026-10-23",
     "spread": 1737,
-    "status": "Active",
-    "foundDate": "2026-10-23"
+    "status": "Active"
   },
   {
     "address": "2612 Illinois St, Baton Rouge, LA 70802",
@@ -1375,9 +1375,9 @@
     "sqft": 1061,
     "type": "MLS",
     "note": "Cash only, no financing. Sold as-is where-is, no repairs or allowances; buyer pays own attorney fees. Built 1975. Only one estimate. Repair guess $20k. Re-checked 2026-12-22 afternoon: listing says this home is no longer on the market.",
+    "foundDate": "2026-10-23",
     "spread": -9164,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-23"
+    "status": "Gone – off market"
   },
   {
     "address": "944 E Johns Ave, Decatur, IL 62521",
@@ -1390,9 +1390,9 @@
     "sqft": 988,
     "type": "MLS",
     "note": "Brick bungalow, needs some TLC, sold as-is. Built 1920. Repair guess $15k. Re-checked 2026-12-23: listing says no longer on the market.",
+    "foundDate": "2026-10-23",
     "spread": -12473,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-23"
+    "status": "Gone – off market"
   },
   {
     "address": "336 19th St, Niagara Falls, NY 14303",
@@ -1405,9 +1405,9 @@
     "sqft": 6370,
     "type": "MLS – mixed-use (store + apartments)",
     "note": "Brick building, former convenience store with a 3-bed and a 1-bed apartment. Had a fire: damage mostly in the basement and 1-bed unit, smoke damage elsewhere. Built 1900. Only one estimate, and a mixed-use building is hard to value, so check comps. Repair guess $40k.",
+    "foundDate": "2026-10-23",
     "spread": 28291,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-23"
+    "status": "Gone – under contract"
   },
   {
     "address": "3803 Edmondson Ave, Baltimore, MD 21229",
@@ -1420,9 +1420,9 @@
     "sqft": 1832,
     "type": "MLS – townhome",
     "note": "Substantial fire damage, needs significant repairs and rehab. Sold strictly as-is, seller makes no repairs. Pitched to investors and contractors. Built 1921. Repair guess $40k. Price cut to $50,000, verified 2026-12-23 evening; spread recalculated.",
+    "foundDate": "2026-10-23",
     "spread": 19480,
-    "status": "Active",
-    "foundDate": "2026-10-23"
+    "status": "Active"
   },
   {
     "address": "1061 N 1st St, Springfield, IL 62702",
@@ -1435,9 +1435,9 @@
     "sqft": 1472,
     "type": "MLS – duplex",
     "note": "Duplex in the Medical District, two blocks from Springfield Clinic and Memorial Medical Center; could convert back to single-family. Sold as-is, no condition details given. Built 1900. Repair guess $25k.",
+    "foundDate": "2026-10-23",
     "spread": 9370,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-23"
+    "status": "Gone – off market"
   },
   {
     "address": "166 Farley Pl, Paducah, KY 42003",
@@ -1450,9 +1450,9 @@
     "sqft": 3023,
     "type": "MLS",
     "note": "Historic 1897 home on 0.55 ac near downtown, needs revitalizing. Sold as-is; buyer takes on some city code violations. Only one estimate. Repair guess $25k.",
+    "foundDate": "2026-10-23",
     "spread": 6790,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-23"
+    "status": "Gone – under contract"
   },
   {
     "address": "750 16th St, Niagara Falls, NY 14301",
@@ -1465,9 +1465,9 @@
     "sqft": 1764,
     "type": "MLS",
     "note": "Marketed to investors and renovators; needs updating throughout. Built 1900, near Pine Ave and Main St. Repair guess $30k.",
+    "foundDate": "2026-10-23",
     "spread": 1660,
-    "status": "Active",
-    "foundDate": "2026-10-23"
+    "status": "Active"
   },
   {
     "address": "1342 Cambria St, Brooklyn Park, MD 21225",
@@ -1480,9 +1480,9 @@
     "sqft": 1152,
     "type": "MLS – townhome",
     "note": "Needs renovating, flippers welcome. Listing warns not to enter the garage. Built 1925. Repair guess $30k.",
+    "foundDate": "2026-10-23",
     "spread": 1585,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-23"
+    "status": "Gone – off market"
   },
   {
     "address": "1007 Evans St, Des Moines, IA 50315",
@@ -1495,9 +1495,9 @@
     "sqft": 1366,
     "type": "MLS",
     "note": "Investor special, already demoed down to the studs. Newer roof and siding, some updated windows, 2-car attached garage. Built 1952. Repair guess $40k.",
+    "foundDate": "2026-10-23",
     "spread": -2266,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-23"
+    "status": "Gone – under contract"
   },
   {
     "address": "1237 Waverly St, Tarrant, AL 35217",
@@ -1960,9 +1960,9 @@
     "sqft": 1280,
     "type": "MLS – fire damage, sold in current condition",
     "note": "Fire and water damage (mostly upper level), mold in lower level, needs extensive rehab; pitched to investors and handymen. Value estimates may predate the fire. Detached 2-car garage. Repair guess $40k.",
+    "foundDate": "2026-10-26",
     "spread": -30010,
-    "status": "Active",
-    "foundDate": "2026-10-26"
+    "status": "Active"
   },
   {
     "address": "810 N 6th Ave, Steubenville, OH 43952",
@@ -1975,9 +1975,9 @@
     "sqft": 1681,
     "type": "MLS – as-is",
     "note": "Sold as-is. Built 1920, 1-car detached garage. Price cut from $28.5k. Repair guess $20k.",
+    "foundDate": "2026-10-26",
     "spread": -17877,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-26"
+    "status": "Gone – off market"
   },
   {
     "address": "1131 Walton Ave, Saint Louis, MO 63113",
@@ -2440,9 +2440,9 @@
     "sqft": 1428,
     "type": "MLS – as-is",
     "note": "Corner lot with big trees. House needs work, sold as-is with no owner repairs. Only one AVM, so verify value with comps. Listed 10/7/26. Repair guess $25k.",
+    "foundDate": "2026-10-28",
     "spread": 1730,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-28"
+    "status": "Gone – under contract"
   },
   {
     "address": "433 Nichols St, Pottsville, PA 17901",
@@ -2455,9 +2455,9 @@
     "sqft": 1176,
     "type": "MLS – as-is fixer-upper",
     "note": "1900 two-story colonial fixer-upper, sold strictly as-is, where-is; seller makes no repairs and buyer handles U&O/municipal certs. Asking is 48% below the average estimate. Listed 10/17/26. Repair guess $25k.",
+    "foundDate": "2026-10-28",
     "spread": -1083,
-    "status": "Active",
-    "foundDate": "2026-10-28"
+    "status": "Active"
   },
   {
     "address": "217 S Grove Ave, Rockingham, NC 28379",
@@ -2470,9 +2470,9 @@
     "sqft": 1200,
     "type": "MLS – as-is fixer-upper",
     "note": "1976 brick ranch fixer-upper with an updated roof, sold as-is. Estimates disagree a lot, so check comps. Relisted 10/6/26 after coming off market in March. Repair guess $15k.",
+    "foundDate": "2026-10-28",
     "spread": -11499,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-28"
+    "status": "Gone – off market"
   },
   {
     "address": "313 Ayo St, Raceland, LA 70394",
@@ -2485,9 +2485,9 @@
     "sqft": 780,
     "type": "MLS – cash only, as-is",
     "note": "Cash only, sold as-is. Needs paint, some flooring, cabinets, bath updates and wall/ceiling repair. Raised on piers; check flood zone and insurability. Listed 10/8/26. Repair guess $15k.",
+    "foundDate": "2026-10-28",
     "spread": -15952,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-28"
+    "status": "Gone – under contract"
   },
   {
     "address": "1005 East Ave, Columbia, MS 39429",
@@ -2500,9 +2500,9 @@
     "sqft": 1910,
     "type": "MLS – as-is investor",
     "note": "Needs significant work, sold as-is and won't qualify for government-backed loans, so cash buyers fit. Estimates disagree a lot. Listed 10/1/26. Repair guess $35k.",
+    "foundDate": "2026-10-28",
     "spread": -24147,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-28"
+    "status": "Gone – off market"
   },
   {
     "address": "3228 West St, West Mifflin, PA 15122",
@@ -2515,9 +2515,9 @@
     "sqft": 1448,
     "type": "MLS – investor special",
     "note": "Investor special fixer-upper; needs renovation throughout, attic could become 1–2 more bedrooms. Estimates agree closely (~$142k–$145k). Listed 9/9/26. Repair guess $30k.",
+    "foundDate": "2026-10-29",
     "spread": 18377,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "305 Jones Rd, Waverly, NY 14892",
@@ -2530,9 +2530,9 @@
     "sqft": 1680,
     "type": "MLS – as-is investor",
     "note": "Double-wide on a large lot, sold as-is and will require repairs. Estimates range $133k–$167k; manufactured homes can be harder to resell. Listed 7/2/26. Repair guess $20k.",
+    "foundDate": "2026-10-29",
     "spread": 10324,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "2527 W Camellia Dr, Thibodaux, LA 70301",
@@ -2545,9 +2545,9 @@
     "sqft": 1299,
     "type": "MLS – as-is",
     "note": "Offered as-is; garage/workshop, sheds and pool. Estimates disagree a lot (Quantarium $66k vs Collateral Analytics $186k), so verify comps. Check flood zone. Listed 9/19/26. Repair guess $20k.",
+    "foundDate": "2026-10-29",
     "spread": 6811,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-29"
+    "status": "Gone – under contract"
   },
   {
     "address": "114 W Smith Ave, Darlington, SC 29532",
@@ -2560,9 +2560,9 @@
     "sqft": 1118,
     "type": "MLS – as-is investor",
     "note": "Brick 3/1 sold as-is and ready for a complete renovation. Estimates ~$100k–$119k. Listed 9/14/26. Repair guess $35k.",
+    "foundDate": "2026-10-29",
     "spread": -3300,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "311 NW 3rd St, Pocahontas, IA 50574",
@@ -2575,9 +2575,9 @@
     "sqft": 1863,
     "type": "MLS – as-is investor",
     "note": "Ranch sold as-is, pitched to investors and flippers for renovation; sun room with gas fireplace, big yard. Estimates ~$96k–$102k. Listed 7/15/26. Repair guess $20k.",
+    "foundDate": "2026-10-29",
     "spread": 847,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "316 Porter St, Saint Martinville, LA 70582",
@@ -2590,9 +2590,9 @@
     "sqft": 1806,
     "type": "MLS – as-is investor",
     "note": "Value-add 3/1 sold as-is, pitched to investors and rehabbers; seller financing also offered. Listing shows only an average estimate with no source breakdown, so verify comps. Repair guess $30k.",
+    "foundDate": "2026-10-29",
     "spread": 30570,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "815 N 13th St, Saint Joseph, MO 64501",
@@ -2605,9 +2605,9 @@
     "sqft": null,
     "type": "MLS – duplex, as-is",
     "note": "Duplex with two 2-bed/1-bath units, 'diamond in the rough' for an investor or handyman, sold as-is. Estimates vary widely ($64k–$160k). Repair guess $25k.",
+    "foundDate": "2026-10-29",
     "spread": 17244,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "5440 Malcolm St, Philadelphia, PA 19143",
@@ -2620,9 +2620,9 @@
     "sqft": 1140,
     "type": "MLS – as-is, tenant-occupied",
     "note": "Renovated in 2023 but now occupied by a non-paying tenant; can't be delivered vacant, drive-by only, as-is addendum required. Estimates $138k–$171k. Repair guess $20k plus eviction risk. Listing page showed asking $90,000 on Oct 30 (was recorded at $80,000).",
+    "foundDate": "2026-10-29",
     "spread": 3394,
-    "status": "Active",
-    "foundDate": "2026-10-29"
+    "status": "Active"
   },
   {
     "address": "1208 Bergland St, Water Valley, MS 38965",
@@ -2635,9 +2635,9 @@
     "sqft": 2017,
     "type": "MLS – as-is",
     "note": "Sold as-is, where-is; listing says mostly cosmetic repairs and appliances needed. Comes with acreage near downtown. Estimates $70k–$131k. Repair guess $30k (may be less).",
+    "foundDate": "2026-10-29",
     "spread": 10516,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "136 W Summit St, Galion, OH 44833",
@@ -2650,9 +2650,9 @@
     "sqft": 1526,
     "type": "MLS – as-is, vacant",
     "note": "Vacant for years, sold as-is; full basement and big detached garage. Estimates agree fairly well ($103k–$132k). Repair guess $25k.",
+    "foundDate": "2026-10-29",
     "spread": 9482,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "2153 N Dequincy St, Indianapolis, IN 46218",
@@ -2665,9 +2665,9 @@
     "sqft": 1262,
     "type": "MLS – fixer-upper",
     "note": "3-bed fixer-upper with hardwood floors, detached garage and fenced yard. Estimates agree closely ($131k–$132k). Repair guess $30k.",
+    "foundDate": "2026-10-29",
     "spread": 8964,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "220 S Washington St, New Bremen, OH 45869",
@@ -2680,9 +2680,9 @@
     "sqft": 2629,
     "type": "MLS – fixer-upper",
     "note": "Downtown 4/2 fixer-upper, 2,600+ sq ft, pitched as a sweat-equity renovation. Estimates disagree a lot ($91k vs $265k), so verify comps. Repair guess $30k. Listing page showed asking $89,000 on Oct 30 (was recorded at $65,000).",
+    "foundDate": "2026-10-29",
     "spread": -15576,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-29"
+    "status": "Gone – under contract"
   },
   {
     "address": "22 Barbour County Highway Ext, Belington, WV 26250",
@@ -2695,9 +2695,9 @@
     "sqft": 1800,
     "type": "MLS – needs TLC",
     "note": "Pitched for rental or flip; newer furnace and water heater, needs some TLC. Estimates disagree ($50k vs $137k). Repair guess $15k.",
+    "foundDate": "2026-10-29",
     "spread": 5955,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "401 6th Ave N, Amory, MS 38821",
@@ -2710,9 +2710,9 @@
     "sqft": 1541,
     "type": "MLS – as-is investor",
     "note": "Investor opportunity priced to sell; needs significant repairs, sold as-is. Listing shows only an average estimate, so verify comps. Repair guess $40k.",
+    "foundDate": "2026-10-29",
     "spread": 3890,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "2942-2944 E Michigan St, Indianapolis, IN 46201",
@@ -2725,9 +2725,9 @@
     "sqft": null,
     "type": "MLS – investor duplex",
     "note": "Two-unit duplex (1920) pitched to investors, needs updates. Both estimates agree around $135k. Repair guess $25k.",
+    "foundDate": "2026-10-29",
     "spread": 896,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "2936 Park St, Muskegon Heights, MI 49444",
@@ -2740,9 +2740,9 @@
     "sqft": null,
     "type": "MLS – investor special duplex",
     "note": "Investor's special duplex, two 2/1 units with separate gas and electric meters. Needs a new roof and substantial repairs. Repair guess $35k.",
+    "foundDate": "2026-10-29",
     "spread": -4832,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "1130 Markham St, Flint, MI 48507",
@@ -2755,9 +2755,9 @@
     "sqft": 616,
     "type": "MLS – investor opportunity",
     "note": "Small 2/1 pitched as an investor or renovation project. Three estimates agree at $41k–$53k. Repair guess $10k.",
+    "foundDate": "2026-10-29",
     "spread": -2295,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "1939 Belvedere Dr, Jackson, MS 39204",
@@ -2770,9 +2770,9 @@
     "sqft": 1117,
     "type": "MLS – needs updating",
     "note": "1949 3/2 on a 0.27-acre lot, pitched to investors to update. Very low price but estimates are low and disagree ($15k vs $31k). Repair guess $15k.",
+    "foundDate": "2026-10-29",
     "spread": -8935,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "703 Hillmont Dr, Jackson, MS 39209",
@@ -2785,9 +2785,9 @@
     "sqft": 1424,
     "type": "MLS – investor value-add",
     "note": "3/2 pitched to investors to add value with updates. Three estimates agree near $50k. Repair guess $15k.",
+    "foundDate": "2026-10-29",
     "spread": -9420,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "417 W Taylor St, Flint, MI 48505",
@@ -2800,9 +2800,9 @@
     "sqft": null,
     "type": "MLS – investor opportunity",
     "note": "New listing pitched as an investor or renovation project. Three estimates $29k–$46k. Built 1950. Repair guess $10k.",
+    "foundDate": "2026-10-29",
     "spread": -7568,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "1009 Linden St, Dothan, AL 36303",
@@ -2815,9 +2815,9 @@
     "sqft": 1248,
     "type": "MLS – cash-only duplex",
     "note": "Price reduced. Two 1/1 units (624 sq ft each) sold together, cash offers only, strictly as-is. Needs roof and flooring; listing says do not enter (safety). No value estimate shown. Repair guess $15k.",
+    "foundDate": "2026-10-29",
     "spread": null,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-29"
+    "status": "Gone – under contract"
   },
   {
     "address": "1021 Blackshear St, Dothan, AL 36303",
@@ -2830,9 +2830,9 @@
     "sqft": null,
     "type": "MLS – as-is investor",
     "note": "New listing pitched to cash buyers, sold as-is. Tenant-occupied, no interior photos, showings only after an offer. Built 1940. Repair guess $10k.",
+    "foundDate": "2026-10-29",
     "spread": -14285,
-    "status": "Active",
-    "foundDate": "2026-10-29"
+    "status": "Active"
   },
   {
     "address": "4621 Old Citronelle Hwy, Eight Mile, AL 36613",
@@ -2845,9 +2845,9 @@
     "sqft": 1032,
     "type": "MLS – investor special",
     "note": "Pitched to investors, needs TLC. Windows and roof about 4 years old. Estimates disagree ($41k–$82k). Repair guess $10k.",
+    "foundDate": "2026-10-29",
     "spread": -9883,
-    "status": "Active",
-    "foundDate": "2026-10-29"
+    "status": "Active"
   },
   {
     "address": "344 Shenango Blvd, Farrell, PA 16121",
@@ -2860,9 +2860,9 @@
     "sqft": null,
     "type": "MLS – handyman special",
     "note": "Foreclosure-tagged handyman special, no utilities on. 2-car detached garage. Only one estimate shown. Repair guess $12k.",
+    "foundDate": "2026-10-29",
     "spread": -1100,
-    "status": "Active",
-    "foundDate": "2026-10-29"
+    "status": "Active"
   },
   {
     "address": "802 Wallis Ave, Farrell, PA 16121",
@@ -2875,9 +2875,9 @@
     "sqft": null,
     "type": "MLS – as-is investor",
     "note": "Sold as-is, pitched to investors and DIY buyers, needs TLC. Three estimates agree at $25k–$31k. Repair guess $8k.",
+    "foundDate": "2026-10-29",
     "spread": -4202,
-    "status": "Active",
-    "foundDate": "2026-10-29"
+    "status": "Active"
   },
   {
     "address": "1046 Wallis Ave, Farrell, PA 16121",
@@ -2890,9 +2890,9 @@
     "sqft": null,
     "type": "MLS – needs TLC",
     "note": "Needs TLC, pitched to investors. Main stack already replaced; outbuilding could become an apartment or workshop. Estimates disagree ($21k vs $45k). Repair guess $10k.",
+    "foundDate": "2026-10-29",
     "spread": -6964,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "1513 David Dr, Jackson, MS 39209",
@@ -2905,9 +2905,9 @@
     "sqft": 1304,
     "type": "MLS – renovation",
     "note": "$5k 3/2 pitched for renovation or investment. Built 1959. No value estimate shown, so check comps and condition.",
+    "foundDate": "2026-10-29",
     "spread": null,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "922 Emerson Ave, Farrell, PA 16121",
@@ -2920,9 +2920,9 @@
     "sqft": null,
     "type": "MLS – needs renovation",
     "note": "Two-bed house listed as needing renovation. Estimates $21k–$41k. Repair guess $12k.",
+    "foundDate": "2026-10-29",
     "spread": -11204,
-    "status": "Active",
-    "foundDate": "2026-10-29"
+    "status": "Active"
   },
   {
     "address": "1918 Boismenue Ave, East Saint Louis, IL 62207",
@@ -2935,9 +2935,9 @@
     "sqft": 2340,
     "type": "MLS – investor opportunity",
     "note": "Pitched to investors for renovation. Built 1999. Only one estimate shown. Repair guess $10k.",
+    "foundDate": "2026-10-29",
     "spread": -11900,
-    "status": "Active",
-    "foundDate": "2026-10-29"
+    "status": "Active"
   },
   {
     "address": "643 Rockford Ave, Dayton, OH 45405",
@@ -2950,9 +2950,9 @@
     "sqft": 2714,
     "type": "MLS – as-is duplex",
     "note": "Foreclosure-tagged side-by-side duplex, two 3/1 units. Sold strictly as-is, no contingencies, proof of funds required. Reduced from $59k. Only one estimate shown. Repair guess $15k. Listing page showed asking $59,000 on Oct 30 (was recorded at $53,100).",
+    "foundDate": "2026-10-29",
     "spread": -21500,
-    "status": "Gone – pending (pending foreclosure sale status)",
-    "foundDate": "2026-10-29"
+    "status": "Gone – pending (pending foreclosure sale status)"
   },
   {
     "address": "1611 Central Ave, East Saint Louis, IL 62207",
@@ -2965,9 +2965,9 @@
     "sqft": 975,
     "type": "MLS – fixer-upper",
     "note": "Foreclosure-tagged, needs work, pitched to flippers and investors. Built 1975. Repair guess $15k.",
+    "foundDate": "2026-10-29",
     "spread": -16914,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-29"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "67 E Pleasant St, River Rouge, MI 48218",
@@ -2980,9 +2980,9 @@
     "sqft": 1308,
     "type": "MLS – as-is",
     "note": "Price reduced, sold as-is. New breaker boxes, furnace serviced, kitchen and interior need updating. Built 1924. Repair guess $15k.",
+    "foundDate": "2026-10-29",
     "spread": -18336,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-29"
+    "status": "Gone – off market"
   },
   {
     "address": "800 Washington St, Waynesville, MO 65583",
@@ -3640,9 +3640,9 @@
     "sqft": 1200,
     "type": "MLS – townhome, cash as-is",
     "note": "Fixer-upper, cash as-is sale. Only one estimate ($153k, range $124k–$182k, dated June 2026), so verify comps. Repair guess $30k.",
+    "foundDate": "2026-10-31",
     "spread": 27100,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "107 S 30th St, Belleville, IL 62226",
@@ -3655,9 +3655,9 @@
     "sqft": 1399,
     "type": "MLS – as-is",
     "note": "Sold as-is; listing agent has an interest in the property. Estimates about $120k. Repair guess $20k.",
+    "foundDate": "2026-10-31",
     "spread": 14729,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "2308 S Belt W, Belleville, IL 62226",
@@ -3670,9 +3670,9 @@
     "sqft": 920,
     "type": "MLS – strictly as-is",
     "note": "Bungalow pitched to investors, sold strictly as-is with no seller repairs. Shared driveway, detached garage. Estimates $103k–$116k. Repair guess $20k.",
+    "foundDate": "2026-10-31",
     "spread": 11775,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "416 N Zinc Pl, Carterville, MO 64835",
@@ -3685,9 +3685,9 @@
     "sqft": 1360,
     "type": "MLS – needs TLC",
     "note": "4/2 ranch on a large lot, listing says it needs a lot of TLC. Estimates very spread ($131k–$181k). Repair guess $15k.",
+    "foundDate": "2026-10-31",
     "spread": 10425,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "28 Davey St, Buffalo, NY 14206",
@@ -3700,9 +3700,9 @@
     "sqft": 1076,
     "type": "MLS – fixer-upper",
     "note": "1915 3/1 listed as a fixer upper; updated bath, newer electrical, garage, low taxes. Estimates range $108k–$149k. Repair guess $30k.",
+    "foundDate": "2026-10-31",
     "spread": 7359,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "303 Hone Ave, Oil City, PA 16301",
@@ -3715,9 +3715,9 @@
     "sqft": 1640,
     "type": "MLS – as-is",
     "note": "1897 Victorian 3/1 with bonus third-floor rooms, sold as-is where-is with no repairs. Estimates range $64k–$89k. Repair guess $20k; thin spread. Re-checked 2026-12-31 morning: usdaproperties.com page now says this home is no longer on the market (may have been sold or withdrawn).",
+    "foundDate": "2026-10-31",
     "spread": -13125,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "124 W Cedar Ln, Murchison, TX 75778",
@@ -3730,9 +3730,9 @@
     "sqft": 1056,
     "type": "MLS – as-is, owner financing",
     "note": "Site-built 1989 home on a 0.37-ac double lot in gated Callender Lake community; remarks say 2 bed (data says 1). Needs siding, roof work, cosmetics; front foundation bows. Sold strictly as-is, owner financing offered. Estimates $181k–$204k. Repair guess $30k.",
+    "foundDate": "2026-10-31",
     "spread": 43740,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "834 Clover Way, Tallahassee, FL 32312",
@@ -3745,9 +3745,9 @@
     "sqft": 864,
     "type": "MLS – handyman special",
     "note": "Handyman special pitched as a flip; roof (unpermitted) and HVAC from 2011. Estimates very spread ($88k–$253k), so verify comps. Repair guess $20k.",
+    "foundDate": "2026-10-31",
     "spread": 42385,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-31"
+    "status": "Gone – under contract"
   },
   {
     "address": "402 S Lafayette St, Jerseyville, IL 62052",
@@ -3760,9 +3760,9 @@
     "sqft": 1516,
     "type": "MLS – as-is",
     "note": "Vacant 1912 1.5-story with full basement on oversized corner lot, sold strictly as-is where-is; listing claims comps support $130k–$145k ARV. Estimates $70k–$111k. Repair guess $20k.",
+    "foundDate": "2026-10-31",
     "spread": 28057,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "802 S 3rd St, Marshall, IL 62441",
@@ -3775,9 +3775,9 @@
     "sqft": null,
     "type": "MLS – mobile home, as-is",
     "note": "1987 manufactured home (listed as in-park) with 2-car garage on corner lot; needs a lot of work, no power. As-is, cash or conventional only. Estimates $80k–$99k. Repair guess $30k.",
+    "foundDate": "2026-10-31",
     "spread": 3615,
-    "status": "Active",
-    "foundDate": "2026-10-31"
+    "status": "Active"
   },
   {
     "address": "3613 Mimosa Dr, Corpus Christi, TX 78408",
@@ -3790,9 +3790,9 @@
     "sqft": 1102,
     "type": "MLS – as-is investor",
     "note": "3/1 plus separate studio apartment in Driscoll Village, sold as-is, pitched to investors. Only one estimate ($93k, range $74k–$113k). Repair guess $20k.",
+    "foundDate": "2026-10-31",
     "spread": 10240,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "441 NW 3rd St, Cooper, TX 75432",
@@ -3805,9 +3805,9 @@
     "sqft": 462,
     "type": "MLS – as-is",
     "note": "Tiny 1900 2/1 (462 sq ft) sold as-is. Estimates $79k–$122k look high for the size, so verify comps. Repair guess $20k.",
+    "foundDate": "2026-10-31",
     "spread": 8345,
-    "status": "Active",
-    "foundDate": "2026-10-31"
+    "status": "Active"
   },
   {
     "address": "3855 Short Creek Rd, Racine, WV 25165",
@@ -3820,9 +3820,9 @@
     "sqft": 1568,
     "type": "MLS – as-is",
     "note": "1995 3/2 sold as-is; two rear rooms updated. Estimates $93k–$101k. Repair guess $20k.",
+    "foundDate": "2026-10-31",
     "spread": 7796,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "707 Devine Dr, Devine, TX 78016",
@@ -3835,9 +3835,9 @@
     "sqft": 1408,
     "type": "MLS – mobile home, as-is",
     "note": "Singlewide with added room, fenced yard, detached garage; needs some work, sold as-is. Only one estimate ($124k, range $87k–$161k). Repair guess $20k.",
+    "foundDate": "2026-10-31",
     "spread": 6830,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "21 Church St, Deposit, NY 13754",
@@ -3850,9 +3850,9 @@
     "sqft": 1948,
     "type": "MLS – needs TLC",
     "note": "1905 4/2, well maintained but needs TLC and cosmetic updates; delivered vacant. Remarks still mention $105k, so price has been cut to $80k. Estimates $110k–$185k. Repair guess $15k.",
+    "foundDate": "2026-10-31",
     "spread": 2261,
-    "status": "Active",
-    "foundDate": "2026-10-31"
+    "status": "Active"
   },
   {
     "address": "900 S County Road 550 E, Selma, IN 47383",
@@ -3865,9 +3865,9 @@
     "sqft": 1850,
     "type": "MLS – estate sale, as-is",
     "note": "Estate sale, as-is: 1928 home needing rehab on 1.37 ac with 60x26 3-bay outbuilding. Estimates very spread ($98k–$203k). Repair guess $30k.",
+    "foundDate": "2026-10-31",
     "spread": 943,
-    "status": "Active",
-    "foundDate": "2026-10-31"
+    "status": "Active"
   },
   {
     "address": "804 N Calhoun St, Perry, FL 32347",
@@ -3880,9 +3880,9 @@
     "sqft": 1748,
     "type": "MLS – investor special, as-is",
     "note": "Investor special needing a complete renovation; new plumbing rough-in done and drywall/cabinets/materials convey. Estimates very spread ($95k–$224k). Repair guess $40k.",
+    "foundDate": "2026-10-31",
     "spread": -246,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "320 S Manson St, Wolfe City, TX 75496",
@@ -3895,9 +3895,9 @@
     "sqft": 1104,
     "type": "MLS – as-is fixer-upper",
     "note": "3/1.5 on corner double lot, ready for full rehab, sold as-is; storm shelter, carport, sheds. Only one estimate ($128k, range $101k–$156k, dated May 2026). Repair guess $30k.",
+    "foundDate": "2026-10-31",
     "spread": -3090,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-10-31"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "723 S Taylor St, Kiowa, OK 74553",
@@ -3910,9 +3910,9 @@
     "sqft": 848,
     "type": "MLS – as-is fixer-upper",
     "note": "Fixer-upper 2/1 pitched to investors/flippers, sold as-is. Only one estimate ($93k, range $65k–$121k). Repair guess $30k.",
+    "foundDate": "2026-10-31",
     "spread": -4690,
-    "status": "Active",
-    "foundDate": "2026-10-31"
+    "status": "Active"
   },
   {
     "address": "804 Dallas St, Henderson, TX 75652",
@@ -3925,9 +3925,9 @@
     "sqft": 1249,
     "type": "MLS – investor",
     "note": "Older home priced for investors/rehabbers, needs renovation. Estimates very spread ($59k–$177k). Repair guess $30k.",
+    "foundDate": "2026-10-31",
     "spread": -5156,
-    "status": "Active",
-    "foundDate": "2026-10-31"
+    "status": "Active"
   },
   {
     "address": "206 S White St, Floydada, TX 79235",
@@ -3940,9 +3940,9 @@
     "sqft": 2040,
     "type": "MLS – as-is",
     "note": "3/2 with garage on oversized corner lot; needs flooring, paint, appliances. Sold as-is; buyers must view in person and use seller addendum. Estimates very spread ($40k–$88k). Repair guess $20k.",
+    "foundDate": "2026-10-31",
     "spread": -5275,
-    "status": "Gone – under contract",
-    "foundDate": "2026-10-31"
+    "status": "Gone – under contract"
   },
   {
     "address": "303 N Spruce St, Creston, IA 50801",
@@ -3955,9 +3955,9 @@
     "sqft": 1286,
     "type": "MLS – as-is",
     "note": "1895 3/1 needing a new roof, sold as-is with no seller repairs. Estimates $60k–$85k. Repair guess $30k; thin spread.",
+    "foundDate": "2026-10-31",
     "spread": -6736,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "408 E Osage Ave, Nowata, OK 74048",
@@ -3970,9 +3970,9 @@
     "sqft": 1475,
     "type": "MLS – as-is investor",
     "note": "Corner-lot residence needing substantial rehab, sold strictly as-is. Estimates about $64k–$65k. Repair guess $40k; thin spread.",
+    "foundDate": "2026-10-31",
     "spread": -9816,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "120 E Adams St, Rushville, IL 62681",
@@ -3985,9 +3985,9 @@
     "sqft": null,
     "type": "MLS – as-is",
     "note": "Ranch 3/1 with full basement and detached 2-car garage, sold as-is. Estimates $56k–$80k. Repair guess $20k; thin spread.",
+    "foundDate": "2026-10-31",
     "spread": -9876,
-    "status": "Gone – off market",
-    "foundDate": "2026-10-31"
+    "status": "Gone – off market"
   },
   {
     "address": "118 N Ray Quincy Rd, Quincy, MI 49082",
@@ -4000,9 +4000,9 @@
     "sqft": 1836,
     "type": "MLS – bank-owned (REO), cash only",
     "note": "2001 manufactured home (3/2, 1,836 sqft) listed 10/30/26 as REO; occupied – no access or showings, do not disturb occupant. 'As is' cash-only sale, no contingencies or inspections; buyer must obtain possession. Estimates $178k–$312k (wide; mobile home, so verify comps). Repair guess $20k plus eviction risk.",
+    "foundDate": "2026-11-01",
     "spread": 81201,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "383 W 8 Mile Rd, White Cloud, MI 49349",
@@ -4015,9 +4015,9 @@
     "sqft": null,
     "type": "MLS – as-is, needs completion",
     "note": "Unfinished project on 1.88 ac off M-37 (mixed use): 2 bd house w/ attached garage (1,140 sqft total) plus a 768 sqft spray-foamed second building; buyer finishes. Estimates $137k–$184k. Repair guess $30k; thin spread.",
+    "foundDate": "2026-11-01",
     "spread": -2163,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "815 Portland Ter, Saint Louis, MO 63147",
@@ -4030,9 +4030,9 @@
     "sqft": 936,
     "type": "MLS – as-is, tenant-occupied",
     "note": "'Attention Investors' brick 2/1 with tenant in place paying $1k/mo; sold as-is, seller makes no repairs; no showings until accepted contract. Estimates about $78k–$80k. Repair guess $20k; thin spread but cash-flowing. Re-checked 2026-12-16: listing says no longer on the market.",
+    "foundDate": "2026-11-01",
     "spread": -4704,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "2023 Centre St, Ashland, PA 17921",
@@ -4045,9 +4045,9 @@
     "sqft": 1408,
     "type": "MLS – needs TLC",
     "note": "1890 3/1 single with off-street parking; 'fully functional, just needs a little TLC'. Estimates $79k–$126k (wide). Repair guess $15k; thin spread.",
+    "foundDate": "2026-11-01",
     "spread": -6820,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "811 Turley Ave, Flatwoods, KY 41139",
@@ -4060,9 +4060,9 @@
     "sqft": 1005,
     "type": "MLS – investor special, needs rehab",
     "note": "One-level 3/1 on a 1.1-ac wooded lot in need of significant repairs, pitched to investors/contractors/flippers. Estimates $117k–$190k (wide). Repair guess $40k; thin spread.",
+    "foundDate": "2026-11-01",
     "spread": -9721,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "1709 Congo St, Jackson, MS 39203",
@@ -4075,9 +4075,9 @@
     "sqft": 984,
     "type": "MLS – fixer-upper",
     "note": "1972 3/1 fixer-upper listed 10/19/26, pitched to investors/flippers. Estimates $45k–$48k. Repair guess $30k; thin spread – only works at a deep discount.",
+    "foundDate": "2026-11-01",
     "spread": -14584,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "362 River Bend Rd SW, Plainville, GA 30733",
@@ -4090,9 +4090,9 @@
     "sqft": 1096,
     "type": "MLS – as-is, fix-and-flip",
     "note": "1940s 2/1 farmhouse plus 22x54 detached shop on ~0.5 ac; 'diamond in the rough' investment opportunity, priced below Aug 2026 appraisal for a quick as-is sale. Estimates $78k–$79k. Repair guess $15k; thin spread.",
+    "foundDate": "2026-11-01",
     "spread": -20055,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "1404 Park Ave, Panhandle, TX 79068",
@@ -4105,9 +4105,9 @@
     "sqft": 1600,
     "type": "MLS – fixer-upper, as-is",
     "note": "3/1 fixer-upper near Amarillo sold as-is; seller advertises 'easy terms' (likely owner-finance outfit, confirm they'll accept a cash assignment). Estimates $161k–$193k. Repair guess $30k.",
+    "foundDate": "2026-11-01",
     "spread": 13901,
-    "status": "Active",
-    "foundDate": "2026-11-01"
+    "status": "Active"
   },
   {
     "address": "303 Carol St, Thibodaux, LA 70301",
@@ -4120,9 +4120,9 @@
     "sqft": 1200,
     "type": "MLS – investor/flip opportunity",
     "note": "Pitched to buy-and-hold investors and flippers; condition not described. Estimates $92k–$177k (wide). Repair guess $25k.",
+    "foundDate": "2026-11-01",
     "spread": 6897,
-    "status": "Active",
-    "foundDate": "2026-11-01"
+    "status": "Active"
   },
   {
     "address": "1558 Bryan St, Chillicothe, MO 64601",
@@ -4135,9 +4135,9 @@
     "sqft": 1008,
     "type": "MLS – fixer-upper, as-is",
     "note": "Corner-lot 3/1 sold as-is, needs repairs and updates; ~10-yr-old roof; pitched to investors/contractors. Single estimate (Cotality) $108.7k. Repair guess $30k.",
+    "foundDate": "2026-11-01",
     "spread": 6190,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "422 Broad St, Waverly, NY 14892",
@@ -4150,9 +4150,9 @@
     "sqft": 1752,
     "type": "MLS – motivated seller, needs renovation",
     "note": "Motivated seller; 1870 4/1, ~1,750 sqft, needs renovation before occupancy. Estimates $112k–$129k. Repair guess $45k.",
+    "foundDate": "2026-11-01",
     "spread": 3387,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "1816 Clay Ave, Toledo, OH 43608",
@@ -4165,9 +4165,9 @@
     "sqft": 1522,
     "type": "MLS – needs repairs",
     "note": "3/1 needing some repairs; newer roof and furnace, oversized garage. Estimates $46k–$111k (very wide). Repair guess $20k; verify value with comps.",
+    "foundDate": "2026-11-01",
     "spread": 2460,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "1627 Bonnot Pl NE, Canton, OH 44705",
@@ -4180,9 +4180,9 @@
     "sqft": null,
     "type": "MLS – as-is, unfinished renovation",
     "note": "1907 4/2, renovation and finish work remain, sold as-is; seller represented by attorney-in-fact (estate-style). Estimates $103k–$131k. Repair guess $35k; thin spread.",
+    "foundDate": "2026-11-01",
     "spread": 986,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "52 Orange St, Waverly, NY 14892",
@@ -4195,9 +4195,9 @@
     "sqft": 1661,
     "type": "MLS – needs work throughout",
     "note": "Needs work throughout, priced to reflect it; brand-new roof, detached garage. Estimates $102k–$134k. Repair guess $30k; thin spread.",
+    "foundDate": "2026-11-01",
     "spread": -2796,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "285 W County Road 102, Henderson, TX 75652",
@@ -4210,9 +4210,9 @@
     "sqft": 1192,
     "type": "MLS – handyman fixer-upper",
     "note": "Fixer-upper on ~0.5 ac lot, pitched to handymen; listed since 2025. Estimates $88k–$160k (wide). Repair guess $30k; thin spread.",
+    "foundDate": "2026-11-01",
     "spread": -2998,
-    "status": "Active",
-    "foundDate": "2026-11-01"
+    "status": "Active"
   },
   {
     "address": "730 E Leopold Dr, Rensselaer, IN 47978",
@@ -4225,9 +4225,9 @@
     "sqft": 875,
     "type": "MLS – investor special, as-is",
     "note": "Needs TLC, sold as-is, pitched to investors/flippers; corner lot, detached garage. Estimates $98k–$139k. Repair guess $15k; thin spread.",
+    "foundDate": "2026-11-01",
     "spread": -3466,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "1807 Washington Ave, Terre Haute, IN 47803",
@@ -4240,9 +4240,9 @@
     "sqft": 1497,
     "type": "MLS – condemned, as-is, cash or reno loan only",
     "note": "Vandalized/stripped and in condemned status; sold as-is, cash or renovation financing only. Estimates $137k–$151k. Repair guess $55k; negative at list.",
+    "foundDate": "2026-11-01",
     "spread": -7982,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "353 McLister Ave, Mingo Junction, OH 43938",
@@ -4255,9 +4255,9 @@
     "sqft": null,
     "type": "MLS – duplex fixer-upper",
     "note": "Duplex fixer-upper (two 3-bed units); priced to move; owner is a licensed agent. Single estimate (Cotality) $95.3k. Repair guess $35k; negative at list.",
+    "foundDate": "2026-11-01",
     "spread": -8190,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "1514 N Smallwood St, Baltimore, MD 21216",
@@ -4270,9 +4270,9 @@
     "sqft": 1200,
     "type": "MLS – priced for flip",
     "note": "Agent says lowest-priced in zip with flip margin; not auction/foreclosure/short sale; condition not described. Single estimate (Cotality) $109.4k. Repair guess $35k; negative at list.",
+    "foundDate": "2026-11-01",
     "spread": -8320,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "1254 Carlyon Rd, East Cleveland, OH 44112",
@@ -4285,9 +4285,9 @@
     "sqft": 2080,
     "type": "MLS – investor opportunity, needs repairs",
     "note": "4/1 needing repairs and updates, pitched to investors/flippers. Estimates $39k–$96k (very wide). Repair guess $25k; negative at list.",
+    "foundDate": "2026-11-01",
     "spread": -9707,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "3803 Prospect St, Oneida, NY 13421",
@@ -4300,9 +4300,9 @@
     "sqft": 1604,
     "type": "MLS – as-is, live in or flip",
     "note": "4/1 two-story on .58 ac, sold as-is; garage roof needs immediate attention. Estimates $232k–$241k (2 sources). Priced far below estimates, so verify comps before relying on spread. Repair guess $20k.",
+    "foundDate": "2026-11-01",
     "spread": 70615,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "3846 MI 52, Owosso, MI 48867",
@@ -4315,9 +4315,9 @@
     "sqft": 1174,
     "type": "MLS – as-is, cash offers only",
     "note": "2/1 ranch with full basement, sold as-is, CASH OFFERS ONLY. Estimates $156k–$186k. Repair guess $20k.",
+    "foundDate": "2026-11-01",
     "spread": 27293,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "1164 Indian Creek Valley Rd, Indian Head, PA 15446",
@@ -4330,9 +4330,9 @@
     "sqft": null,
     "type": "MLS – needs TLC",
     "note": "6/1 with metal roof, garage and shed; needs TLC. Estimates ~$126k (2 sources). Repair guess $15k.",
+    "foundDate": "2026-11-01",
     "spread": 23273,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "2505 Pinsonfork Rd, McAndrews, KY 41543",
@@ -4345,9 +4345,9 @@
     "sqft": null,
     "type": "MLS – as-is, needs work",
     "note": "Buy as-is, house needs work; 4 acres, fenced yard. Estimates $130k–$160k. Repair guess $20k.",
+    "foundDate": "2026-11-01",
     "spread": 19598,
-    "status": "Active",
-    "foundDate": "2026-11-01"
+    "status": "Active"
   },
   {
     "address": "109 E Crews, Overton, TX 75684",
@@ -4360,9 +4360,9 @@
     "sqft": 1088,
     "type": "MLS – investor project, as-is",
     "note": "3/1 on 0.75 ac pitched to investors; needs TLC and updating; sold as-is. Estimates $134k–$161k. Repair guess $25k.",
+    "foundDate": "2026-11-01",
     "spread": 17936,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "22 Verner Ave, Bulger, PA 15019",
@@ -4375,9 +4375,9 @@
     "sqft": null,
     "type": "MLS – duplex, diamond in the rough",
     "note": "Two-unit property; left unit needs renovation and roof repair at rear. Estimates very wide ($77k–$208k), so spread is shaky. Repair guess $15k.",
+    "foundDate": "2026-11-01",
     "spread": 17628,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "720 E 7th St, El Dorado, AR 71730",
@@ -4390,9 +4390,9 @@
     "sqft": 1536,
     "type": "MLS – investor opportunity, as-is",
     "note": "3-bed needing repairs and updating, pitched to investors; sold as-is. Estimates $94k–$134k. Repair guess $20k.",
+    "foundDate": "2026-11-01",
     "spread": 16166,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "503 Romine Ct, Dublin, GA 31021",
@@ -4405,9 +4405,9 @@
     "sqft": 768,
     "type": "MLS – two mobile homes, as-is",
     "note": "Two mobile homes on separate lots (3/2 and 2/1), both need TLC; sold as-is. Estimates very wide ($23k–$97k). Repair guess $15k.",
+    "foundDate": "2026-11-01",
     "spread": 12087,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "102 E 6th St, Milledgeville, IL 61051",
@@ -4420,9 +4420,9 @@
     "sqft": 2527,
     "type": "MLS – as-is",
     "note": "5-bed 2-story, 2,527 sqft, sold as-is, subject to seller addendum. Estimates $134k–$190k. Repair guess $20k.",
+    "foundDate": "2026-11-01",
     "spread": 11705,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "2179 Main St, Lawtons, NY 14091",
@@ -4435,9 +4435,9 @@
     "sqft": 1752,
     "type": "MLS – needs updates/TLC",
     "note": "4-bed with barn; could use updates and TLC. Estimates $91k–$141k (2 sources). Repair guess $15k.",
+    "foundDate": "2026-11-01",
     "spread": 11173,
-    "status": "Gone – under contract",
-    "foundDate": "2026-11-01"
+    "status": "Gone – under contract"
   },
   {
     "address": "780 W Main St, Peru, IN 46970",
@@ -4450,9 +4450,9 @@
     "sqft": 1511,
     "type": "MLS – estate sale, as-is",
     "note": "Estate property, 3/1.5 with 2-car garage, sold as-is. Estimates $127k–$178k. Repair guess $20k. Re-checked 2026-12-24: listing says no longer on the market.",
+    "foundDate": "2026-11-01",
     "spread": 10913,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "222 Bellbridge Rd, Elizabeth, PA 15037",
@@ -4465,9 +4465,9 @@
     "sqft": 988,
     "type": "MLS – needs updates/TLC",
     "note": "3/1 with garage; needs updates and TLC. Estimates $155k–$176k. Repair guess $30k.",
+    "foundDate": "2026-11-01",
     "spread": 10044,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "11500 N State Rd, Saint Louis, MI 48880",
@@ -4480,9 +4480,9 @@
     "sqft": 1516,
     "type": "MLS – needs TLC",
     "note": "4/2 on large lot; proof of funds required; needs TLC. Estimates $120k–$174k. Repair guess $15k. Re-checked 2026-12-29 afternoon: listing says this home is no longer on the market.",
+    "foundDate": "2026-11-01",
     "spread": 7278,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "142 Ridgeview Dr, Prudenville, MI 48651",
@@ -4495,9 +4495,9 @@
     "sqft": 854,
     "type": "MLS – handyman special, as-is",
     "note": "Handyman special mobile, known well problem (no water); sold as-is. Estimates $91k–$132k. Repair guess $30k.",
+    "foundDate": "2026-11-01",
     "spread": 6176,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "1138 Walkers Chapel Rd, Adolphus, KY 42120",
@@ -4510,9 +4510,9 @@
     "sqft": 1230,
     "type": "MLS – handyman special, as-is",
     "note": "Needs repairs, pitched to flippers; won't qualify for government loans. Estimates $86k–$140k. Repair guess $25k.",
+    "foundDate": "2026-11-01",
     "spread": 4322,
-    "status": "Active",
-    "foundDate": "2026-11-01"
+    "status": "Active"
   },
   {
     "address": "4626 Lakewood St, Detroit, MI 48215",
@@ -4525,9 +4525,9 @@
     "sqft": 3130,
     "type": "MLS – as-is",
     "note": "5-bed brick, 3,130 sqft, near riverfront; sold as-is. Estimates $93k–$118k. Repair guess $20k.",
+    "foundDate": "2026-11-01",
     "spread": 3985,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "1607 Warshauer St, Alexandria, LA 71301",
@@ -4540,9 +4540,9 @@
     "sqft": 732,
     "type": "MLS – motivated seller",
     "note": "Very motivated seller, 2/1 needs TLC, previously rented $500/mo. Estimates $51k–$60k. Repair guess $15k.",
+    "foundDate": "2026-11-01",
     "spread": 3871,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "632 Oak St, Carmi, IL 62821",
@@ -4555,9 +4555,9 @@
     "sqft": null,
     "type": "MLS – unfinished rehab, as-is",
     "note": "Brick 3/2, updates started but not finished, needs repairs to be livable; sold as-is. Estimates $68k–$145k (wide). Repair guess $20k. Re-checked 2026-12-16: listing says no longer on the market.",
+    "foundDate": "2026-11-01",
     "spread": 2863,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "2315 Fulton St, Toledo, OH 43620",
@@ -4570,9 +4570,9 @@
     "sqft": 2838,
     "type": "MLS – as-is, cash only",
     "note": "4/1.5, 2,838 sqft, needs renovation; sold as-is, cash only. Estimates $103k–$105k. Repair guess $30k.",
+    "foundDate": "2026-11-01",
     "spread": 2784,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "1309 N Carver St, Greensburg, IN 47240",
@@ -4585,9 +4585,9 @@
     "sqft": 688,
     "type": "MLS – fixer-upper, as-is",
     "note": "True fixer-upper, flooring removed to subfloor, pre-listing inspection available. Estimates $146k–$156k. Repair guess $30k; thin margin.",
+    "foundDate": "2026-11-01",
     "spread": 777,
-    "status": "Gone – closed/sold",
-    "foundDate": "2026-11-01"
+    "status": "Gone – closed/sold"
   },
   {
     "address": "12140 Rolling Meadows Ln, Grand Bay, AL 36541",
@@ -4600,9 +4600,9 @@
     "sqft": 1800,
     "type": "MLS – foreclosure mobile, as-is",
     "note": "Foreclosure mobile home on ~1 acre needing facelift; sold as-is where-is. Estimates $104k–$183k; thin margin. Repair guess $20k.",
+    "foundDate": "2026-11-01",
     "spread": 387,
-    "status": "Gone – off market",
-    "foundDate": "2026-11-01"
+    "status": "Gone – off market"
   },
   {
     "address": "909 Winchester Dr, Birmingham, AL 35235",
@@ -6183,13 +6183,13 @@
     "address": "3220 Winslow Rd, Memphis, TN 38109",
     "url": "https://www.coldwellbanker.com/tn/memphis/3220-winslow-rd/lid-P00800000HGE7MMB7U6XIl5FGkIB4kOdLQfJ4r71",
     "price": 45000,
+    "value": null,
+    "valueSource": null,
     "beds": 2,
     "baths": 1,
     "sqft": 768,
     "type": "MLS – investor special, sold as-is",
     "note": "1953 home on 7,840 sqft lot; roof ~10 yrs old; MLS updated 2026-11-25. No value estimate on listing, so spread not calculated; verify comps.",
-    "value": null,
-    "valueSource": null,
     "foundDate": "2026-11-30",
     "spread": null,
     "status": "Active"
@@ -6198,13 +6198,13 @@
     "address": "2745 Clairmount Ave, Detroit, MI 48206",
     "url": "https://ashleyandjill.crain-homes.com/home-search/listings/1083487653254154179-2745-Clairmount-Avenue",
     "price": 45000,
+    "value": null,
+    "valueSource": null,
     "beds": 4,
     "baths": 2,
     "sqft": 1536,
     "type": "MLS – strictly as-is, full renovation, probate sale",
     "note": "1922 colonial on double lot (2 parcels); needs full renovation; subject to probate court approval. No value estimate on listing, so spread not calculated; verify comps.",
-    "value": null,
-    "valueSource": null,
     "foundDate": "2026-11-30",
     "spread": null,
     "status": "Active"
@@ -6213,13 +6213,13 @@
     "address": "746 Miami Ave, Kansas City, KS 66105",
     "url": "https://www.integritymakesadifference.com/property/2650873/",
     "price": 39900,
+    "value": null,
+    "valueSource": null,
     "beds": 1,
     "baths": null,
     "sqft": 548,
     "type": "MLS – cash only, as-is investor property",
     "note": "Seller requires closing with PRIME Title; seller never occupied, renovations not completed. No value estimate on listing, so spread not calculated; verify comps.",
-    "value": null,
-    "valueSource": null,
     "foundDate": "2026-11-30",
     "spread": null,
     "status": "Active"
@@ -7998,13 +7998,13 @@
     "address": "2520 Germantown St, Dayton, OH 45417",
     "url": "https://www.coldwellbankerhomes.com/oh/dayton/2520-germantown-st/pid_73081542",
     "price": 15000,
+    "value": null,
+    "valueSource": null,
     "beds": 2,
     "baths": 1.5,
     "sqft": 1163,
     "type": "MLS – full rehab, as-is investor",
     "note": "Montgomery Co. stone-exterior 2BR, 2-car garage; listing says full rehab from the studs up, for investors/rehabbers. Status Active, page loads. No value estimate on listing, spread not calculated; verify comps. Re-checked 2026-12-22 midday: listing says contract assignments and wholesale transactions are not permitted, and offers must be in the name of the actual purchasing party and may not be assigned.",
-    "value": null,
-    "valueSource": null,
     "foundDate": "2026-12-15",
     "spread": null,
     "status": "Gone – no assignments/wholesaling"
@@ -8013,13 +8013,13 @@
     "address": "778 S Parkway St E, Memphis, TN 38106",
     "url": "https://www.hobsonrealtors.com/listings/detail/10232176",
     "price": 45000,
+    "value": null,
+    "valueSource": null,
     "beds": 4,
     "baths": 2,
     "sqft": 1723,
     "type": "MLS – investor special, as-is, cash/hard money only",
     "note": "1912 4BR/2BA with unfinished renovation; sold strictly as-is, cash or hard money offers only. Page loads. No value estimate on listing, spread not calculated; verify comps.",
-    "value": null,
-    "valueSource": null,
     "foundDate": "2026-12-15",
     "spread": null,
     "status": "Gone – no assignments/wholesaling"
@@ -8028,13 +8028,13 @@
     "address": "4020 Daleview Ave, Dayton, OH 45405",
     "url": "https://castlerockreo.com/property/4020-daleview-ave-dayton-oh-45405",
     "price": 39900,
+    "value": null,
+    "valueSource": null,
     "beds": 2,
     "baths": null,
     "sqft": 912,
     "type": "Seller site – discounted cash price, as-is",
     "note": "Castlerock REO. Discounted cash price for buyers with funds up front, sold as-is. Page loads. No value estimate on listing, spread not calculated; verify comps and condition.",
-    "value": null,
-    "valueSource": null,
     "foundDate": "2026-12-15",
     "spread": null,
     "status": "Active"
@@ -8043,13 +8043,13 @@
     "address": "3887 E 54th St, Cleveland, OH 44105",
     "url": "https://barbarawilson.com/home-search/listings/528281752178928281-3887-E-54th-Street",
     "price": 29900,
+    "value": null,
+    "valueSource": null,
     "beds": 3,
     "baths": 2,
     "sqft": null,
     "type": "MLS – as-is, condemned, investor",
     "note": "1910 home, listed Oct 19 2026, Active. Condemned by City of Cleveland; permits needed before renovation; buyer cleans out debris. Page loads. No value estimate on listing, spread not calculated; verify comps.",
-    "value": null,
-    "valueSource": null,
     "foundDate": "2026-12-15",
     "spread": null,
     "status": "Active"
@@ -11770,8 +11770,8 @@
     "sqft": 768,
     "type": "MLS – needs TLC",
     "note": "1948 2BR/1BA, about 768 sq ft, in Prospect Hill. Listing says the property needs TLC but has great upside. Realtor.com status for sale, new listing. Estimates $94,000 / $118,800 / $93,865. Page loads (verified 2026-12-29 afternoon). Repair guess $20k.",
-    "spread": -8445,
     "foundDate": "2026-12-29",
+    "spread": -8445,
     "status": "Active"
   },
   {
@@ -11785,8 +11785,8 @@
     "sqft": 984,
     "type": "MLS – as-is, cash preferred, motivated seller, complete renovation",
     "note": "1986 3BR/1BA, about 984 sq ft, on about 0.168 acre in South San Antonio. Price reduced to $60,000. Listing calls all investors, builders and flippers, says motivated seller, cash preferred, quick closing desired, and sold AS-IS. It describes a complete renovation, investment rental, or new construction, so verify condition. Realtor.com status for sale. Estimates $124,500 / $128,933 / $121,000. Page loads (verified 2026-12-29 afternoon). Repair guess $40k.",
-    "spread": -12632,
     "foundDate": "2026-12-29",
+    "spread": -12632,
     "status": "Active"
   },
   {
@@ -11800,8 +11800,8 @@
     "sqft": 2085,
     "type": "MLS – investor/handyman, full renovation",
     "note": "1900 4BR/2BA, about 2,085 sq ft. Listing welcomes investors and handymen for a fix-and-flip or BRRRR, says most of the demo and clean-out are done, the roof is brand new, and the property needs a full renovation. Realtor.com status for sale. Estimates $113,379 / $109,800. Page loads (verified 2026-12-29 afternoon). Repair guess $35k.",
-    "spread": -16787,
     "foundDate": "2026-12-29",
+    "spread": -16787,
     "status": "Active"
   },
   {
@@ -11815,8 +11815,8 @@
     "sqft": 1043,
     "type": "MLS – needs a little TLC",
     "note": "1956 3BR/1BA, about 1,043 sq ft. Listing says it needs a little TLC, including fresh paint, new flooring, and a few minor repairs, and that the furnace and hot water heater have been updated. Realtor.com status for sale, new listing. Estimates $87,500 / $102,012 / $68,000. Page loads (verified 2026-12-29 afternoon). Repair guess $12k.",
-    "spread": -21914,
     "foundDate": "2026-12-29",
+    "spread": -21914,
     "status": "Active"
   },
   {
@@ -11830,8 +11830,8 @@
     "sqft": 1680,
     "type": "MLS – investor renovation project",
     "note": "1913 4BR/1BA, about 1,680 sq ft. Listing is aimed at experienced investors and renovators and says there is plenty of potential and work to be done. Realtor.com status for sale. Estimates $95,185 / $118,100 / $78,000. Page loads (verified 2026-12-29 afternoon). Repair guess $30k.",
-    "spread": -32034,
     "foundDate": "2026-12-29",
+    "spread": -32034,
     "status": "Active"
   },
   {
@@ -11845,8 +11845,8 @@
     "sqft": 1484,
     "type": "MLS – full renovation, sold as-is",
     "note": "1939 3BR/2BA Cape Cod, about 1,484 sq ft, with full basement. Listing calls it a full renovation opportunity and says sold as-is. Realtor.com status for sale, new listing. No value estimate on the listing, so spread not calculated. Page loads (verified 2026-12-29 afternoon). Repair guess $30k.",
-    "spread": null,
     "foundDate": "2026-12-29",
+    "spread": null,
     "status": "Active"
   },
   {
@@ -11860,8 +11860,8 @@
     "sqft": null,
     "type": "Craigslist – by owner, flip, mostly cosmetic",
     "note": "3BR/1.5BA with large basement, attic storage, detached garage, and small fenced yard. Seller says no roof leaks, needs a couple of windows, and otherwise the work is cosmetic after the last tenant left it a mess. Asking $18,000. Posted 2026-12-29 9:16 AM ET. No value estimate on the listing, so spread not calculated. Page loads (verified 2026-12-29 afternoon). Repair guess $10k.",
-    "spread": null,
     "foundDate": "2026-12-29",
+    "spread": null,
     "status": "Active"
   },
   {
@@ -11875,8 +11875,8 @@
     "sqft": 2628,
     "type": "MLS – investor special, sold as-is",
     "note": "1920 6BR/2BA brick house, about 2,628 sq ft, in Edgewood Borough. Listing calls it an investor special with plenty of potential for renovation, rental income, or resale, and says it is sold as is. Realtor.com status for sale, new listing. No value estimate on the listing, so spread not calculated. Page loads (verified 2026-12-29 afternoon). Repair guess $40k.",
-    "spread": null,
     "foundDate": "2026-12-29",
+    "spread": null,
     "status": "Active"
   },
   {
@@ -13977,6 +13977,51 @@
     "note": "Two structures on one 6,970 sq ft lot: a 2BR/1BA home of about 988 sq ft plus a second dwelling, both in need of a full rehab. Listing is pitched to investors and builders and says sold strictly as-is. Avg estimated value $81,734. Listing status Active. Page loads (verified 2027-01-02 morning). Repair guess $35k.",
     "foundDate": "2027-01-02",
     "spread": -45186,
+    "status": "Active"
+  },
+  {
+    "address": "549 Gulf, San Antonio, TX 78202",
+    "url": "https://www.realtor.com/realestateandhomes-detail/549-Gulf_San-Antonio_TX_78202_M85167-32853",
+    "price": 78500,
+    "value": 151332,
+    "valueSource": "Avg of Realtor.com estimates $157,196 / $134,800 / $162,000",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1360,
+    "type": "MLS – investor special, flip, sold as-is, extensive renovation",
+    "note": "1938 home, 3BR/1BA, about 1,360 sq ft, hardwood floors. Listing calls it an investor special and a flip or investment opportunity, says it is ready for extensive renovation, and says it is being sold as-is. Estimates $157,196 / $134,800 / $162,000. Realtor.com status for sale; new listing. Page loads (verified 2027-01-02 afternoon). Repair guess $35k.",
+    "foundDate": "2027-01-02",
+    "spread": -7568,
+    "status": "Active"
+  },
+  {
+    "address": "5266 Packard St, Baton Rouge, LA 70811",
+    "url": "https://www.realtor.com/realestateandhomes-detail/5266-Packard-St_Baton-Rouge_LA_70811_M90379-01715",
+    "price": 25000,
+    "value": 50104,
+    "valueSource": "Realtor.com estimate $50,104",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1010,
+    "type": "MLS – fixer-upper",
+    "note": "1956 home, 3BR/1BA, about 1,010 sq ft, described as a fixer-upper that sits on 2 lots, with a covered patio, large rooms, and an inside utility room. Flood zone X. Estimate $50,104. Realtor.com status for sale; new listing. Page loads (verified 2027-01-02 afternoon). Repair guess $20k.",
+    "foundDate": "2027-01-02",
+    "spread": -9927,
+    "status": "Active"
+  },
+  {
+    "address": "1261 Edgewater Dr, Saint Louis, MO 63137",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1261-Edgewater-Dr_Saint-Louis_MO_63137_M83082-39138",
+    "price": 65000,
+    "value": 101432,
+    "valueSource": "Avg of Realtor.com estimates $104,500 / $94,000 / $105,797",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 984,
+    "type": "MLS – investment opportunity, fix-and-flip, value-add",
+    "note": "1950 ranch in Bellefontaine Neighbors, 2BR/1BA, about 984 sq ft, corner lot, full basement, attached one-car garage. Listing calls it an investment opportunity for a fix-and-flip or buy-and-hold rental, and says the roof appears newer and some plumbing is updated. Estimates $104,500 / $94,000 / $105,797. Realtor.com status for sale; new listing. Page loads (verified 2027-01-02 afternoon). Repair guess $20k.",
+    "foundDate": "2027-01-02",
+    "spread": -13998,
     "status": "Active"
   }
 ]
