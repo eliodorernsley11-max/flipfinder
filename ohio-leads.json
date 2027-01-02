@@ -12446,5 +12446,21 @@
   "status": "Active",
   "foundDate": "2027-01-02",
   "metro": "Detroit"
+ },
+ {
+  "address": "2633 Fairport Ave, Dayton, OH 45406",
+  "url": "https://www.realtor.com/realestateandhomes-detail/2633-Fairport-Ave_Dayton_OH_45406_M30771-80371",
+  "price": 59900,
+  "value": 74025,
+  "valueSource": "Avg of 3 estimates on Realtor.com ($72,974 / $70,000 / $79,100)",
+  "beds": 2,
+  "baths": 1,
+  "sqft": 1175,
+  "type": "MLS – sold as-is, investor potential",
+  "note": "Dayton, Montgomery County, Fort McKinley. 1941 Cape Cod, 2BR/1BA, about 1,175 sq ft, unfinished attic and 1-car attached garage. Listing says it offers potential to add value, is pitched to investors or buyers looking to make it their own, and is being sold as-is. Repair guess $25,000 for moderate updating. Realtor.com status for sale; page loads (verified 2027-01-02 afternoon).",
+  "spread": -33082,
+  "status": "Active",
+  "foundDate": "2027-01-02",
+  "metro": "Dayton"
  }
 ]
